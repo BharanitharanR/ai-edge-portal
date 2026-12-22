@@ -25,11 +25,13 @@ Everything the Muse portal has, mirrored:
 - The Muse **AI Edge Portal** is the source of truth. After each daily
   refresh and X/white-paper scout, it publishes its complete snapshot to
   `data.json` in this repo.
-- A daily GitHub Action (07:22 IST, `.github/workflows/update.yml`) also
-  runs `scripts/update.mjs`, which pulls the same authority feeds with the
-  same caps and filters, merges them into `data.json`, and preserves
-  scout items (X, Anthropic, Microsoft AI, Meta AI, xAI) and enriched
-  topic tags/nuggets.
+- `scripts/update.mjs` pulls the same authority feeds with the same caps
+  and filters, merges them into `data.json`, and preserves scout items
+  (X, Anthropic, Microsoft AI, Meta AI, xAI) and enriched topic
+  tags/nuggets. To also run it as a daily GitHub Action (07:22 IST) as an
+  independent safety net, copy `docs/daily-update-workflow.yml` to
+  `.github/workflows/update.yml` in the GitHub web UI (the Muse GitHub
+  App cannot write workflow files).
 - `index.html` renders `data.json` — no build step.
 
 By Bharanitharan Ragunathan.

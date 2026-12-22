@@ -1,0 +1,39 @@
+name: Update AI Edge Portal stream
+
+# Keeps the public page current every morning (Asia/Kolkata), mirroring the
+# Muse portal's daily refresh. The Muse portal also publishes its full
+# snapshot (including X scout posts and enriched nuggets) to data.json after
+# each daily scout; this workflow is the independent feed refresh.
+on:
+  schedule:
+    - cron: "52 1 * * *" # 07:22 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-stream
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Pull authoritative feeds into data.json
+        run: node scripts/update.mjs
+      - name: Commit if the stream changed
+        run: |
+          if git diff --quiet -- data.json; then
+            echo "Stream unchanged."
+            exit 0
+          fi
+          git config user.name "ai-edge-portal[bot]"
+          git config user.email "ai-edge-portal[bot]@users.noreply.github.com"
+          git add data.json
+          git commit -m "Update AI Edge stream $(date -u +%F)"
+          git push
