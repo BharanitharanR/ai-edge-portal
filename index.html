@@ -1,8 +1,330 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Edge Portal</title><style>body{font-family:Georgia,serif;max-width:760px;margin:40px auto;padding:0 20px;background:#faf7f0;color:#111}h1{font-size:48px}a{color:#b33}li{margin:14px 0}</style></head><body><h1>The Edge, this morning</h1><p>Read the source. Skip the opinions.</p><p>Latest authoritative AI links, by topic, updated daily.</p><ul>
-<li><a href="https://www.anthropic.com/research/effective-context-engineering-for-ai-agents">Effective Context Engineering for AI Agents, Anthropic</a></li>
-<li><a href="https://www.anthropic.com/engineering/building-effective-agents">Building Effective Agents, Anthropic</a></li>
-<li><a href="https://blog.samaltman.com/the-gentle-singularity">The Gentle Singularity, Sam Altman</a></li>
-<li><a href="https://www.nature.com/articles/s41586-025-09422-z">DeepSeek-R1, Nature</a></li>
-<li><a href="https://microsoft.ai/news/towards-humanist-superintelligence/">Towards Humanist Superintelligence, Microsoft</a></li>
-<li><a href="https://www.meta.com/superintelligence/">Personal Superintelligence, Meta</a></li>
-</ul><p>By Bharanitharan Ragunathan. Updated 22 December 2026.</p></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Edge Portal — The Edge, this morning</title>
+<meta name="description" content="The latest authoritative AI blogs, white papers, X posts and Substack essays from frontier labs and leading voices, by date and topic, with links to the originals. Read the source. Skip the opinions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..800;1,6..72,400..700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#fcfcfa;--surface:#fff;--text:#111310;--dim:#5c665c;--border:#d9dcd2;--accent:#e63b12;--on-accent:#fff;--radius:4px}
+@media (prefers-color-scheme:dark){:root{--bg:#101210;--surface:#171a17;--text:#eceee6;--dim:#9aa394;--border:#2c302a;--accent:#ff5a2e;--on-accent:#1a0d07}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Newsreader",Georgia,"Times New Roman",serif}
+main{max-width:48rem;margin:0 auto;padding:0 1rem 4rem}
+@media(min-width:640px){main{padding:0 1.5rem 4rem}}
+.mono{font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,monospace}
+header.masthead{border-bottom:4px double var(--text);padding:1.5rem 0 1rem}
+.kicker{font-family:"IBM Plex Mono",monospace;font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--dim);margin:0}
+h1{font-size:34px;line-height:1;font-weight:700;margin:.25rem 0 0}
+@media(min-width:640px){h1{font-size:42px}}
+.tagline{font-style:italic;font-size:18px;margin:.5rem 0 0}
+.counts{font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--dim);margin:.5rem 0 0}
+.updated{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--dim);margin:.75rem 0 0}
+.filters-bar{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--border);padding:.5rem 0;margin:0 -1rem;padding-left:1rem;padding-right:1rem}
+@media(min-width:640px){.filters-bar{margin:0 -1.5rem;padding-left:1.5rem;padding-right:1.5rem}}
+.filters-row{display:flex;align-items:center;gap:.5rem}
+button{font:inherit;cursor:pointer;background:none;color:inherit}
+.chip{border:1px solid var(--border);border-radius:999px;padding:.375rem .75rem;font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.03em;color:var(--dim);min-height:2rem}
+.chip[aria-pressed="true"]{border-color:var(--text);background:var(--text);color:var(--bg)}
+.chip.topic[aria-pressed="true"]{border-color:var(--accent);background:var(--accent);color:var(--on-accent)}
+.chip .n{opacity:.7;margin-left:.375rem}
+#filters-toggle{flex:1;min-width:0;display:flex;align-items:center;gap:.5rem;border:1px solid var(--border);border-radius:999px;padding:.375rem .75rem;text-align:left;min-height:2rem}
+#filters-toggle .label{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase}
+#filter-summary{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--dim)}
+#clear-filters{color:var(--accent)}
+#filters-panel{padding:.75rem 0 .25rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.chips+.chips{margin-top:.75rem}
+.chips .group-label{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;color:var(--dim)}
+.sort-group{display:flex;border:1px solid var(--border);border-radius:999px;overflow:hidden}
+.sort-group button{border:0;border-radius:0}
+.sort-group button[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+#search{width:100%;margin-top:.75rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface);color:var(--text);padding:.625rem .75rem;font-family:"Newsreader",Georgia,serif;font-size:16px;outline:none}
+#search:focus{border-color:var(--accent)}
+#search::placeholder{font-style:italic;color:var(--dim)}
+.done-row{display:flex;justify-content:flex-end;margin-top:.75rem}
+#filters-done{background:var(--text);color:var(--bg);border:0}
+section{margin-top:1.5rem}
+h2.section{display:flex;align-items:center;gap:.75rem;font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.18em;color:var(--dim);margin:0}
+h2.section.lead{color:var(--accent)}
+h2.section .rule{flex:1;height:1px;background:var(--border)}
+h2.section.lead .rule{background:var(--accent)}
+h3.day{display:flex;align-items:center;gap:.75rem;font-size:17px;font-weight:600;font-style:italic;margin:1.25rem 0 0}
+h3.day .n{font-family:"IBM Plex Mono",monospace;font-size:11px;font-style:normal;font-weight:400;color:var(--dim)}
+h3.day .rule{flex:1;height:1px;background:var(--border)}
+article{display:flex;align-items:flex-start;gap:.75rem;border-bottom:1px solid var(--border);padding:1rem 0}
+article.read{opacity:.55}
+article .body{flex:1;min-width:0}
+.meta{font-family:"IBM Plex Mono",monospace;font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);margin:0}
+.meta .source{font-weight:600;color:var(--text)}
+.meta .new{color:var(--accent);font-weight:600;margin-left:.5rem}
+a.title{display:block;margin-top:.25rem;font-size:19px;font-weight:500;line-height:1.3;color:var(--text);text-decoration:none}
+a.title:hover{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:4px}
+article.big a.title{font-size:26px;line-height:1.15}
+@media(min-width:640px){article.big a.title{font-size:32px}}
+.nugget-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem .625rem;margin-top:.375rem}
+.topic-tag{flex-shrink:0;border:1px solid var(--accent);border-radius:999px;padding:.125rem .5rem;font-family:"IBM Plex Mono",monospace;font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:.03em;color:var(--accent)}
+.nugget{flex:1;min-width:12rem;margin:0;font-style:italic;font-size:15px;line-height:1.35;color:var(--dim)}
+article.big .nugget{font-size:17px}
+.marks{display:flex;flex-direction:column;gap:.25rem;padding-top:.25rem;flex-shrink:0}
+.marks button{width:2.25rem;height:2.25rem;border:0;border-radius:999px;display:flex;align-items:center;justify-content:center;color:var(--dim)}
+.marks button[aria-pressed="true"]{color:var(--accent)}
+.empty{padding:2.5rem 0;text-align:center;font-size:18px;font-style:italic;color:var(--dim)}
+footer{margin-top:3rem;border-top:1px solid var(--border);padding-top:1.25rem}
+footer h2{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.18em;color:var(--dim);margin:0}
+.roster{display:grid;gap:1rem;margin-top:.75rem}
+@media(min-width:640px){.roster{grid-template-columns:1fr 1fr}}
+.roster .cat{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;text-transform:uppercase;margin:0}
+.roster .names{margin:.25rem 0 0;font-size:15px;line-height:1.6;color:var(--dim)}
+.foot-note{margin-top:1.25rem;font-family:"IBM Plex Mono",monospace;font-size:11px;line-height:1.7;color:var(--dim)}
+.foot-note a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+  <header class="masthead">
+    <p class="kicker" id="today"></p>
+    <h1>The Edge, this morning</h1>
+    <p class="tagline">Read the source. Skip the opinions.</p>
+    <p class="counts" id="counts">Frontier labs, trusted voices, X authorities — originals only.</p>
+    <p class="updated" id="updated" role="status"></p>
+  </header>
+  <div id="app"><p class="empty">Loading the stream…</p></div>
+  <footer id="footer" hidden>
+    <h2>The authority roster</h2>
+    <div class="roster" id="roster"></div>
+    <p class="foot-note">
+      By Bharanitharan Ragunathan. Refreshed every morning (Asia/Kolkata): the full stream mirrors the
+      AI Edge Portal in Muse and syncs here daily. Each piece carries one topic tag and a one-line
+      nugget; sort by date or by topic, or tap a topic to filter. Every title links to the original —
+      read it at the source. Bookmarks and read marks stay in your browser.
+    </p>
+  </footer>
+</main>
+<script>
+"use strict";
+const DAY = 24 * 60 * 60 * 1000;
+const FILTERS = [
+  { key: "all", label: "All" },
+  { key: "labs", label: "Labs & companies" },
+  { key: "voices", label: "Substack voices" },
+  { key: "x", label: "X posts" },
+  { key: "papers", label: "White papers" },
+  { key: "saved", label: "Saved" },
+];
+const CATEGORY_LABEL = { labs: "Lab", voices: "Voice", x: "X", papers: "Paper" };
+const state = { filter: "all", topic: "all", sort: "date", search: "", filtersOpen: false };
+let data = null;
+const marks = {
+  saved: new Set(JSON.parse(localStorage.getItem("ai-edge-saved") || "[]")),
+  read: new Set(JSON.parse(localStorage.getItem("ai-edge-read") || "[]")),
+};
+function persistMarks() {
+  localStorage.setItem("ai-edge-saved", JSON.stringify([...marks.saved]));
+  localStorage.setItem("ai-edge-read", JSON.stringify([...marks.read]));
+}
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const itemTime = (i) => Date.parse(i.publishedAt ?? i.firstSeenAt);
+function whenLabel(item, now) {
+  if (!item.publishedAt) return "spotted " + new Date(item.firstSeenAt).toLocaleDateString("en-IN", { day: "numeric", month: "short" });
+  const t = itemTime(item), diff = now - t;
+  const date = new Date(t).toLocaleDateString("en-IN", { day: "numeric", month: "short" });
+  if (diff < 60 * 60 * 1000) return "within the hour";
+  if (diff < DAY) return Math.max(1, Math.round(diff / 3600000)) + "h ago";
+  if (diff < 2 * DAY) return "yesterday · " + date;
+  return date;
+}
+function leadItems(items, now) {
+  const fresh = items.filter((i) => i.tier === 1 && i.publishedAt && now - itemTime(i) < 3 * DAY && !marks.read.has(i.url));
+  const pool = fresh.length ? fresh : items.filter((i) => i.tier === 1 && i.publishedAt);
+  const ranked = [...pool].sort((a, b) =>
+    itemTime(b) + (b.category === "labs" || b.category === "papers" ? 12 * 3600000 : 0) -
+    (itemTime(a) + (a.category === "labs" || a.category === "papers" ? 12 * 3600000 : 0)));
+  const picked = [], used = new Set();
+  for (const i of ranked) {
+    if (used.has(i.source)) continue;
+    used.add(i.source); picked.push(i);
+    if (picked.length >= 5) break;
+  }
+  return picked;
+}
+function row(item, now, big) {
+  const saved = marks.saved.has(item.url), read = marks.read.has(item.url);
+  const isNew = item.publishedAt && now - itemTime(item) < DAY;
+  return `<article class="${big ? "big " : ""}${read ? "read" : ""}">
+    <div class="body">
+      <p class="meta"><span class="source">${esc(item.source)}</span> · ${CATEGORY_LABEL[item.category]} · ${whenLabel(item, now)}${isNew ? '<span class="new">● New</span>' : ""}</p>
+      <a class="title" href="${esc(item.url)}" target="_blank" rel="noreferrer">${esc(item.title)}</a>
+      ${item.topic || item.nugget ? `<div class="nugget-row">
+        ${item.topic ? `<button type="button" class="topic-tag" data-topic="${esc(item.topic)}" aria-label="Filter by topic: ${esc(item.topic)}">${esc(item.topic)}</button>` : ""}
+        ${item.nugget ? `<p class="nugget">${esc(item.nugget)}</p>` : ""}
+      </div>` : ""}
+    </div>
+    <div class="marks">
+      <button type="button" data-mark="saved" data-url="${esc(item.url)}" aria-pressed="${saved}" aria-label="${saved ? "Remove bookmark" : "Bookmark"}: ${esc(item.title)}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="${saved ? "currentColor" : "none"}" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>
+      </button>
+      <button type="button" data-mark="read" data-url="${esc(item.url)}" aria-pressed="${read}" aria-label="${read ? "Mark unread" : "Mark read"}: ${esc(item.title)}">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" opacity="${read ? 1 : 0.45}"><path d="M4 12.5l5 5L20 6.5"/></svg>
+      </button>
+    </div>
+  </article>`;
+}
+function render() {
+  const app = document.getElementById("app");
+  if (!data) return;
+  const now = Date.now();
+  const items = data.items;
+  const topicCounts = new Map();
+  for (const i of items) if (i.topic) topicCounts.set(i.topic, (topicCounts.get(i.topic) ?? 0) + 1);
+  const topicsPresent = data.topics.filter((t) => topicCounts.has(t));
+  const newCount = items.filter((i) => i.publishedAt && now - itemTime(i) < DAY).length;
+  document.getElementById("counts").textContent =
+    `${newCount} new in the last 24 hours · ${items.length} pieces · ${topicsPresent.length} topics covered`;
+  document.getElementById("updated").textContent =
+    "Updated " + new Date(data.generatedAt).toLocaleString("en-IN", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit", timeZone: "Asia/Kolkata" }) + " IST · full stream, by date";
+
+  const lead = leadItems(items, now);
+  const showLead = state.filter === "all" && state.topic === "all" && state.sort === "date" && !state.search.trim();
+  const leadUrls = new Set(lead.map((i) => i.url));
+  const q = state.search.trim().toLowerCase();
+  const visible = items.filter((i) => {
+    if (state.filter === "saved" && !marks.saved.has(i.url)) return false;
+    if (state.filter !== "all" && state.filter !== "saved" && i.category !== state.filter) return false;
+    if (state.topic !== "all" && i.topic !== state.topic) return false;
+    if (showLead && leadUrls.has(i.url)) return false;
+    if (q && !`${i.title} ${i.source} ${i.topic ?? ""} ${i.nugget ?? ""}`.toLowerCase().includes(q)) return false;
+    return true;
+  }).sort((a, b) => itemTime(b) - itemTime(a));
+
+  const groups = [];
+  if (state.sort === "topic") {
+    for (const t of [...data.topics, "Untagged yet"]) {
+      const inTopic = visible.filter((i) => (i.topic ?? "Untagged yet") === t);
+      if (inTopic.length) groups.push({ label: t, items: inTopic });
+    }
+  } else {
+    const startOf = (d) => new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+    for (const i of visible) {
+      const d = new Date(itemTime(i));
+      const diffDays = Math.round((startOf(new Date(now)) - startOf(d)) / DAY);
+      const label = diffDays <= 0 ? "Today" : diffDays === 1 ? "Yesterday"
+        : d.toLocaleDateString("en-IN", { weekday: "long", day: "numeric", month: "long" });
+      const last = groups[groups.length - 1];
+      if (last && last.label === label) last.items.push(i); else groups.push({ label, items: [i] });
+    }
+  }
+
+  const summary = [
+    FILTERS.find((f) => f.key === state.filter)?.label ?? "All",
+    state.topic === "all" ? "All topics" : state.topic,
+    state.sort === "date" ? "By date" : "By topic",
+    ...(state.search.trim() ? [`“${state.search.trim()}”`] : []),
+  ].join(" · ");
+  const hasActive = state.filter !== "all" || state.topic !== "all" || state.sort !== "date" || state.search.trim() !== "";
+  const countFor = (key) => key === "saved" ? items.filter((i) => marks.saved.has(i.url)).length
+    : items.filter((i) => i.category === key).length;
+
+  app.innerHTML = `
+  <div class="filters-bar">
+    <div class="filters-row">
+      <button type="button" id="filters-toggle" aria-expanded="${state.filtersOpen}" aria-controls="filters-panel" aria-label="${state.filtersOpen ? "Hide filters" : "Show filters"}">
+        <span class="label">Filters</span><span id="filter-summary">${esc(summary)}</span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform:rotate(${state.filtersOpen ? 180 : 0}deg)"><path d="M5 9l7 7 7-7"/></svg>
+      </button>
+      ${hasActive ? '<button type="button" class="chip" id="clear-filters" aria-label="Clear filters and search">Clear</button>' : ""}
+    </div>
+    ${state.filtersOpen ? `<div id="filters-panel">
+      <div class="chips" role="group" aria-label="Filter by source type">
+        ${FILTERS.map((f) => `<button type="button" class="chip" data-filter="${f.key}" aria-pressed="${state.filter === f.key}">${f.label}${f.key !== "all" ? `<span class="n">${countFor(f.key)}</span>` : ""}</button>`).join("")}
+      </div>
+      <div class="chips">
+        <span class="group-label">Sort</span>
+        <span class="sort-group" role="group" aria-label="Sort the stream">
+          <button type="button" class="chip" data-sort="date" aria-pressed="${state.sort === "date"}">By date</button>
+          <button type="button" class="chip" data-sort="topic" aria-pressed="${state.sort === "topic"}">By topic</button>
+        </span>
+      </div>
+      ${topicsPresent.length ? `<div class="chips" role="group" aria-label="Filter by topic">
+        <button type="button" class="chip topic" data-topic-chip="all" aria-pressed="${state.topic === "all"}">All topics</button>
+        ${topicsPresent.map((t) => `<button type="button" class="chip topic" data-topic-chip="${esc(t)}" aria-pressed="${state.topic === t}">${esc(t)}<span class="n">${topicCounts.get(t)}</span></button>`).join("")}
+      </div>` : ""}
+      <input type="search" id="search" aria-label="Search titles, sources, topics and nuggets" placeholder="Search titles, labs, topics, nuggets…" value="${esc(state.search)}">
+      <div class="done-row"><button type="button" class="chip" id="filters-done">Done</button></div>
+    </div>` : ""}
+  </div>
+  ${showLead && lead.length ? `<section aria-label="Lead pieces">
+    <h2 class="section lead">Lead<span class="rule"></span></h2>
+    ${lead.map((i, idx) => row(i, now, idx === 0)).join("")}
+  </section>` : ""}
+  <section aria-label="Latest pieces">
+    <h2 class="section">${esc(state.topic !== "all" ? state.topic
+      : state.filter === "all" && !state.search.trim() ? (state.sort === "topic" ? "The stream, by topic" : "The stream")
+      : FILTERS.find((f) => f.key === state.filter)?.label)}<span class="rule"></span><span>${visible.length}</span></h2>
+    ${visible.length === 0 ? `<p class="empty">${state.filter === "x"
+      ? "No X posts in the stream yet — the daily scout brings them in after each refresh."
+      : state.filter === "saved"
+        ? "Nothing bookmarked yet. Tap the bookmark on any piece to keep it here."
+        : "Nothing matches. Try a different topic, filter or search."}</p>`
+      : groups.map((g) => `<h3 class="day">${esc(g.label)}<span class="n">${g.items.length}</span><span class="rule"></span></h3>${g.items.map((i) => row(i, now, false)).join("")}`).join("")}
+  </section>`;
+
+  document.getElementById("filters-toggle").addEventListener("click", () => { state.filtersOpen = !state.filtersOpen; render(); });
+  document.getElementById("clear-filters")?.addEventListener("click", () => {
+    Object.assign(state, { filter: "all", topic: "all", sort: "date", search: "", filtersOpen: false }); render();
+  });
+  app.querySelectorAll("[data-filter]").forEach((b) => b.addEventListener("click", () => {
+    state.filter = b.dataset.filter; state.filtersOpen = false; render();
+  }));
+  app.querySelectorAll("[data-sort]").forEach((b) => b.addEventListener("click", () => {
+    state.sort = b.dataset.sort; state.filtersOpen = false; render();
+  }));
+  app.querySelectorAll("[data-topic-chip]").forEach((b) => b.addEventListener("click", () => {
+    const t = b.dataset.topicChip;
+    state.topic = state.topic === t ? "all" : t; state.filtersOpen = false; render();
+  }));
+  app.querySelectorAll("[data-topic]").forEach((b) => b.addEventListener("click", () => {
+    state.topic = state.topic === b.dataset.topic ? "all" : b.dataset.topic; render();
+  }));
+  app.querySelectorAll("[data-mark]").forEach((b) => b.addEventListener("click", () => {
+    const set = marks[b.dataset.mark];
+    set.has(b.dataset.url) ? set.delete(b.dataset.url) : set.add(b.dataset.url);
+    persistMarks(); render();
+  }));
+  const search = document.getElementById("search");
+  search?.addEventListener("input", () => {
+    state.search = search.value;
+    const pos = search.selectionStart;
+    render();
+    const next = document.getElementById("search");
+    next?.focus(); next?.setSelectionRange(pos, pos);
+  });
+  search?.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") { state.filtersOpen = false; render(); }
+  });
+  document.getElementById("filters-done")?.addEventListener("click", () => { state.filtersOpen = false; render(); });
+
+  const roster = document.getElementById("roster");
+  roster.innerHTML = ["labs", "voices", "papers", "x"].map((cat) => {
+    const names = data.sources.filter((s) => s.category === cat).map((s) => s.name);
+    if (!names.length) return "";
+    const label = cat === "labs" ? "Labs & companies" : cat === "voices" ? "Substack voices" : cat === "papers" ? "White papers" : "X";
+    return `<div><p class="cat">${label}</p><p class="names">${esc(names.join(" · "))}</p></div>`;
+  }).join("");
+  document.getElementById("footer").hidden = false;
+}
+
+document.getElementById("today").textContent =
+  new Date().toLocaleDateString("en-IN", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+fetch("data.json", { cache: "no-cache" })
+  .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then((d) => { data = d; render(); })
+  .catch(() => {
+    document.getElementById("app").innerHTML =
+      '<p class="empty">The stream couldn\'t load. <a href="" style="color:var(--accent)">Try again</a></p>';
+  });
+</script>
+</body>
+</html>
