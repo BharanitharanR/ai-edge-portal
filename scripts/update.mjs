@@ -1,11 +1,12 @@
 // Daily updater for the public AI Edge Portal (GitHub Pages).
 //
 // Mirrors the Muse portal's sourcing exactly: the same authority roster,
-// feed caps, frontier filter, 21-day window and topic taxonomy. It merges
-// fresh feed items into data.json while preserving:
-//   - topic tags / nuggets already enriched by the Muse portal, and
-//   - scout/search items feeds cannot provide (X posts, Anthropic,
-//     Microsoft AI, Meta AI, xAI white papers) for 45 days.
+// feed caps, frontier filter, 21-day intake window and topic taxonomy.
+// The portal is history (ai_edge_daily_urls skill): it merges fresh feed
+// items into data.json append-only and never deletes old items, preserving
+// topic tags / nuggets already enriched by the Muse portal. Duplicates
+// are dropped by canonical URL, then by title core. Order is always
+// published date descending: today, yesterday, earlier.
 // The Muse portal also publishes its full snapshot to data.json after each
 // daily scout, so this script is the independent safety net that keeps the
 // public page current even if that publish is delayed.
@@ -169,7 +170,13 @@ async function fetchFeed(src) {
 }
 
 const existing = JSON.parse(await readFile(new URL("../data.json", import.meta.url), "utf8").catch(() => '{"items":[]}'));
-const byUrl = new Map((existing.items ?? []).map((i) => [i.url, i]));
+// Key history by canonical URL so utm/www/trailing-slash variants of an
+// already-saved link are recognised as duplicates, not re-added.
+const byUrl = new Map();
+for (const i of existing.items ?? []) {
+  const key = canonical(i.url) ?? i.url;
+  if (!byUrl.has(key)) byUrl.set(key, { ...i, url: key });
+}
 
 const settled = await Promise.allSettled(FEEDS.map(fetchFeed));
 const fresh = [];
@@ -187,8 +194,6 @@ if (feedsOk === 0) {
   process.exit(1);
 }
 
-const feedNames = new Set(FEEDS.map((f) => f.name));
-const freshUrls = new Set(fresh.map((i) => i.url));
 const merged = new Map();
 
 // Fresh feed items win on facts; enriched topic/nugget from the Muse
@@ -203,33 +208,29 @@ for (const item of fresh) {
   });
 }
 
-// Keep scout/search items (X, feed-less labs, white papers) for 45 days;
-// feed items that fall out of the current window leave the stream.
-for (const item of existing.items ?? []) {
-  if (merged.has(item.url) || freshUrls.has(item.url)) continue;
-  if (feedNames.has(item.source)) continue;
-  const seen = Date.parse(item.publishedAt ?? item.firstSeenAt ?? 0);
-  if (Date.now() - seen < 45 * DAY) merged.set(item.url, item);
+// History is append-only: every item already in data.json stays, however
+// old, whether it came from a feed or the scout. Nothing expires.
+let duplicatesSkipped = 0;
+for (const [key, item] of byUrl) {
+  if (merged.has(key)) continue; // already refreshed from today's feed
+  merged.set(key, item);
 }
 
 const core = (t) =>
   t.split(/[|—–]/)[0].toLowerCase().replace(/[^a-z0-9 ]/g, " ").replace(/\s+/g, " ").trim();
 const seenCore = new Set();
 const items = [...merged.values()]
-  .sort((a, b) => {
-    const da = a.publishedAt ? 1 : 0;
-    const db = b.publishedAt ? 1 : 0;
-    if (da !== db) return db - da;
-    return Date.parse(b.publishedAt ?? b.firstSeenAt) - Date.parse(a.publishedAt ?? a.firstSeenAt);
-  })
+  .sort((a, b) =>
+    Date.parse(b.publishedAt ?? b.firstSeenAt ?? 0) -
+    Date.parse(a.publishedAt ?? a.firstSeenAt ?? 0))
   .filter((i) => {
     const c = core(i.title);
     if (c.length < 12) return true;
-    if (seenCore.has(c)) return false;
+    if (seenCore.has(c)) { duplicatesSkipped += 1; return false; }
     seenCore.add(c);
     return true;
-  })
-  .slice(0, 300);
+  });
+  // No cap: history keeps growing, ordered today -> yesterday -> earlier.
 
 const snapshot = {
   generatedAt: new Date().toISOString(),
@@ -244,4 +245,5 @@ const snapshot = {
 };
 
 await writeFile(new URL("../data.json", import.meta.url), `${JSON.stringify(snapshot, null, 2)}\n`);
-console.log(`Wrote data.json: ${items.length} pieces from ${feedsOk}/${FEEDS.length} feeds.`);
+const newCount = items.filter((i) => !byUrl.has(i.url)).length;
+console.log(`Wrote data.json: ${items.length} pieces in history (${newCount} new, ${duplicatesSkipped} duplicates skipped) from ${feedsOk}/${FEEDS.length} feeds.`);
