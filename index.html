@@ -326,6 +326,23 @@ fetch("data.json", { cache: "no-cache" })
       '<p class="empty">The stream couldn\'t load. <a href="" style="color:var(--accent)">Try again</a></p>';
   });
 </script>
+<script>
+// Outbound article clicks -> GoatCounter events.
+// Delegated listener: portal rows render after page load, so
+// data-goatcounter-click binding on load would miss them.
+document.addEventListener("click", function (e) {
+  var a = e.target.closest && e.target.closest("a.title[href]");
+  if (!a || !window.goatcounter || !window.goatcounter.count) return;
+  var host = "";
+  try { host = new URL(a.href).hostname.replace(/^www\./, ""); } catch (_) {}
+  window.goatcounter.count({
+    path: "out-" + (host || "link"),
+    title: (a.textContent || "").trim().slice(0, 200),
+    event: true,
+    no_session: true
+  });
+});
+</script>
 <script data-goatcounter="https://aiedgeportal.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
