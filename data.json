@@ -1,115 +1,116 @@
 {
-  "generatedAt": "2026-12-23T02:36:47.122Z",
+  "generatedAt": "2026-12-23T02:39:42.971Z",
+  "publicUrl": "https://bharanitharanr.github.io/ai-edge-portal/",
   "items": [
     {
-      "category": "voices",
-      "firstSeenAt": "2026-12-23T01:53:39.928Z",
-      "nugget": "Simon Willison’s llm-anthropic update adds Claude Opus 5.6 and Sonnet 5.6, signalling both Anthropic models are now supported there.",
-      "publishedAt": "2026-12-22T23:53:09.000Z",
-      "source": "Simon Willison",
-      "tier": 2,
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
       "title": "llm-anthropic 0.32",
-      "topic": "Models & reasoning",
-      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-23T01:53:39.903Z",
-      "nugget": "OpenAI’s updated ChatGPT for Financial Services pairs GPT-6.3 Astra with stronger financial reasoning, improved search, company-screening tools and expanded financial data.",
-      "publishedAt": "2026-12-22T19:00:00.000Z",
-      "source": "OpenAI",
-      "tier": 1,
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "topic": "Products & industry",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates"
-    },
-    {
+      "source": "Simon Willison",
       "category": "voices",
+      "tier": 2,
+      "publishedAt": "2026-12-22T23:53:09.000Z",
       "firstSeenAt": "2026-12-23T01:53:39.928Z",
-      "nugget": "Sergey Levine discusses whether general-purpose robotics could be unlocked in 2027, described here as AI’s most important and neglected trend.",
-      "publishedAt": "2026-12-22T17:17:06.000Z",
-      "source": "Dwarkesh Patel",
-      "tier": 1,
-      "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
-      "topic": "Robotics & world models",
-      "url": "https://www.dwarkesh.com/p/sergey-levine-2"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-23T01:53:39.903Z",
-      "nugget": "Google Research explores embedding-free topic discovery for Google Shopping, potentially offering another way to identify topics without relying on embeddings.",
-      "publishedAt": "2026-12-22T15:57:40.000Z",
-      "source": "Google Research",
-      "tier": 2,
-      "title": "Embedding-free topic discovery in Google Shopping",
       "topic": "Models & reasoning",
-      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping"
+      "nugget": "Simon Willison’s llm-anthropic update adds Claude Opus 5.6 and Sonnet 5.6, signalling both Anthropic models are now supported there."
     },
     {
-      "category": "labs",
-      "firstSeenAt": "2026-12-23T01:53:39.903Z",
-      "nugget": "Google DeepMind gives an early assessment of its built-in real-time security oversight agent for AI agents, exploring automated monitoring for agent safety.",
-      "publishedAt": "2026-12-22T14:02:46.000Z",
-      "source": "Google DeepMind",
-      "tier": 1,
-      "title": "Bringing real-time security oversight to AI agents",
-      "topic": "Evals, safety & alignment",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-23T01:53:39.903Z",
-      "nugget": "Mistral Discovery is Mistral’s new science team building open models, datasets and tools with scientists across physics, chemistry and mathematics.",
-      "publishedAt": "2026-12-22T12:00:42.000Z",
-      "source": "Mistral AI",
-      "tier": 1,
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "topic": "AI for science",
-      "url": "https://mistral.ai/news/mistral-discovery"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-23T01:53:39.903Z",
-      "nugget": "OpenAI updates its safety-case approach, explaining how alignment, containment and monitoring assessments help decide when to start or pause training.",
-      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "source": "OpenAI",
-      "tier": 1,
-      "title": "An update on OpenAI’s approach to safety cases",
-      "topic": "Evals, safety & alignment",
-      "url": "https://openai.com/index/openai-safety-cases-update"
-    },
-    {
-      "category": "voices",
-      "firstSeenAt": "2026-12-22T09:39:30.024Z",
-      "nugget": "Claude Opus 5.6 and Sonnet 5.6 reportedly lead on intelligence and cost efficiency, while developers push back on Anthropic's pretraining safeguards.",
-      "publishedAt": "2026-12-22T03:18:21.000Z",
-      "source": "Latent Space · swyx & Alessio",
-      "tier": 1,
-      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
-      "topic": "Models & reasoning",
-      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6"
-    },
-    {
       "category": "labs",
-      "firstSeenAt": "2026-12-23T01:53:39.903Z",
-      "nugget": "OpenAI is opening a Toronto office and hiring locally, highlighting Canadian companies using AI for inventory management and financial-document review.",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "source": "OpenAI",
       "tier": 1,
-      "title": "Opening an OpenAI Office in Canada",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "firstSeenAt": "2026-12-23T01:53:39.903Z",
       "topic": "Products & industry",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+      "nugget": "OpenAI’s updated ChatGPT for Financial Services pairs GPT-6.3 Astra with stronger financial reasoning, improved search, company-screening tools and expanded financial data."
     },
     {
-      "category": "papers",
-      "firstSeenAt": "2026-12-23T01:53:39.903Z",
-      "nugget": "Apple researchers introduce CoGR, using reinforcement learning to co-evolve a generative retriever for first-stage search and advertising candidate selection.",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "source": "Apple ML Research",
+      "url": "https://www.dwarkesh.com/p/sergey-levine-2",
+      "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+      "source": "Dwarkesh Patel",
+      "category": "voices",
+      "tier": 1,
+      "publishedAt": "2026-12-22T17:17:06.000Z",
+      "firstSeenAt": "2026-12-23T01:53:39.928Z",
+      "topic": "Robotics & world models",
+      "nugget": "Sergey Levine discusses whether general-purpose robotics could be unlocked in 2027, described here as AI’s most important and neglected trend."
+    },
+    {
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping",
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "source": "Google Research",
+      "category": "labs",
       "tier": 2,
+      "publishedAt": "2026-12-22T15:57:40.000Z",
+      "firstSeenAt": "2026-12-23T01:53:39.903Z",
+      "topic": "Models & reasoning",
+      "nugget": "Google Research explores embedding-free topic discovery for Google Shopping, potentially offering another way to identify topics without relying on embeddings."
+    },
+    {
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "title": "Bringing real-time security oversight to AI agents",
+      "source": "Google DeepMind",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": "2026-12-22T14:02:46.000Z",
+      "firstSeenAt": "2026-12-23T01:53:39.903Z",
+      "topic": "Evals, safety & alignment",
+      "nugget": "Google DeepMind gives an early assessment of its built-in real-time security oversight agent for AI agents, exploring automated monitoring for agent safety."
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "source": "Mistral AI",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": "2026-12-22T12:00:42.000Z",
+      "firstSeenAt": "2026-12-23T01:53:39.903Z",
+      "topic": "AI for science",
+      "nugget": "Mistral Discovery is Mistral’s new science team building open models, datasets and tools with scientists across physics, chemistry and mathematics."
+    },
+    {
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "source": "OpenAI",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "firstSeenAt": "2026-12-23T01:53:39.903Z",
+      "topic": "Evals, safety & alignment",
+      "nugget": "OpenAI updates its safety-case approach, explaining how alignment, containment and monitoring assessments help decide when to start or pause training."
+    },
+    {
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "source": "Latent Space · swyx & Alessio",
+      "category": "voices",
+      "tier": 1,
+      "publishedAt": "2026-12-22T03:18:21.000Z",
+      "firstSeenAt": "2026-12-22T09:39:30.024Z",
+      "topic": "Models & reasoning",
+      "nugget": "Claude Opus 5.6 and Sonnet 5.6 reportedly lead on intelligence and cost efficiency, while developers push back on Anthropic's pretraining safeguards."
+    },
+    {
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "title": "Opening an OpenAI Office in Canada",
+      "source": "OpenAI",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "firstSeenAt": "2026-12-23T01:53:39.903Z",
+      "topic": "Products & industry",
+      "nugget": "OpenAI is opening a Toronto office and hiring locally, highlighting Canadian companies using AI for inventory management and financial-document review."
+    },
+    {
+      "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
       "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+      "source": "Apple ML Research",
+      "category": "papers",
+      "tier": 2,
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "firstSeenAt": "2026-12-23T01:53:39.903Z",
       "topic": "Context & memory",
-      "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever"
+      "nugget": "Apple researchers introduce CoGR, using reinforcement learning to co-evolve a generative retriever for first-stage search and advertising candidate selection."
     },
     {
       "category": "x",
@@ -134,141 +135,207 @@
       "url": "https://x.com/sama/status/2135179055028662577"
     },
     {
-      "category": "voices",
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "Simon Willison examines Claude 5.6 Sonnet and Opus, raising questions about Anthropic's conditions for letting them work for users.",
-      "publishedAt": "2026-12-21T23:47:39.000Z",
-      "source": "Simon Willison",
-      "tier": 2,
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
       "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "source": "Simon Willison",
+      "category": "voices",
+      "tier": 2,
+      "publishedAt": "2026-12-21T23:47:39.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
       "topic": "Models & reasoning",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6"
+      "nugget": "Simon Willison examines Claude 5.6 Sonnet and Opus, raising questions about Anthropic's conditions for letting them work for users."
     },
     {
-      "category": "voices",
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "Sebastian Raschka asks whether learning to code is still worthwhile in the age of AI, a pressing education and career question.",
-      "publishedAt": "2026-12-21T23:10:40.000Z",
-      "source": "Ahead of AI · Sebastian Raschka",
-      "tier": 1,
+      "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
       "title": "Is It Still Worth Learning to Code in the Age of AI?",
-      "topic": "Policy & society",
-      "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42"
-    },
-    {
-      "category": "voices",
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "Sebastian Raschka covers looped Transformers, running Qwen4 on a DGX Spark, and the open-weight gap, linking architecture, hardware, and openness.",
-      "publishedAt": "2026-12-21T22:53:28.000Z",
       "source": "Ahead of AI · Sebastian Raschka",
+      "category": "voices",
       "tier": 1,
+      "publishedAt": "2026-12-21T23:10:40.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "topic": "Policy & society",
+      "nugget": "Sebastian Raschka asks whether learning to code is still worthwhile in the age of AI, a pressing education and career question."
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
       "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "source": "Ahead of AI · Sebastian Raschka",
+      "category": "voices",
+      "tier": 1,
+      "publishedAt": "2026-12-21T22:53:28.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
       "topic": "Open weights",
-      "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3"
+      "nugget": "Sebastian Raschka covers looped Transformers, running Qwen4 on a DGX Spark, and the open-weight gap, linking architecture, hardware, and openness."
     },
     {
-      "category": "voices",
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "Jared Friedman discusses how Y Combinator reinvented itself for AI, showing how established organisations are adapting to the technology.",
-      "publishedAt": "2026-12-21T19:58:55.000Z",
-      "source": "Latent Space · swyx & Alessio",
-      "tier": 1,
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator",
       "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-      "topic": "Products & industry",
-      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator"
-    },
-    {
+      "source": "Latent Space · swyx & Alessio",
       "category": "voices",
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "Ethan Mollick reflects on machines he built in his sleep, exploring what AI makes possible with little active effort.",
-      "publishedAt": "2026-12-21T19:38:51.000Z",
-      "source": "One Useful Thing · Ethan Mollick",
       "tier": 1,
+      "publishedAt": "2026-12-21T19:58:55.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "topic": "Products & industry",
+      "nugget": "Jared Friedman discusses how Y Combinator reinvented itself for AI, showing how established organisations are adapting to the technology."
+    },
+    {
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
       "title": "Machines I Built in My Sleep",
-      "topic": "Ideas & outlook",
-      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
-    },
-    {
-      "category": "labs",
+      "source": "One Useful Thing · Ethan Mollick",
+      "category": "voices",
+      "tier": 1,
+      "publishedAt": "2026-12-21T19:38:51.000Z",
       "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "Amazon Science explores extremely sparse supervision for LLM post-training, which could matter for training models with far less labelled guidance.",
-      "publishedAt": "2026-12-21T19:08:37.000Z",
-      "source": "Amazon Science",
-      "tier": 2,
+      "topic": "Ideas & outlook",
+      "nugget": "Ethan Mollick reflects on machines he built in his sleep, exploring what AI makes possible with little active effort."
+    },
+    {
+      "url": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training",
       "title": "Extremely sparse supervision in LLM post-training",
-      "topic": "Models & reasoning",
-      "url": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training"
-    },
-    {
+      "source": "Amazon Science",
       "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:53.065Z",
-      "nugget": "Hugging Face shows agentic control of a Microduck in Isaac Sim and on Jetson Orin Nano, linking prompts to robot action.",
-      "publishedAt": "2026-12-21T17:08:49.000Z",
-      "source": "Hugging Face",
       "tier": 2,
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "topic": "Robotics & world models",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.992Z",
-      "nugget": "OpenAI introduces Voyager, and the announcement matters as a signal of where the company is heading next.",
-      "publishedAt": "2026-12-21T14:00:00.000Z",
-      "source": "OpenAI",
-      "tier": 1,
-      "title": "Introducing OpenAI Voyager",
-      "topic": "Products & industry",
-      "url": "https://openai.com/index/voyager"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.992Z",
-      "nugget": "GPT-Ada is presented as helping physicists make progress on decades-old problems, suggesting AI can advance longstanding scientific research.",
-      "publishedAt": "2026-12-21T06:00:00.000Z",
-      "source": "OpenAI",
-      "tier": 1,
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "topic": "AI for science",
-      "url": "https://openai.com/index/gpt-ada-physics"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.992Z",
-      "nugget": "OpenAI explores what the next generation of game development could look like, signalling AI’s growing role in how games are made.",
-      "publishedAt": "2026-12-21T05:44:00.000Z",
-      "source": "OpenAI",
-      "tier": 1,
-      "title": "The next generation of game development",
-      "topic": "Multimodal & media",
-      "url": "https://openai.com/index/next-generation-game-development"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.992Z",
-      "nugget": "Hebbia reportedly reaches the right answer in 40% fewer steps with GPT-6.3, showing potential efficiency gains in AI-assisted work.",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "source": "OpenAI",
-      "tier": 1,
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "topic": "Products & industry",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.992Z",
-      "nugget": "OpenAI introduces GPT-6.2 Cyber and other cyber-critical models in Daybreak, signalling specialised models for important cybersecurity work.",
-      "publishedAt": "2026-12-21T00:00:00.000Z",
-      "source": "OpenAI",
-      "tier": 1,
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "publishedAt": "2026-12-21T19:08:37.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
       "topic": "Models & reasoning",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+      "nugget": "Amazon Science explores extremely sparse supervision for LLM post-training, which could matter for training models with far less labelled guidance."
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "source": "Hugging Face",
+      "category": "labs",
+      "tier": 2,
+      "publishedAt": "2026-12-21T17:08:49.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.065Z",
+      "topic": "Robotics & world models",
+      "nugget": "Hugging Face shows agentic control of a Microduck in Isaac Sim and on Jetson Orin Nano, linking prompts to robot action."
+    },
+    {
+      "url": "https://openai.com/index/voyager",
+      "title": "Introducing OpenAI Voyager",
+      "source": "OpenAI",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.992Z",
+      "topic": "Products & industry",
+      "nugget": "OpenAI introduces Voyager, and the announcement matters as a signal of where the company is heading next."
+    },
+    {
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "source": "OpenAI",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": "2026-12-21T06:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.992Z",
+      "topic": "AI for science",
+      "nugget": "GPT-Ada is presented as helping physicists make progress on decades-old problems, suggesting AI can advance longstanding scientific research."
+    },
+    {
+      "url": "https://openai.com/index/next-generation-game-development",
+      "title": "The next generation of game development",
+      "source": "OpenAI",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": "2026-12-21T05:44:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.992Z",
+      "topic": "Multimodal & media",
+      "nugget": "OpenAI explores what the next generation of game development could look like, signalling AI’s growing role in how games are made."
+    },
+    {
+      "category": "x",
+      "firstSeenAt": "2026-12-23T02:37:31.436Z",
+      "nugget": "Anthropic announces Claude Opus 5.6 and Sonnet 5.6, its newest models for coding, analysis and design.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "source": "Anthropic on X",
+      "tier": 1,
+      "title": "Claude Opus 5.6 and Sonnet 5.6 are here",
+      "topic": "Models & reasoning",
+      "url": "https://x.com/AnthropicAI/status/2135097431272693850"
+    },
+    {
+      "category": "x",
+      "firstSeenAt": "2026-12-23T02:37:31.436Z",
+      "nugget": "Sam Altman introduces GPT-Ada via Voyager, promising learnings will advance models available to everyone.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "source": "Sam Altman on X",
+      "tier": 1,
+      "title": "A very, very capable new model",
+      "topic": "Products & industry",
+      "url": "https://x.com/sama/status/2135018874408239401"
+    },
+    {
+      "category": "x",
+      "firstSeenAt": "2026-12-23T02:37:31.436Z",
+      "nugget": "OpenAI launches Voyager, giving selected companies and researchers early access to frontier model GPT-Ada.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "source": "OpenAI on X",
+      "tier": 1,
+      "title": "OpenAI Voyager and GPT-Ada announcement",
+      "topic": "Models & reasoning",
+      "url": "https://x.com/OpenAI/status/2135014455620846027"
+    },
+    {
+      "category": "papers",
+      "firstSeenAt": "2026-12-23T02:37:31.436Z",
+      "nugget": "OpenAI's GPT-Ada system card addendum details capability evaluations, including high biological-chemical and critical cybersecurity thresholds.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "source": "OpenAI",
+      "tier": 1,
+      "title": "Addendum to GPT-6.3 Astra System Card: GPT-Ada",
+      "topic": "Evals, safety & alignment",
+      "url": "https://deploymentsafety.openai.com/gpt-ada"
+    },
+    {
+      "category": "papers",
+      "firstSeenAt": "2026-12-23T02:37:31.436Z",
+      "nugget": "How Anthropic applies alignment interventions across pretraining, supervised fine-tuning and reinforcement learning for Claude.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "source": "Anthropic",
+      "tier": 1,
+      "title": "Anthropic's alignment training interventions",
+      "topic": "Evals, safety & alignment",
+      "url": "https://alignment.anthropic.com/training/interventions"
+    },
+    {
+      "category": "papers",
+      "firstSeenAt": "2026-12-23T02:37:31.436Z",
+      "nugget": "Four evaluation types guide Claude alignment training, while subtle or rare misbehavior may still escape detection.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "source": "Anthropic",
+      "tier": 1,
+      "title": "Anthropic's alignment evaluations",
+      "topic": "Evals, safety & alignment",
+      "url": "https://alignment.anthropic.com/training/evaluations"
+    },
+    {
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "source": "OpenAI",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.992Z",
+      "topic": "Products & industry",
+      "nugget": "Hebbia reportedly reaches the right answer in 40% fewer steps with GPT-6.3, showing potential efficiency gains in AI-assisted work."
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "source": "OpenAI",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.992Z",
+      "topic": "Models & reasoning",
+      "nugget": "OpenAI introduces GPT-6.2 Cyber and other cyber-critical models in Daybreak, signalling specialised models for important cybersecurity work."
     },
     {
       "category": "x",
       "firstSeenAt": "2026-12-22T09:41:40.375Z",
-      "nugget": "Claude announces Opus 5.6 and Sonnet 5.6, more intelligent models for coding, analysis and design with strong high-risk safeguards.",
+      "nugget": "Anthropic announces Opus 5.6 and Sonnet 5.6, stronger for coding, analysis and design, with safeguards in high-risk areas.",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "source": "Claude on X",
       "tier": 1,
@@ -279,24 +346,90 @@
     {
       "category": "x",
       "firstSeenAt": "2026-12-22T09:41:40.375Z",
-      "nugget": "Mollick says pre-release Opus 5.6 built novel games, a movie, and a brass-and-gears language model, signalling obvious capability takeoff.",
+      "nugget": "Mollick, after early access to Opus 5.6, says the takeoff in AI ability is now obvious.",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "source": "Ethan Mollick on X",
       "tier": 1,
-      "title": "I had a chance to try Opus 5.6 before release & the takeoff in AI ability is now obvious",
+      "title": "I had a chance to try Opus 5.6 before release",
       "topic": "Ideas & outlook",
       "url": "https://x.com/emollick/status/2135097816351699390"
     },
     {
-      "category": "x",
-      "firstSeenAt": "2026-12-22T02:58:46.599Z",
-      "nugget": "Altman shares OpenAI's claimed proof of the Birch and Swinnerton-Dyer rank conjecture, still awaiting independent verification.",
-      "publishedAt": "2026-12-20T00:00:00.000Z",
-      "source": "Sam Altman on X",
+      "category": "labs",
+      "firstSeenAt": "2026-12-22T09:41:40.375Z",
+      "nugget": "Anthropic researchers now manage agents doing most analysis and building work, while humans still decide what ships.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "source": "Anthropic",
       "tier": 1,
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "topic": "AI for science",
-      "url": "https://x.com/sama/status/2134459705598894566"
+      "title": "How AI is changing AI research",
+      "topic": "Agents & harnesses",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research"
+    },
+    {
+      "category": "labs",
+      "firstSeenAt": "2026-12-22T09:41:40.375Z",
+      "nugget": "A 14-day pause kept a new frontier model out of capabilities research while safety work continued, cutting such use sharply.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "source": "Anthropic",
+      "tier": 1,
+      "title": "Piloting a speed limit on AI self-improvement",
+      "topic": "Evals, safety & alignment",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    {
+      "category": "labs",
+      "firstSeenAt": "2026-12-22T09:41:40.376Z",
+      "nugget": "Two technical reports detail Anthropic's alignment training across pretraining, fine-tuning and RL, and how it evaluates misaligned behavior.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "source": "Anthropic",
+      "tier": 1,
+      "title": "Sharing our current approach to aligning Claude",
+      "topic": "Evals, safety & alignment",
+      "url": "https://www.anthropic.com/research/aligning-claude"
+    },
+    {
+      "category": "labs",
+      "firstSeenAt": "2026-12-22T09:41:40.376Z",
+      "nugget": "Constitution v2 clarifies Claude's character, including norms for collaborating autonomously with many other AI agents.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "source": "Anthropic",
+      "tier": 1,
+      "title": "Updating Claude's constitution",
+      "topic": "Evals, safety & alignment",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+    },
+    {
+      "category": "papers",
+      "firstSeenAt": "2026-12-22T09:41:40.377Z",
+      "nugget": "Full prerelease safety and alignment testing for Opus 5.6 and Sonnet 5.6, including biology, cyber and cryptography safeguards.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "source": "Anthropic",
+      "tier": 1,
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card",
+      "topic": "Evals, safety & alignment",
+      "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
+    },
+    {
+      "category": "papers",
+      "firstSeenAt": "2026-12-22T09:41:40.377Z",
+      "nugget": "OpenAI documents GPT-6.2 Cyber's exploit training, alignment evaluations, trusted-access controls and misuse monitoring for vetted defenders.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "source": "OpenAI",
+      "tier": 1,
+      "title": "GPT-6.2 Cyber System Card",
+      "topic": "Evals, safety & alignment",
+      "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber"
+    },
+    {
+      "category": "papers",
+      "firstSeenAt": "2026-12-23T02:37:31.436Z",
+      "nugget": "MemDelta compresses agent history into a fixed-size parametric memory, separating what to revise from how strongly to write.",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "source": "arXiv",
+      "tier": 1,
+      "title": "MemDelta: Learning Long-Term Parametric Memory for LLM Agents through Selective Delta-Rule Updates",
+      "topic": "Context & memory",
+      "url": "https://arxiv.org/abs/2612.32931"
     },
     {
       "category": "x",
@@ -310,26 +443,37 @@
       "url": "https://x.com/natolambert/status/2134628133315760500"
     },
     {
-      "category": "voices",
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "Nathan Lambert argues Anthropic’s guardrails against open science will rapidly increase AI risk, challenging assumptions about how safety restrictions work.",
-      "publishedAt": "2026-12-19T14:24:43.000Z",
-      "source": "Interconnects · Nathan Lambert",
+      "category": "x",
+      "firstSeenAt": "2026-12-22T02:58:46.599Z",
+      "nugget": "Altman shares OpenAI's claimed proof of the Birch and Swinnerton-Dyer rank conjecture, still awaiting independent verification.",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "source": "Sam Altman on X",
       "tier": 1,
-      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
-      "topic": "Evals, safety & alignment",
-      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "topic": "AI for science",
+      "url": "https://x.com/sama/status/2134459705598894566"
     },
     {
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "source": "Interconnects · Nathan Lambert",
       "category": "voices",
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "Live duplex AI from OpenAI, Google, and Thinking Machines, described as under minimum wage, suggests real-time voice AI is getting cheaper.",
-      "publishedAt": "2026-12-19T06:17:33.000Z",
-      "source": "Latent Space · swyx & Alessio",
       "tier": 1,
+      "publishedAt": "2026-12-19T14:24:43.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "topic": "Evals, safety & alignment",
+      "nugget": "Nathan Lambert argues Anthropic’s guardrails against open science will rapidly increase AI risk, challenging assumptions about how safety restrictions work."
+    },
+    {
+      "url": "https://latent.space/p/ainews-gpt-live-1-2",
       "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "source": "Latent Space · swyx & Alessio",
+      "category": "voices",
+      "tier": 1,
+      "publishedAt": "2026-12-19T06:17:33.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
       "topic": "Multimodal & media",
-      "url": "https://latent.space/p/ainews-gpt-live-1-2"
+      "nugget": "Live duplex AI from OpenAI, Google, and Thinking Machines, described as under minimum wage, suggests real-time voice AI is getting cheaper."
     },
     {
       "category": "x",
@@ -343,202 +487,257 @@
       "url": "https://x.com/ylecun/status/2134295429923676256"
     },
     {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.995Z",
-      "nugget": "Google Research argues Europe’s search data-sharing mandate puts users’ privacy at risk, highlighting a tension between regulation and privacy protection.",
-      "publishedAt": "2026-12-18T22:05:00.000Z",
-      "source": "Google Research",
-      "tier": 2,
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
       "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "source": "Google Research",
+      "category": "labs",
+      "tier": 2,
+      "publishedAt": "2026-12-18T22:05:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.995Z",
       "topic": "Policy & society",
-      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk"
+      "nugget": "Google Research argues Europe’s search data-sharing mandate puts users’ privacy at risk, highlighting a tension between regulation and privacy protection."
     },
     {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.995Z",
-      "nugget": "Gemini is used for mathematical proof discovery, suggesting AI can help researchers find and develop new mathematical arguments.",
-      "publishedAt": "2026-12-18T19:40:00.000Z",
-      "source": "Google Research",
-      "tier": 2,
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini",
       "title": "Mathematical proof discovery with Gemini",
-      "topic": "AI for science",
-      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "Finding communities in a token graph speeds up long-context LLM inference, potentially making very long inputs faster and more practical to process.",
-      "publishedAt": "2026-12-18T18:31:31.000Z",
-      "source": "Amazon Science",
-      "tier": 2,
-      "title": "Finding communities in a token graph speeds up long-context LLM inference",
-      "topic": "Context & memory",
-      "url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference"
-    },
-    {
-      "category": "voices",
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "Explores why Databricks open-sourced Unity Ontology, framing the context layer as a key battleground for AI systems.",
-      "publishedAt": "2026-12-18T17:59:00.000Z",
-      "source": "Latent Space · swyx & Alessio",
-      "tier": 1,
-      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
-      "topic": "Context & memory",
-      "url": "https://latent.space/p/databricks-unity-ontology"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:53.065Z",
-      "nugget": "Shows how a more modular Dynamo lets any inference engine run in its own container, simplifying deployment.",
-      "publishedAt": "2026-12-18T17:00:00.000Z",
-      "source": "NVIDIA Developer",
-      "tier": 2,
-      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
-      "topic": "Compute & infrastructure",
-      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.995Z",
-      "nugget": "Introduces Model Specializer for rapid AI prototyping, aiming to move development beyond a current bottleneck.",
-      "publishedAt": "2026-12-18T16:53:57.000Z",
       "source": "Google Research",
-      "tier": 2,
-      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-      "topic": "Models & reasoning",
-      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer"
-    },
-    {
       "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.993Z",
-      "nugget": "Reviews Google's 2026 research breakthroughs, presented in the context of the agentic era.",
-      "publishedAt": "2026-12-18T16:00:00.000Z",
-      "source": "Google AI",
-      "tier": 1,
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "topic": "Ideas & outlook",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review"
-    },
-    {
-      "category": "voices",
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "Announces llm-openai-via-codex 0.1a1, a release whose name suggests accessing OpenAI through Codex for agent workflows.",
-      "publishedAt": "2026-12-18T07:10:13.000Z",
-      "source": "Simon Willison",
       "tier": 2,
-      "title": "llm-openai-via-codex 0.1a1",
-      "topic": "Agents & harnesses",
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex"
-    },
-    {
-      "category": "papers",
+      "publishedAt": "2026-12-18T19:40:00.000Z",
       "firstSeenAt": "2026-12-22T02:57:52.995Z",
-      "nugget": "Studies scaling laws for speech-only language models, informing how such models might improve with scale.",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "source": "Apple ML Research",
-      "tier": 2,
-      "title": "Scaling Laws for Speech-Only Language Models",
-      "topic": "Models & reasoning",
-      "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models"
+      "topic": "AI for science",
+      "nugget": "Gemini is used for mathematical proof discovery, suggesting AI can help researchers find and develop new mathematical arguments."
     },
     {
+      "url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+      "title": "Finding communities in a token graph speeds up long-context LLM inference",
+      "source": "Amazon Science",
       "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:53.065Z",
-      "nugget": "Presents a single LoRA harness adapter for Qwen4, aimed at efficient agentic coding across reasoning levels.",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "source": "Hugging Face",
       "tier": 2,
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "topic": "Agents & harnesses",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:53.065Z",
-      "nugget": "Describes Granite Switch 4.1.2 as a way to augment frontier models, potentially extending their capabilities.",
-      "publishedAt": "2026-12-17T17:52:43.000Z",
-      "source": "Hugging Face",
-      "tier": 2,
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "topic": "Models & reasoning",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
-    },
-    {
-      "category": "labs",
+      "publishedAt": "2026-12-18T18:31:31.000Z",
       "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "NVIDIA Auto-Ontology aims to ground agents in business context, potentially making their actions more relevant and reliable for enterprise use.",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "source": "NVIDIA Developer",
-      "tier": 2,
-      "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
-      "topic": "Agents & harnesses",
-      "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "OpenShell and NVIDIA NeMo Relay focus on controlling and tracing durable simulation agents, helping developers manage longer-running agent workflows.",
-      "publishedAt": "2026-12-17T16:00:00.000Z",
-      "source": "NVIDIA Developer",
-      "tier": 2,
-      "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
-      "topic": "Agents & harnesses",
-      "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "Torch-TensorRT-RTX is presented for cutting diffusion model latency on RTX GPUs, which could make generation faster on local hardware.",
-      "publishedAt": "2026-12-17T16:00:00.000Z",
-      "source": "NVIDIA Developer",
-      "tier": 2,
-      "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
-      "topic": "Compute & infrastructure",
-      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.995Z",
-      "nugget": "This piece introduces Mistral 5 Nano and Flash, suggesting new model options whose details matter for choosing the right fit.",
-      "publishedAt": "2026-12-17T12:00:06.000Z",
-      "source": "Mistral AI",
-      "tier": 1,
-      "title": "Mistral 5. Nano and Flash",
-      "topic": "Models & reasoning",
-      "url": "https://mistral.ai/news/mistral-5"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.995Z",
-      "nugget": "Adding segmentation and text-free pointing for Molmo 3 in vLLM could make its visual understanding easier to deploy and use.",
-      "publishedAt": "2026-12-17T08:00:00.000Z",
-      "source": "Ai2 (Allen Institute)",
-      "tier": 2,
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "topic": "Multimodal & media",
-      "url": "https://allenai.org/blog/molmo3-vllm"
-    },
-    {
-      "category": "papers",
-      "firstSeenAt": "2026-12-22T02:57:52.995Z",
-      "nugget": "Apple explores relevance-gated personalization for Music search, balancing personal taste with current intent to improve search results.",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "source": "Apple ML Research",
-      "tier": 2,
-      "title": "Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search",
       "topic": "Context & memory",
-      "url": "https://machinelearning.apple.com/research/relevance-gated-personalization"
+      "nugget": "Finding communities in a token graph speeds up long-context LLM inference, potentially making very long inputs faster and more practical to process."
     },
     {
-      "category": "papers",
-      "firstSeenAt": "2026-12-22T02:57:52.995Z",
-      "nugget": "This work explores making mixture-of-experts models more efficient with speculative decoding via expert coactivation, potentially reducing inference cost.",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "source": "Apple ML Research",
+      "url": "https://latent.space/p/databricks-unity-ontology",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "source": "Latent Space · swyx & Alessio",
+      "category": "voices",
+      "tier": 1,
+      "publishedAt": "2026-12-18T17:59:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "topic": "Context & memory",
+      "nugget": "Explores why Databricks open-sourced Unity Ontology, framing the context layer as a key battleground for AI systems."
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo",
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "source": "NVIDIA Developer",
+      "category": "labs",
       "tier": 2,
-      "title": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.065Z",
+      "topic": "Compute & infrastructure",
+      "nugget": "Shows how a more modular Dynamo lets any inference engine run in its own container, simplifying deployment."
+    },
+    {
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "source": "Google Research",
+      "category": "labs",
+      "tier": 2,
+      "publishedAt": "2026-12-18T16:53:57.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.995Z",
       "topic": "Models & reasoning",
-      "url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding"
+      "nugget": "Introduces Model Specializer for rapid AI prototyping, aiming to move development beyond a current bottleneck."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "source": "Google AI",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.993Z",
+      "topic": "Ideas & outlook",
+      "nugget": "Reviews Google's 2026 research breakthroughs, presented in the context of the agentic era."
+    },
+    {
+      "category": "labs",
+      "firstSeenAt": "2026-12-22T02:57:52.992Z",
+      "nugget": "Measures human oversight when agents mediate AI research, examining how people stay in the loop.",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "source": "OpenAI",
+      "tier": 1,
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "topic": "Evals, safety & alignment",
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
+    },
+    {
+      "category": "labs",
+      "firstSeenAt": "2026-12-22T02:57:52.992Z",
+      "nugget": "Explains how OpenAI built Intelligent UI in ChatGPT, offering insight into designing AI product interfaces.",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "source": "OpenAI",
+      "tier": 1,
+      "title": "How we built Intelligent UI in ChatGPT",
+      "topic": "Products & industry",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "category": "labs",
+      "firstSeenAt": "2026-12-22T02:57:52.992Z",
+      "nugget": "Introduces GPT-Live-1.2 with full-duplex video, expanding live interaction between users and the model.",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "source": "OpenAI",
+      "tier": 1,
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "topic": "Multimodal & media",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+      "title": "llm-openai-via-codex 0.1a1",
+      "source": "Simon Willison",
+      "category": "voices",
+      "tier": 2,
+      "publishedAt": "2026-12-18T07:10:13.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "topic": "Agents & harnesses",
+      "nugget": "Announces llm-openai-via-codex 0.1a1, a release whose name suggests accessing OpenAI through Codex for agent workflows."
+    },
+    {
+      "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+      "title": "Scaling Laws for Speech-Only Language Models",
+      "source": "Apple ML Research",
+      "category": "papers",
+      "tier": 2,
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.995Z",
+      "topic": "Models & reasoning",
+      "nugget": "Studies scaling laws for speech-only language models, informing how such models might improve with scale."
+    },
+    {
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "source": "Hugging Face",
+      "category": "labs",
+      "tier": 2,
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.065Z",
+      "topic": "Agents & harnesses",
+      "nugget": "Presents a single LoRA harness adapter for Qwen4, aimed at efficient agentic coding across reasoning levels."
+    },
+    {
+      "category": "labs",
+      "firstSeenAt": "2026-12-22T09:41:40.377Z",
+      "nugget": "Claude will block LLM pretraining research and be trained to improve more slowly at AI research and development.",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "source": "Anthropic",
+      "tier": 1,
+      "title": "Expanding our safeguards on AI research",
+      "topic": "Policy & society",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "source": "Hugging Face",
+      "category": "labs",
+      "tier": 2,
+      "publishedAt": "2026-12-17T17:52:43.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.065Z",
+      "topic": "Models & reasoning",
+      "nugget": "Describes Granite Switch 4.1.2 as a way to augment frontier models, potentially extending their capabilities."
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology",
+      "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+      "source": "NVIDIA Developer",
+      "category": "labs",
+      "tier": 2,
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "topic": "Agents & harnesses",
+      "nugget": "NVIDIA Auto-Ontology aims to ground agents in business context, potentially making their actions more relevant and reliable for enterprise use."
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay",
+      "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+      "source": "NVIDIA Developer",
+      "category": "labs",
+      "tier": 2,
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "topic": "Agents & harnesses",
+      "nugget": "OpenShell and NVIDIA NeMo Relay focus on controlling and tracing durable simulation agents, helping developers manage longer-running agent workflows."
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx",
+      "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+      "source": "NVIDIA Developer",
+      "category": "labs",
+      "tier": 2,
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "topic": "Compute & infrastructure",
+      "nugget": "Torch-TensorRT-RTX is presented for cutting diffusion model latency on RTX GPUs, which could make generation faster on local hardware."
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-5",
+      "title": "Mistral 5. Nano and Flash",
+      "source": "Mistral AI",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": "2026-12-17T12:00:06.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.995Z",
+      "topic": "Models & reasoning",
+      "nugget": "This piece introduces Mistral 5 Nano and Flash, suggesting new model options whose details matter for choosing the right fit."
+    },
+    {
+      "url": "https://allenai.org/blog/molmo3-vllm",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "source": "Ai2 (Allen Institute)",
+      "category": "labs",
+      "tier": 2,
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.995Z",
+      "topic": "Multimodal & media",
+      "nugget": "Adding segmentation and text-free pointing for Molmo 3 in vLLM could make its visual understanding easier to deploy and use."
+    },
+    {
+      "url": "https://machinelearning.apple.com/research/relevance-gated-personalization",
+      "title": "Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search",
+      "source": "Apple ML Research",
+      "category": "papers",
+      "tier": 2,
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.995Z",
+      "topic": "Context & memory",
+      "nugget": "Apple explores relevance-gated personalization for Music search, balancing personal taste with current intent to improve search results."
+    },
+    {
+      "url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+      "title": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation",
+      "source": "Apple ML Research",
+      "category": "papers",
+      "tier": 2,
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.995Z",
+      "topic": "Models & reasoning",
+      "nugget": "This work explores making mixture-of-experts models more efficient with speculative decoding via expert coactivation, potentially reducing inference cost."
+    },
+    {
+      "category": "labs",
+      "firstSeenAt": "2026-12-22T09:41:40.377Z",
+      "nugget": "Agent teams mined public genomics data for hundreds of candidate biology discoveries, backed by up to $100 million in grants.",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "source": "Anthropic",
+      "tier": 1,
+      "title": "Introducing Claude Conjectures",
+      "topic": "AI for science",
+      "url": "https://www.anthropic.com/conjectures"
     },
     {
       "category": "papers",
@@ -552,356 +751,411 @@
       "url": "https://arxiv.org/abs/2612.29403v1"
     },
     {
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks",
+      "title": "Building planetary resilience against disease outbreaks",
+      "source": "Google Research",
+      "category": "labs",
+      "tier": 2,
+      "publishedAt": "2026-12-16T21:50:44.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.995Z",
+      "topic": "AI for science",
+      "nugget": "This piece focuses on building planetary resilience against disease outbreaks, an area where better preparation could protect public health."
+    },
+    {
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "source": "Google DeepMind",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.992Z",
+      "topic": "Multimodal & media",
+      "nugget": "Gemini Live 1 and Gemini Live Duplex 1 aim to advance natural conversations, potentially making voice interactions feel more fluid."
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills",
+      "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+      "source": "NVIDIA Developer",
+      "category": "labs",
+      "tier": 2,
+      "publishedAt": "2026-12-16T17:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "topic": "Agents & harnesses",
+      "nugget": "Verifiable, OCI-packaged skills aim to make agentic artifact distribution more secure, helping teams share agent capabilities with greater trust."
+    },
+    {
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "source": "Google DeepMind",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": "2026-12-16T16:00:35.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.992Z",
+      "topic": "Evals, safety & alignment",
+      "nugget": "Gemini Titanium is presented for advancing frontier cyber defense, potentially helping defenders respond to increasingly capable digital threats."
+    },
+    {
+      "url": "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
+      "title": "PhotoPeel: Decomposing Photos into Multiple Layers",
+      "source": "Apple ML Research",
+      "category": "papers",
+      "tier": 2,
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.065Z",
+      "topic": "Multimodal & media",
+      "nugget": "PhotoPeel decomposes photos into multiple layers, potentially making images easier to edit piece by piece."
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "source": "Simon Willison",
+      "category": "voices",
+      "tier": 2,
+      "publishedAt": "2026-12-15T23:54:07.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "topic": "Agents & harnesses",
+      "nugget": "Shows using Fly Sprites as a sandboxed code-execution environment for Datasette Agent, helping agents run code more safely."
+    },
+    {
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "source": "Simon Willison",
+      "category": "voices",
+      "tier": 2,
+      "publishedAt": "2026-12-15T22:58:14.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "topic": "Agents & harnesses",
+      "nugget": "Announces datasette-agent-sandbox-sprites 0.1a0, apparently an early sandbox tool for Datasette Agent using Sprites."
+    },
+    {
+      "category": "voices",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "nugget": "Announces datasette-agent-sandbox 0.1a0, apparently an early sandboxing tool for Datasette Agent.",
+      "publishedAt": "2026-12-15T22:50:58.000Z",
+      "source": "Simon Willison",
+      "tier": 2,
+      "title": "datasette-agent-sandbox 0.1a0",
+      "topic": "Agents & harnesses",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox"
+    },
+    {
       "category": "labs",
       "firstSeenAt": "2026-12-22T02:57:52.995Z",
-      "nugget": "This piece focuses on building planetary resilience against disease outbreaks, an area where better preparation could protect public health.",
-      "publishedAt": "2026-12-16T21:50:44.000Z",
+      "nugget": "Google Research outlines its 2026 focus on asking bold questions to accelerate breakthroughs.",
+      "publishedAt": "2026-12-15T20:59:00.000Z",
       "source": "Google Research",
       "tier": 2,
-      "title": "Building planetary resilience against disease outbreaks",
-      "topic": "AI for science",
-      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks"
+      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "topic": "Ideas & outlook",
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs"
     },
     {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.992Z",
-      "nugget": "Gemini Live 1 and Gemini Live Duplex 1 aim to advance natural conversations, potentially making voice interactions feel more fluid.",
-      "publishedAt": "2026-12-16T20:03:38.000Z",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "title": "Lyria 4: Evolving music generation into co-production",
       "source": "Google DeepMind",
+      "category": "labs",
       "tier": 1,
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "publishedAt": "2026-12-15T18:01:30.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.992Z",
       "topic": "Multimodal & media",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1"
+      "nugget": "Lyria 4 aims to evolve music generation into co-production, suggesting closer creative collaboration with AI."
     },
     {
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "title": "A more helpful creative agent in Google Flow",
+      "source": "Google AI",
       "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "Verifiable, OCI-packaged skills aim to make agentic artifact distribution more secure, helping teams share agent capabilities with greater trust.",
-      "publishedAt": "2026-12-16T17:00:00.000Z",
-      "source": "NVIDIA Developer",
-      "tier": 2,
-      "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+      "tier": 1,
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.995Z",
       "topic": "Agents & harnesses",
-      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills"
+      "nugget": "Google Flow gets a more helpful creative agent, potentially making creative work easier to direct."
+    },
+    {
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "source": "Google DeepMind",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": "2026-12-15T17:53:30.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.992Z",
+      "topic": "AI for science",
+      "nugget": "Explores how Gemini 4 is helping scientists accelerate research, highlighting AI's growing role in discovery."
+    },
+    {
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "source": "Hugging Face",
+      "category": "labs",
+      "tier": 2,
+      "publishedAt": "2026-12-15T15:47:52.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.065Z",
+      "topic": "Robotics & world models",
+      "nugget": "Ash drives a real robot arm from an 8 GB Jetson using skills learned in simulation, showing simulation-to-real transfer on compact hardware."
+    },
+    {
+      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "source": "Interconnects · Nathan Lambert",
+      "category": "voices",
+      "tier": 1,
+      "publishedAt": "2026-12-15T12:02:51.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "topic": "Open weights",
+      "nugget": "Questions whether Hugging Face downloads can be trusted as a metric of success, important for judging model adoption."
+    },
+    {
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "source": "Google DeepMind",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": "2026-12-15T09:55:26.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.992Z",
+      "topic": "Models & reasoning",
+      "nugget": "Introduces Gemini Decision 2 as a frontier decision model, suggesting a focus on AI decision-making capability."
+    },
+    {
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "source": "Interconnects · Nathan Lambert",
+      "category": "voices",
+      "tier": 1,
+      "publishedAt": "2026-12-14T13:46:03.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "topic": "Open weights",
+      "nugget": "Roundup of latest open artifacts involving DeepSeek, Thinking Machines and Qwen 4, amid regulatory uncertainty affecting the open-model ecosystem."
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "title": "How US and Chinese LLMs Build on Each Other",
+      "source": "Ahead of AI · Sebastian Raschka",
+      "category": "voices",
+      "tier": 1,
+      "publishedAt": "2026-12-12T12:21:28.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "topic": "Policy & society",
+      "nugget": "Explores how US and Chinese LLMs build on each other, highlighting cross-border interdependence in model development."
+    },
+    {
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "title": "Easing power grid congestion",
+      "source": "Google DeepMind",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": "2026-12-11T14:59:34.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.992Z",
+      "topic": "Compute & infrastructure",
+      "nugget": "Explores easing power grid congestion, important for making electricity systems more reliable and efficient."
+    },
+    {
+      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+      "title": "Advice for new people in ML",
+      "source": "Interconnects · Nathan Lambert",
+      "category": "voices",
+      "tier": 1,
+      "publishedAt": "2026-12-11T14:29:50.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "topic": "Ideas & outlook",
+      "nugget": "Advice for people new to machine learning, offering guidance for those starting out in the field."
+    },
+    {
+      "url": "https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark",
+      "title": "Shoring up the AutomationBench benchmark",
+      "source": "Amazon Science",
+      "category": "labs",
+      "tier": 2,
+      "publishedAt": "2026-12-10T19:34:56.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "topic": "Evals, safety & alignment",
+      "nugget": "Work on shoring up the AutomationBench benchmark, important because trustworthy benchmarks are needed to judge performance reliably."
+    },
+    {
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+      "title": "Accurate, robust transcription for real-world audio",
+      "source": "Google DeepMind",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": "2026-12-10T17:06:40.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.992Z",
+      "topic": "Multimodal & media",
+      "nugget": "Focuses on accurate, robust transcription for real-world audio, important for making speech tools work outside controlled settings."
     },
     {
       "category": "labs",
       "firstSeenAt": "2026-12-22T02:57:52.992Z",
-      "nugget": "Gemini Titanium is presented for advancing frontier cyber defense, potentially helping defenders respond to increasingly capable digital threats.",
-      "publishedAt": "2026-12-16T16:00:35.000Z",
+      "nugget": "AlphaFold Kinome focuses on mapping the cell's internal wiring, important for understanding how biological systems work.",
+      "publishedAt": "2026-12-10T13:59:25.000Z",
       "source": "Google DeepMind",
       "tier": 1,
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "topic": "Evals, safety & alignment",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium"
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "topic": "AI for science",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell"
+    },
+    {
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "source": "Hugging Face",
+      "category": "labs",
+      "tier": 2,
+      "publishedAt": "2026-12-10T09:18:08.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.065Z",
+      "topic": "Multimodal & media",
+      "nugget": "Introduces QVAC TranscribePsy2 for more accurate multilingual speech recognition from phone to GPU, potentially widening access across languages and devices."
+    },
+    {
+      "url": "https://allenai.org/blog/google-cloud-neurips",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "source": "Ai2 (Allen Institute)",
+      "category": "labs",
+      "tier": 2,
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.995Z",
+      "topic": "Compute & infrastructure",
+      "nugget": "Describes training the next Olmo model with Google Cloud TPUs, highlighting compute choices involved in model training."
     },
     {
       "category": "papers",
       "firstSeenAt": "2026-12-22T02:57:53.065Z",
-      "nugget": "PhotoPeel decomposes photos into multiple layers, potentially making images easier to edit piece by piece.",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "nugget": "Presents a unified framework for estimating probabilities of data-dependent events, potentially simplifying how such probabilities are estimated.",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
       "source": "Apple ML Research",
       "tier": 2,
-      "title": "PhotoPeel: Decomposing Photos into Multiple Layers",
-      "topic": "Multimodal & media",
-      "url": "https://machinelearning.apple.com/research/photopeel-layer-decomposition"
-    },
-    {
-      "category": "voices",
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "Shows using Fly Sprites as a sandboxed code-execution environment for Datasette Agent, helping agents run code more safely.",
-      "publishedAt": "2026-12-15T23:54:07.000Z",
-      "source": "Simon Willison",
-      "tier": 2,
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "topic": "Agents & harnesses",
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent"
-    },
-    {
-      "category": "voices",
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "Announces datasette-agent-sandbox-sprites 0.1a0, apparently an early sandbox tool for Datasette Agent using Sprites.",
-      "publishedAt": "2026-12-15T22:58:14.000Z",
-      "source": "Simon Willison",
-      "tier": 2,
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "topic": "Agents & harnesses",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.992Z",
-      "nugget": "Lyria 4 aims to evolve music generation into co-production, suggesting closer creative collaboration with AI.",
-      "publishedAt": "2026-12-15T18:01:30.000Z",
-      "source": "Google DeepMind",
-      "tier": 1,
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "topic": "Multimodal & media",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.995Z",
-      "nugget": "Google Flow gets a more helpful creative agent, potentially making creative work easier to direct.",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "source": "Google AI",
-      "tier": 1,
-      "title": "A more helpful creative agent in Google Flow",
-      "topic": "Agents & harnesses",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.992Z",
-      "nugget": "Explores how Gemini 4 is helping scientists accelerate research, highlighting AI's growing role in discovery.",
-      "publishedAt": "2026-12-15T17:53:30.000Z",
-      "source": "Google DeepMind",
-      "tier": 1,
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "topic": "AI for science",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:53.065Z",
-      "nugget": "Ash drives a real robot arm from an 8 GB Jetson using skills learned in simulation, showing simulation-to-real transfer on compact hardware.",
-      "publishedAt": "2026-12-15T15:47:52.000Z",
-      "source": "Hugging Face",
-      "tier": 2,
-      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-      "topic": "Robotics & world models",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
-    },
-    {
-      "category": "voices",
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "Questions whether Hugging Face downloads can be trusted as a metric of success, important for judging model adoption.",
-      "publishedAt": "2026-12-15T12:02:51.000Z",
-      "source": "Interconnects · Nathan Lambert",
-      "tier": 1,
-      "title": "Can you trust Hugging Face downloads as a metric of success?",
-      "topic": "Open weights",
-      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.992Z",
-      "nugget": "Introduces Gemini Decision 2 as a frontier decision model, suggesting a focus on AI decision-making capability.",
-      "publishedAt": "2026-12-15T09:55:26.000Z",
-      "source": "Google DeepMind",
-      "tier": 1,
-      "title": "Gemini Decision 2: A frontier decision model",
+      "title": "A Unified Framework for Probability Estimation of Data-Dependent Events",
       "topic": "Models & reasoning",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model"
+      "url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation"
     },
     {
-      "category": "voices",
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "Roundup of latest open artifacts involving DeepSeek, Thinking Machines and Qwen 4, amid regulatory uncertainty affecting the open-model ecosystem.",
-      "publishedAt": "2026-12-14T13:46:03.000Z",
-      "source": "Interconnects · Nathan Lambert",
-      "tier": 1,
-      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
-      "topic": "Open weights",
-      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek"
-    },
-    {
-      "category": "voices",
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "Explores how US and Chinese LLMs build on each other, highlighting cross-border interdependence in model development.",
-      "publishedAt": "2026-12-12T12:21:28.000Z",
-      "source": "Ahead of AI · Sebastian Raschka",
-      "tier": 1,
-      "title": "How US and Chinese LLMs Build on Each Other",
-      "topic": "Policy & society",
-      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.992Z",
-      "nugget": "Explores easing power grid congestion, important for making electricity systems more reliable and efficient.",
-      "publishedAt": "2026-12-11T14:59:34.000Z",
-      "source": "Google DeepMind",
-      "tier": 1,
-      "title": "Easing power grid congestion",
-      "topic": "Compute & infrastructure",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"
-    },
-    {
-      "category": "voices",
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "Advice for people new to machine learning, offering guidance for those starting out in the field.",
-      "publishedAt": "2026-12-11T14:29:50.000Z",
-      "source": "Interconnects · Nathan Lambert",
-      "tier": 1,
-      "title": "Advice for new people in ML",
-      "topic": "Ideas & outlook",
-      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "Work on shoring up the AutomationBench benchmark, important because trustworthy benchmarks are needed to judge performance reliably.",
-      "publishedAt": "2026-12-10T19:34:56.000Z",
-      "source": "Amazon Science",
-      "tier": 2,
-      "title": "Shoring up the AutomationBench benchmark",
-      "topic": "Evals, safety & alignment",
-      "url": "https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.992Z",
-      "nugget": "Focuses on accurate, robust transcription for real-world audio, important for making speech tools work outside controlled settings.",
-      "publishedAt": "2026-12-10T17:06:40.000Z",
-      "source": "Google DeepMind",
-      "tier": 1,
-      "title": "Accurate, robust transcription for real-world audio",
-      "topic": "Multimodal & media",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:53.065Z",
-      "nugget": "Introduces QVAC TranscribePsy2 for more accurate multilingual speech recognition from phone to GPU, potentially widening access across languages and devices.",
-      "publishedAt": "2026-12-10T09:18:08.000Z",
-      "source": "Hugging Face",
-      "tier": 2,
-      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-      "topic": "Multimodal & media",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.995Z",
-      "nugget": "Describes training the next Olmo model with Google Cloud TPUs, highlighting compute choices involved in model training.",
-      "publishedAt": "2026-12-10T08:00:00.000Z",
-      "source": "Ai2 (Allen Institute)",
-      "tier": 2,
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "topic": "Compute & infrastructure",
-      "url": "https://allenai.org/blog/google-cloud-neurips"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.995Z",
-      "nugget": "Announces Google AI Ultra can be tried in eligible coding agents, linking the plan more closely to coding-agent workflows.",
-      "publishedAt": "2026-12-09T22:30:00.000Z",
-      "source": "Google AI",
-      "tier": 1,
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
       "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "topic": "Agents & harnesses",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.995Z",
-      "nugget": "Introduces SPECTER3 embeddings for scientific search and patent retrieval, aiming to help users find relevant research and patents.",
-      "publishedAt": "2026-12-08T08:00:00.000Z",
-      "source": "Ai2 (Allen Institute)",
-      "tier": 2,
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "topic": "Context & memory",
-      "url": "https://allenai.org/blog/specter3"
-    },
-    {
-      "category": "voices",
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "Explores the human factors around RSI, asking how people remain involved as AI systems increasingly improve themselves.",
-      "publishedAt": "2026-12-07T22:01:39.000Z",
-      "source": "Interconnects · Nathan Lambert",
-      "tier": 1,
-      "title": "RSI's human factors",
-      "topic": "Ideas & outlook",
-      "url": "https://www.interconnects.ai/p/rsis-human-factors"
-    },
-    {
-      "category": "voices",
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "This issue rounds up semi-autonomous AI research, Google's cell LLM, and a love letter for an AI, offering a snapshot of frontier developments.",
-      "publishedAt": "2026-12-07T14:02:45.000Z",
-      "source": "Import AI · Jack Clark",
-      "tier": 1,
-      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-      "topic": "Ideas & outlook",
-      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.995Z",
-      "nugget": "Vernier is a new model learning how land shapes surface weather at high resolution, potentially sharpening local weather understanding.",
-      "publishedAt": "2026-12-07T08:00:00.000Z",
-      "source": "Ai2 (Allen Institute)",
-      "tier": 2,
-      "title": "Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions",
-      "topic": "AI for science",
-      "url": "https://allenai.org/blog/weather-downscaling"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.995Z",
-      "nugget": "Gemini API now supports instructions mid-conversation, giving developers more control over how a model behaves as a conversation unfolds.",
-      "publishedAt": "2026-12-03T18:00:00.000Z",
       "source": "Google AI",
+      "category": "labs",
       "tier": 1,
-      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "publishedAt": "2026-12-09T22:30:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.995Z",
       "topic": "Agents & harnesses",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"
+      "nugget": "Announces Google AI Ultra can be tried in eligible coding agents, linking the plan more closely to coding-agent workflows."
     },
     {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.995Z",
-      "nugget": "Mistral introduces Crash Dynamics, apparently focused on modelling crash behaviour, which could matter for simulating physical systems.",
-      "publishedAt": "2026-12-03T12:00:09.000Z",
-      "source": "Mistral AI",
-      "tier": 1,
-      "title": "Introducing Mistral Crash Dynamics.",
-      "topic": "Robotics & world models",
-      "url": "https://mistral.ai/news/mistral-crash-dynamics"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.995Z",
-      "nugget": "Molmo 3 adds 3D understanding and grounding to an open vision-language model, extending multimodal AI into spatial understanding.",
-      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "url": "https://allenai.org/blog/specter3",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
       "source": "Ai2 (Allen Institute)",
+      "category": "labs",
       "tier": 2,
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "topic": "Multimodal & media",
-      "url": "https://allenai.org/blog/molmo3"
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.995Z",
+      "topic": "Context & memory",
+      "nugget": "Introduces SPECTER3 embeddings for scientific search and patent retrieval, aiming to help users find relevant research and patents."
     },
     {
+      "url": "https://www.interconnects.ai/p/rsis-human-factors",
+      "title": "RSI's human factors",
+      "source": "Interconnects · Nathan Lambert",
       "category": "voices",
+      "tier": 1,
+      "publishedAt": "2026-12-07T22:01:39.000Z",
       "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "nugget": "Argues Anthropic and OpenAI should release their secret internal models, raising questions about transparency around frontier AI capabilities.",
-      "publishedAt": "2026-12-02T19:23:03.000Z",
-      "source": "Dwarkesh Patel",
+      "topic": "Ideas & outlook",
+      "nugget": "Explores the human factors around RSI, asking how people remain involved as AI systems increasingly improve themselves."
+    },
+    {
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "source": "Import AI · Jack Clark",
+      "category": "voices",
       "tier": 1,
+      "publishedAt": "2026-12-07T14:02:45.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "topic": "Ideas & outlook",
+      "nugget": "This issue rounds up semi-autonomous AI research, Google's cell LLM, and a love letter for an AI, offering a snapshot of frontier developments."
+    },
+    {
+      "url": "https://allenai.org/blog/weather-downscaling",
+      "title": "Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions",
+      "source": "Ai2 (Allen Institute)",
+      "category": "labs",
+      "tier": 2,
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.995Z",
+      "topic": "AI for science",
+      "nugget": "Vernier is a new model learning how land shapes surface weather at high resolution, potentially sharpening local weather understanding."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "source": "Google AI",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.995Z",
+      "topic": "Agents & harnesses",
+      "nugget": "Gemini API now supports instructions mid-conversation, giving developers more control over how a model behaves as a conversation unfolds."
+    },
+    {
+      "url": "https://mistral.ai/news/mistral-crash-dynamics",
+      "title": "Introducing Mistral Crash Dynamics.",
+      "source": "Mistral AI",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": "2026-12-03T12:00:09.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.995Z",
+      "topic": "Robotics & world models",
+      "nugget": "Mistral introduces Crash Dynamics, apparently focused on modelling crash behaviour, which could matter for simulating physical systems."
+    },
+    {
+      "url": "https://allenai.org/blog/molmo3",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "source": "Ai2 (Allen Institute)",
+      "category": "labs",
+      "tier": 2,
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.995Z",
+      "topic": "Multimodal & media",
+      "nugget": "Molmo 3 adds 3D understanding and grounding to an open vision-language model, extending multimodal AI into spatial understanding."
+    },
+    {
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
       "title": "Anthropic & OpenAI should release their secret internal models",
+      "source": "Dwarkesh Patel",
+      "category": "voices",
+      "tier": 1,
+      "publishedAt": "2026-12-02T19:23:03.000Z",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
       "topic": "Policy & society",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+      "nugget": "Argues Anthropic and OpenAI should release their secret internal models, raising questions about transparency around frontier AI capabilities."
     },
     {
-      "category": "labs",
-      "firstSeenAt": "2026-12-22T02:57:52.995Z",
-      "nugget": "Keyrings and TextOrca provide a diversity-preserving, distortion-free watermark and stronger detector, served under speculative decoding to support content identification.",
-      "publishedAt": "2026-12-02T10:46:44.000Z",
-      "source": "Mistral AI",
-      "tier": 1,
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark",
       "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+      "source": "Mistral AI",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": "2026-12-02T10:46:44.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.995Z",
       "topic": "Evals, safety & alignment",
-      "url": "https://mistral.ai/news/keyrings-textorca-watermark"
+      "nugget": "Keyrings and TextOrca provide a diversity-preserving, distortion-free watermark and stronger detector, served under speculative decoding to support content identification."
+    },
+    {
+      "url": "https://mistral.ai/news/content-authenticity",
+      "title": "Content authenticity and detection tools for generative AI transparency",
+      "source": "Mistral AI",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": "2026-12-02T10:43:32.000Z",
+      "firstSeenAt": "2026-12-22T02:57:52.995Z",
+      "topic": "Evals, safety & alignment",
+      "nugget": "Mistral outlines content authenticity and detection tools for generative AI, aimed at making AI-generated material easier to identify and trust."
     },
     {
       "category": "labs",
       "firstSeenAt": "2026-12-22T02:57:52.995Z",
-      "nugget": "Mistral outlines content authenticity and detection tools for generative AI, aimed at making AI-generated material easier to identify and trust.",
-      "publishedAt": "2026-12-02T10:43:32.000Z",
+      "nugget": "GLM-5.4 is now available on Mistral Cloud on day zero, making the model accessible through Mistral's cloud platform immediately.",
+      "publishedAt": "2026-12-02T05:19:19.000Z",
       "source": "Mistral AI",
       "tier": 1,
-      "title": "Content authenticity and detection tools for generative AI transparency",
-      "topic": "Evals, safety & alignment",
-      "url": "https://mistral.ai/news/content-authenticity"
+      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+      "topic": "Products & industry",
+      "url": "https://mistral.ai/news/glm-5-4"
     },
     {
       "category": "labs",
@@ -924,6 +1178,17 @@
       "title": "MAI Image 2.7: Frontier quality at a fraction of the cost",
       "topic": "Multimodal & media",
       "url": "https://microsoft.ai/news/introducing-mai-image-2-7"
+    },
+    {
+      "category": "labs",
+      "firstSeenAt": "2026-12-23T01:58:37.415Z",
+      "nugget": "Anthropic's free scanner sent 85,077 vulnerability reports; maintainers patched 25% overall and 36% of high or critical findings.",
+      "publishedAt": null,
+      "source": "Anthropic",
+      "tier": 1,
+      "title": "OSS Scanner: Early results and updates",
+      "topic": "Agents & harnesses",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
     },
     {
       "category": "labs",
@@ -959,99 +1224,98 @@
       "url": "https://microsoft.ai/news/microsoft-build-2026-mai-keynote-transcript"
     }
   ],
-  "publicUrl": "https://bharanitharanr.github.io/ai-edge-portal/",
   "sources": [
     {
-      "category": "labs",
-      "name": "OpenAI"
+      "name": "OpenAI",
+      "category": "labs"
     },
     {
-      "category": "labs",
-      "name": "Google DeepMind"
+      "name": "Google DeepMind",
+      "category": "labs"
     },
     {
-      "category": "labs",
-      "name": "Google AI"
+      "name": "Google AI",
+      "category": "labs"
     },
     {
-      "category": "labs",
-      "name": "Google Research"
+      "name": "Google Research",
+      "category": "labs"
     },
     {
-      "category": "labs",
-      "name": "Mistral AI"
+      "name": "Mistral AI",
+      "category": "labs"
     },
     {
-      "category": "labs",
-      "name": "Ai2 (Allen Institute)"
+      "name": "Ai2 (Allen Institute)",
+      "category": "labs"
     },
     {
-      "category": "labs",
-      "name": "Qwen (Alibaba)"
+      "name": "Qwen (Alibaba)",
+      "category": "labs"
     },
     {
-      "category": "papers",
-      "name": "Apple ML Research"
+      "name": "Apple ML Research",
+      "category": "papers"
     },
     {
-      "category": "labs",
-      "name": "Hugging Face"
+      "name": "Hugging Face",
+      "category": "labs"
     },
     {
-      "category": "labs",
-      "name": "NVIDIA Developer"
+      "name": "NVIDIA Developer",
+      "category": "labs"
     },
     {
-      "category": "labs",
-      "name": "Amazon Science"
+      "name": "Amazon Science",
+      "category": "labs"
     },
     {
-      "category": "voices",
-      "name": "Import AI · Jack Clark"
+      "name": "Import AI · Jack Clark",
+      "category": "voices"
     },
     {
-      "category": "voices",
-      "name": "Interconnects · Nathan Lambert"
+      "name": "Interconnects · Nathan Lambert",
+      "category": "voices"
     },
     {
-      "category": "voices",
-      "name": "One Useful Thing · Ethan Mollick"
+      "name": "One Useful Thing · Ethan Mollick",
+      "category": "voices"
     },
     {
-      "category": "voices",
-      "name": "Latent Space · swyx & Alessio"
+      "name": "Latent Space · swyx & Alessio",
+      "category": "voices"
     },
     {
-      "category": "voices",
-      "name": "Ahead of AI · Sebastian Raschka"
+      "name": "Ahead of AI · Sebastian Raschka",
+      "category": "voices"
     },
     {
-      "category": "voices",
-      "name": "Dwarkesh Patel"
+      "name": "Dwarkesh Patel",
+      "category": "voices"
     },
     {
-      "category": "voices",
-      "name": "Simon Willison"
+      "name": "Simon Willison",
+      "category": "voices"
     },
     {
-      "category": "labs",
-      "name": "Anthropic"
+      "name": "Anthropic",
+      "category": "labs"
     },
     {
-      "category": "labs",
-      "name": "Microsoft AI"
+      "name": "Microsoft AI",
+      "category": "labs"
     },
     {
-      "category": "labs",
-      "name": "Meta AI"
+      "name": "Meta AI",
+      "category": "labs"
     },
     {
-      "category": "labs",
-      "name": "xAI"
+      "name": "xAI",
+      "category": "labs"
     },
     {
-      "category": "x",
-      "name": "X authorities (daily scout)"
+      "name": "X authorities (daily scout)",
+      "category": "x"
     }
   ],
   "topics": [
