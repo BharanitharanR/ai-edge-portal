@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:59:03.294Z",
+  "generatedAt": "2026-12-23T02:00:26.896Z",
   "items": [
     {
       "category": "voices",
@@ -268,7 +268,7 @@
     {
       "category": "x",
       "firstSeenAt": "2026-12-22T09:41:40.375Z",
-      "nugget": "Claude announces Opus 5.6 and Sonnet 5.6, more intelligent models for coding, analysis and design with strong high-risk safeguards.",
+      "nugget": "Anthropic announces Opus 5.6 and Sonnet 5.6, stronger for coding, analysis and design, with safeguards in high-risk areas.",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "source": "Claude on X",
       "tier": 1,
@@ -279,29 +279,40 @@
     {
       "category": "x",
       "firstSeenAt": "2026-12-22T09:41:40.375Z",
-      "nugget": "Mollick says pre-release Opus 5.6 built novel games, a movie, and a brass-and-gears language model, signalling obvious capability takeoff.",
+      "nugget": "Mollick, after early access to Opus 5.6, says the takeoff in AI ability is now obvious.",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "source": "Ethan Mollick on X",
       "tier": 1,
-      "title": "I had a chance to try Opus 5.6 before release & the takeoff in AI ability is now obvious",
+      "title": "I had a chance to try Opus 5.6 before release",
       "topic": "Ideas & outlook",
       "url": "https://x.com/emollick/status/2135097816351699390"
     },
     {
       "category": "labs",
-      "firstSeenAt": "2026-12-23T01:58:37.415Z",
-      "nugget": "A 14-day waiting period cut Model 8 capabilities-research usage to 0.3%, versus roughly 12% for its predecessor.",
+      "firstSeenAt": "2026-12-22T09:41:40.375Z",
+      "nugget": "Anthropic researchers now manage agents doing most analysis and building work, while humans still decide what ships.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "source": "Anthropic",
+      "tier": 1,
+      "title": "How AI is changing AI research",
+      "topic": "Agents & harnesses",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research"
+    },
+    {
+      "category": "labs",
+      "firstSeenAt": "2026-12-22T09:41:40.375Z",
+      "nugget": "A 14-day pause kept a new frontier model out of capabilities research while safety work continued, cutting such use sharply.",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "source": "Anthropic",
       "tier": 1,
       "title": "Piloting a speed limit on AI self-improvement",
-      "topic": "Policy & society",
+      "topic": "Evals, safety & alignment",
       "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
     },
     {
-      "category": "papers",
-      "firstSeenAt": "2026-12-23T01:58:37.415Z",
-      "nugget": "Two technical reports detail Claude alignment training across pretraining, fine-tuning and RL, plus evaluations and their blind spots.",
+      "category": "labs",
+      "firstSeenAt": "2026-12-22T09:41:40.376Z",
+      "nugget": "Two technical reports detail Anthropic's alignment training across pretraining, fine-tuning and RL, and how it evaluates misaligned behavior.",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "source": "Anthropic",
       "tier": 1,
@@ -310,9 +321,20 @@
       "url": "https://www.anthropic.com/research/aligning-claude"
     },
     {
+      "category": "labs",
+      "firstSeenAt": "2026-12-22T09:41:40.376Z",
+      "nugget": "Constitution v2 clarifies Claude's character, including norms for collaborating autonomously with many other AI agents.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "source": "Anthropic",
+      "tier": 1,
+      "title": "Updating Claude's constitution",
+      "topic": "Evals, safety & alignment",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+    },
+    {
       "category": "papers",
-      "firstSeenAt": "2026-12-23T01:58:37.415Z",
-      "nugget": "System card reports capability, safeguards, alignment and Responsible Scaling evaluations, including Opus 5.6 crossing the CB-2 threshold without safeguards.",
+      "firstSeenAt": "2026-12-22T09:41:40.377Z",
+      "nugget": "Full prerelease safety and alignment testing for Opus 5.6 and Sonnet 5.6, including biology, cyber and cryptography safeguards.",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "source": "Anthropic",
       "tier": 1,
@@ -321,15 +343,15 @@
       "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card"
     },
     {
-      "category": "x",
-      "firstSeenAt": "2026-12-22T02:58:46.599Z",
-      "nugget": "Altman shares OpenAI's claimed proof of the Birch and Swinnerton-Dyer rank conjecture, still awaiting independent verification.",
-      "publishedAt": "2026-12-20T00:00:00.000Z",
-      "source": "Sam Altman on X",
+      "category": "papers",
+      "firstSeenAt": "2026-12-22T09:41:40.377Z",
+      "nugget": "OpenAI documents GPT-6.2 Cyber's exploit training, alignment evaluations, trusted-access controls and misuse monitoring for vetted defenders.",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "source": "OpenAI",
       "tier": 1,
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "topic": "AI for science",
-      "url": "https://x.com/sama/status/2134459705598894566"
+      "title": "GPT-6.2 Cyber System Card",
+      "topic": "Evals, safety & alignment",
+      "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber"
     },
     {
       "category": "x",
@@ -341,6 +363,17 @@
       "title": "Anthropic's pretraining block signals rapid pretraining progress ahead",
       "topic": "Open weights",
       "url": "https://x.com/natolambert/status/2134628133315760500"
+    },
+    {
+      "category": "x",
+      "firstSeenAt": "2026-12-22T02:58:46.599Z",
+      "nugget": "Altman shares OpenAI's claimed proof of the Birch and Swinnerton-Dyer rank conjecture, still awaiting independent verification.",
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "source": "Sam Altman on X",
+      "tier": 1,
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "topic": "AI for science",
+      "url": "https://x.com/sama/status/2134459705598894566"
     },
     {
       "category": "voices",
@@ -453,6 +486,39 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review"
     },
     {
+      "category": "labs",
+      "firstSeenAt": "2026-12-22T02:57:52.992Z",
+      "nugget": "Measures human oversight when agents mediate AI research, examining how people stay in the loop.",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "source": "OpenAI",
+      "tier": 1,
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "topic": "Evals, safety & alignment",
+      "url": "https://openai.com/index/human-oversight-of-ai-research"
+    },
+    {
+      "category": "labs",
+      "firstSeenAt": "2026-12-22T02:57:52.992Z",
+      "nugget": "Explains how OpenAI built Intelligent UI in ChatGPT, offering insight into designing AI product interfaces.",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "source": "OpenAI",
+      "tier": 1,
+      "title": "How we built Intelligent UI in ChatGPT",
+      "topic": "Products & industry",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui"
+    },
+    {
+      "category": "labs",
+      "firstSeenAt": "2026-12-22T02:57:52.992Z",
+      "nugget": "Introduces GPT-Live-1.2 with full-duplex video, expanding live interaction between users and the model.",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "source": "OpenAI",
+      "tier": 1,
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "topic": "Multimodal & media",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
       "category": "voices",
       "firstSeenAt": "2026-12-22T02:57:53.066Z",
       "nugget": "Announces llm-openai-via-codex 0.1a1, a release whose name suggests accessing OpenAI through Codex for agent workflows.",
@@ -487,13 +553,13 @@
     },
     {
       "category": "labs",
-      "firstSeenAt": "2026-12-23T01:58:37.415Z",
-      "nugget": "Starting with its next Opus, Claude will visibly block LLM pretraining research and fall back to an earlier model.",
+      "firstSeenAt": "2026-12-22T09:41:40.377Z",
+      "nugget": "Claude will block LLM pretraining research and be trained to improve more slowly at AI research and development.",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "source": "Anthropic",
       "tier": 1,
       "title": "Expanding our safeguards on AI research",
-      "topic": "Evals, safety & alignment",
+      "topic": "Policy & society",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
     },
     {
@@ -585,6 +651,17 @@
       "url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding"
     },
     {
+      "category": "labs",
+      "firstSeenAt": "2026-12-22T09:41:40.377Z",
+      "nugget": "Agent teams mined public genomics data for hundreds of candidate biology discoveries, backed by up to $100 million in grants.",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "source": "Anthropic",
+      "tier": 1,
+      "title": "Introducing Claude Conjectures",
+      "topic": "AI for science",
+      "url": "https://www.anthropic.com/conjectures"
+    },
+    {
       "category": "papers",
       "firstSeenAt": "2026-12-22T09:41:40.377Z",
       "nugget": "Meta researchers show reasoning-verifier scores can reward corpus and position shortcuts, and propose a first-error metric removing them.",
@@ -594,17 +671,6 @@
       "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
       "topic": "Evals, safety & alignment",
       "url": "https://arxiv.org/abs/2612.29403v1"
-    },
-    {
-      "category": "labs",
-      "firstSeenAt": "2026-12-23T01:58:37.415Z",
-      "nugget": "Claude agents searched public genomics data for candidate biology discoveries; Anthropic shares several hundred conjectures and up to $100 million in grants.",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "source": "Anthropic",
-      "tier": 1,
-      "title": "Introducing Claude Conjectures",
-      "topic": "AI for science",
-      "url": "https://www.anthropic.com/conjectures"
     },
     {
       "category": "labs",
@@ -682,6 +748,28 @@
       "title": "datasette-agent-sandbox-sprites 0.1a0",
       "topic": "Agents & harnesses",
       "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites"
+    },
+    {
+      "category": "voices",
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "nugget": "Announces datasette-agent-sandbox 0.1a0, apparently an early sandboxing tool for Datasette Agent.",
+      "publishedAt": "2026-12-15T22:50:58.000Z",
+      "source": "Simon Willison",
+      "tier": 2,
+      "title": "datasette-agent-sandbox 0.1a0",
+      "topic": "Agents & harnesses",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox"
+    },
+    {
+      "category": "labs",
+      "firstSeenAt": "2026-12-22T02:57:52.995Z",
+      "nugget": "Google Research outlines its 2026 focus on asking bold questions to accelerate breakthroughs.",
+      "publishedAt": "2026-12-15T20:59:00.000Z",
+      "source": "Google Research",
+      "tier": 2,
+      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "topic": "Ideas & outlook",
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs"
     },
     {
       "category": "labs",
@@ -817,6 +905,17 @@
     },
     {
       "category": "labs",
+      "firstSeenAt": "2026-12-22T02:57:52.992Z",
+      "nugget": "AlphaFold Kinome focuses on mapping the cell's internal wiring, important for understanding how biological systems work.",
+      "publishedAt": "2026-12-10T13:59:25.000Z",
+      "source": "Google DeepMind",
+      "tier": 1,
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "topic": "AI for science",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell"
+    },
+    {
+      "category": "labs",
       "firstSeenAt": "2026-12-22T02:57:53.065Z",
       "nugget": "Introduces QVAC TranscribePsy2 for more accurate multilingual speech recognition from phone to GPU, potentially widening access across languages and devices.",
       "publishedAt": "2026-12-10T09:18:08.000Z",
@@ -836,6 +935,17 @@
       "title": "Training the next Olmo with Google Cloud TPUs",
       "topic": "Compute & infrastructure",
       "url": "https://allenai.org/blog/google-cloud-neurips"
+    },
+    {
+      "category": "papers",
+      "firstSeenAt": "2026-12-22T02:57:53.065Z",
+      "nugget": "Presents a unified framework for estimating probabilities of data-dependent events, potentially simplifying how such probabilities are estimated.",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "source": "Apple ML Research",
+      "tier": 2,
+      "title": "A Unified Framework for Probability Estimation of Data-Dependent Events",
+      "topic": "Models & reasoning",
+      "url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation"
     },
     {
       "category": "labs",
@@ -957,6 +1067,17 @@
       "title": "Content authenticity and detection tools for generative AI transparency",
       "topic": "Evals, safety & alignment",
       "url": "https://mistral.ai/news/content-authenticity"
+    },
+    {
+      "category": "labs",
+      "firstSeenAt": "2026-12-22T02:57:52.995Z",
+      "nugget": "GLM-5.4 is now available on Mistral Cloud on day zero, making the model accessible through Mistral's cloud platform immediately.",
+      "publishedAt": "2026-12-02T05:19:19.000Z",
+      "source": "Mistral AI",
+      "tier": 1,
+      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+      "topic": "Products & industry",
+      "url": "https://mistral.ai/news/glm-5-4"
     },
     {
       "category": "labs",
