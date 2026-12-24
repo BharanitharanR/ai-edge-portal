@@ -2,37 +2,52 @@
 <title>AI on the Edge</title><meta name="description" content="Seven authoritative AI reads a day. Labs, leading voices, fundamentals, companies and moat, builders. Links to originals.">
 <style>:root{color-scheme:light dark;--bg:#fcfcfa;--surface:#fff;--text:#111310;--dim:#5c665c;--border:#d9dcd2;--accent:#e63b12}
 @media(prefers-color-scheme:dark){:root{--bg:#101210;--surface:#171a17;--text:#eceee6;--dim:#9aa394;--border:#2c302a;--accent:#ff5a2e}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Georgia,serif}main{max-width:52rem;margin:auto;padding:0 1rem 4rem}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Georgia,serif}main{max-width:64rem;margin:auto;padding:0 1rem 4rem}
 .mast{text-align:center;border-bottom:4px double var(--text);padding:1.4rem 0 1rem}h1{font-size:42px;margin:0}
-.bar{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin:14px 0;font-family:system-ui}
-input[type=date]{padding:8px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text)}
-.chip{padding:7px 10px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer}
-.chip.on{background:var(--text);color:var(--bg)}h2{font-family:system-ui;font-size:13px;text-transform:uppercase;letter-spacing:.08em;margin:18px 0 8px}
-.strip{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--border)}@media(max-width:640px){.strip{grid-template-columns:1fr}}
-.teaser{padding:14px;border-right:1px solid var(--border);background:var(--surface)}.teaser:last-child{border-right:0}
-.teaser:first-child{background:var(--text);color:var(--bg)}.teaser:first-child a,.teaser:first-child .meta,.teaser:first-child .nug{color:var(--bg)}
-.kick{font-family:system-ui;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;opacity:.75;margin-bottom:6px}
-a{color:var(--text);text-decoration:none;font-weight:700;line-height:1.25;font-size:18px}a:hover{text-decoration:underline}
-.meta{font-family:system-ui;color:var(--dim);font-size:12px;margin-top:7px}.nug{color:var(--dim);font-size:14px;margin-top:6px;line-height:1.45}
-.row{padding:14px 2px;border-bottom:1px solid var(--border)}.empty{padding:30px;text-align:center;color:var(--dim);font-family:system-ui}
-footer{color:var(--dim);font-family:system-ui;font-size:12px;margin-top:24px}</style>
+.car{position:relative;margin:16px 0 6px}.slide{display:none;border-radius:16px;padding:20px;min-height:340px;cursor:pointer}
+.slide.on{display:block}.k{font-family:system-ui;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;opacity:.75}
+.h{font-size:30px;font-weight:700;line-height:1.2;margin:10px 0;max-width:22em}
+.framewrap{position:relative;height:190px;border-radius:12px;overflow:hidden;background:#fff}
+.framewrap iframe{width:100%;height:100%;border:0;pointer-events:none}
+.framewrap .cover{position:absolute;inset:0;display:flex;align-items:flex-end;padding:12px;font-family:system-ui;font-size:13px;font-weight:700;background:linear-gradient(transparent 55%,rgba(0,0,0,.55));color:#fff}
+.dots{text-align:center;font-family:system-ui;margin:8px}.dots button{border:0;background:none;font-size:18px;cursor:pointer;color:var(--dim)}.dots button.on{color:var(--accent)}
+.cols{display:grid;grid-template-columns:170px 1fr;gap:22px;margin-top:14px}@media(max-width:700px){.cols{grid-template-columns:1fr}}
+.rail{font-family:system-ui;font-size:14px}.rail h3{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim)}
+.rail button{display:block;width:100%;text-align:left;border:0;background:none;color:var(--text);padding:7px 8px;border-radius:8px;cursor:pointer;font-size:14px}
+.rail button.on{background:var(--text);color:var(--bg)}input[type=date]{width:100%;padding:8px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text);margin-top:6px}
+h2{font-family:system-ui;font-size:12px;text-transform:uppercase;letter-spacing:.08em;margin:18px 0 6px;color:var(--accent)}
+.row{padding:13px 2px;border-bottom:1px solid var(--border)}a{color:var(--text);text-decoration:none;font-weight:700;font-size:18px;line-height:1.3}a:hover{text-decoration:underline}
+.meta{font-family:system-ui;color:var(--dim);font-size:12px;margin-top:6px}.nug{color:var(--dim);font-size:14px;margin-top:5px;line-height:1.45}
+.empty{padding:30px;text-align:center;color:var(--dim);font-family:system-ui}footer{color:var(--dim);font-family:system-ui;font-size:12px;margin-top:24px}</style>
 <script async src="https://aiedgeportal.goatcounter.com/count.js" data-goatcounter="https://aiedgeportal.goatcounter.com/count"></script></head>
 <body><main><div class="mast"><h1>AI on the Edge</h1></div>
-<div class="bar"><input type="date" id="pick"><span id="chips"></span></div><div id="out"></div>
-<footer>Links to originals. Seven a day, picked by hand.</footer></main>
+<div class="car" id="car"></div><div class="dots" id="dots"></div>
+<div class="cols"><aside class="rail"><h3>Groups</h3><div id="groups"></div><h3>Date</h3><div id="dates"></div><input type="date" id="pick"></aside>
+<section id="out"></section></div><footer>Links to originals. Seven a day, picked by hand.</footer></main>
 <script>
-let DATA=[],cur='';
+let DATA=[],cur='',group='All',slide=0,timer;
+const BGS=[['#111310','#fff'],['#e8eefc','#111'],['#fdf3d8','#111'],['#e6f4ea','#111'],['#fde8e8','#111'],['#efe8fd','#111'],['#e8f6f6','#111']];
 const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const day=i=>(i.pickedDate||(i.firstSeenAt||'').slice(0,10));
-const fmt=d=>new Date(d+'T12:00:00').toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short',year:'numeric'});
-function render(dates){document.getElementById('pick').value=cur;
-document.getElementById('chips').innerHTML=dates.slice(0,7).map(d=>`<button class="chip ${d===cur?'on':''}" onclick="cur='${d}';render(window._dates)">${fmt(d)} · ${DATA.filter(i=>day(i)===d).length}</button>`).join(' ');
-const items=DATA.filter(i=>day(i)===cur);
-if(!items.length){document.getElementById('out').innerHTML='<div class="empty">Nothing for this date.</div>';return}
-const feat=items.filter(i=>i.featured).slice(0,3);
-const strip=feat.length?`<h2>Featured for today</h2><div class="strip">${feat.map(x=>`<div class="teaser"><div class="kick">${esc(x.source)}</div><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a><div class="nug">${esc(x.nugget)}</div><div class="meta">${esc(x.topic)} →</div></div>`).join('')}</div>`:'';
-document.getElementById('out').innerHTML=strip+items.map(x=>`<div class="row"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a><div class="meta">${esc(x.source)} · ${esc(x.topic)}</div><div class="nug">${esc(x.nugget)}</div></div>`).join('');}
-fetch('data.json').then(r=>r.json()).then(d=>{DATA=d.items||d;window._dates=[...new Set(DATA.map(day).filter(Boolean))].sort().reverse();cur=window._dates[0];render(window._dates);});
-document.getElementById('pick').onchange=e=>{cur=e.target.value;render(window._dates)};
+const fmt=d=>new Date(d+'T12:00:00').toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'});
+const lens=i=>i.topic||'Latest';
+function go(url){if(window.goatcounter)goatcounter.count({path:'out:'+url,event:true});window.open(url,'_blank','noopener')}
+function render(){
+ const dates=window._dates,itemsAll=DATA.filter(i=>day(i)===cur);
+ const feat=itemsAll.filter(i=>i.featured).slice(0,3).length?itemsAll.filter(i=>i.featured).slice(0,3):itemsAll.slice(0,3);
+ document.getElementById('car').innerHTML=feat.map((x,n)=>`<div class="slide ${n===slide?'on':''}" style="background:${BGS[n%BGS.length][0]};color:${BGS[n%BGS.length][1]}" onclick="go('${esc(x.url)}')"><div class="k">${esc(lens(x))} · ${esc(x.source)}</div><div class="h">${esc(x.title)}</div><div class="framewrap"><iframe src="${esc(x.url)}" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe><div class="cover">Read at ${esc(x.source)} →</div></div></div>`).join('');
+ document.getElementById('dots').innerHTML=feat.map((_,n)=>`<button class="${n===slide?'on':''}" onclick="slide=${n};render();restart()">●</button>`).join('');
+ const groups=['All',...new Set(itemsAll.map(lens))];
+ document.getElementById('groups').innerHTML=groups.map(g=>`<button class="${g===group?'on':''}" onclick="group='${esc(g)}';render()">${esc(g)}</button>`).join('');
+ document.getElementById('dates').innerHTML=dates.slice(0,7).map(d=>`<button class="${d===cur?'on':''}" onclick="cur='${d}';group='All';slide=0;render();restart()">${fmt(d)} · ${DATA.filter(i=>day(i)===d).length}</button>`).join('');
+ document.getElementById('pick').value=cur;
+ const items=group==='All'?itemsAll:itemsAll.filter(i=>lens(i)===group);
+ if(!items.length){document.getElementById('out').innerHTML='<div class="empty">Nothing for this date.</div>';return}
+ const by={};items.forEach(i=>(by[lens(i)]=by[lens(i)]||[]).push(i));
+ document.getElementById('out').innerHTML=Object.entries(by).map(([g,v])=>`<h2>${esc(g)}</h2>`+v.map(x=>`<div class="row"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a><div class="meta">${esc(x.source)}</div><div class="nug">${esc(x.nugget)}</div></div>`).join('')).join('');
+}
+function restart(){clearInterval(timer);timer=setInterval(()=>{const f=DATA.filter(i=>day(i)===cur&&i.featured).length||3;slide=(slide+1)%Math.min(3,f);render()},6000)}
+fetch('data.json').then(r=>r.json()).then(d=>{DATA=d.items||d;window._dates=[...new Set(DATA.map(day).filter(Boolean))].sort().reverse();cur=window._dates[0];render();restart();});
+document.getElementById('pick').onchange=e=>{cur=e.target.value;group='All';slide=0;render();restart()};
 document.addEventListener('click',e=>{const a=e.target.closest('a');if(a&&window.goatcounter)goatcounter.count({path:'out:'+a.href,event:true})});
 </script></body></html>
