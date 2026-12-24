@@ -1,39 +1,50 @@
 {
-  "generatedAt": "2026-12-23T02:41:25.129Z",
+  "generatedAt": "2026-12-24T01:55:38.253Z",
   "publicUrl": "https://bharanitharanr.github.io/ai-edge-portal/",
   "items": [
     {
-      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-      "title": "OSS Scanner: Early results and updates",
-      "source": "Anthropic",
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures",
+      "title": "Transforming raw NMR spectra into precise molecular structures",
+      "source": "Google Research",
       "category": "labs",
+      "tier": 2,
+      "publishedAt": "2026-12-23T15:21:10.000Z",
+      "firstSeenAt": "2026-12-24T01:53:24.397Z",
+      "topic": "AI for science",
+      "nugget": "This piece explores how raw NMR spectra can be transformed into precise molecular structures for scientific analysis."
+    },
+    {
+      "url": "https://latent.space/p/openai-agentic-modes",
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "source": "Latent Space · swyx & Alessio",
+      "category": "voices",
       "tier": 1,
-      "publishedAt": null,
-      "firstSeenAt": "2026-12-23T02:39:31.228Z",
+      "publishedAt": "2026-12-23T15:00:00.000Z",
+      "firstSeenAt": "2026-12-24T01:53:24.415Z",
       "topic": "Agents & harnesses",
-      "nugget": "Anthropic's free scanner sent 85,077 vulnerability reports; maintainers patched 25% overall and 36% of high or critical findings."
+      "nugget": "OpenAI's developer experience lead discusses best practices for Persistent Mode, Skydive and Dots, three new modes of interaction in agentic coding."
     },
     {
-      "url": "https://microsoft.ai/news/microsoft-ignite-2026-mai-keynote",
-      "title": "Microsoft Ignite 2026: MAI keynote transcript",
-      "source": "Microsoft AI",
-      "category": "labs",
+      "url": "https://latent.space/p/ainews-openhands-micro1",
+      "title": "[AINews] The $100M market for your company's data",
+      "source": "Latent Space · swyx & Alessio",
+      "category": "voices",
       "tier": 1,
-      "publishedAt": null,
-      "firstSeenAt": "2026-12-23T02:36:37.549Z",
-      "topic": "Models & reasoning",
-      "nugget": "Microsoft's Ignite keynote touts MAI Code 2 reaching 98% of GPT 6.1 Sol's enterprise-coding benchmark performance at 40% of the cost."
+      "publishedAt": "2026-12-23T07:44:11.000Z",
+      "firstSeenAt": "2026-12-24T01:53:24.415Z",
+      "topic": "Products & industry",
+      "nugget": "AINews explores the $100M market for company data, noting a founder got $25K for his codebase and a customer wanting a whole company."
     },
     {
-      "url": "https://microsoft.ai/news/introducing-mai-image-2-7",
-      "title": "MAI Image 2.7: Frontier quality at a fraction of the cost",
-      "source": "Microsoft AI",
+      "url": "https://openai.com/index/animating-worlds",
+      "title": "Animating worlds",
+      "source": "OpenAI",
       "category": "labs",
       "tier": 1,
-      "publishedAt": null,
-      "firstSeenAt": "2026-12-23T02:36:37.535Z",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "firstSeenAt": "2026-12-24T01:53:24.396Z",
       "topic": "Multimodal & media",
-      "nugget": "Microsoft introduces MAI Image 2.7 and Flash plus Canvas workspace, promising frontier image generation and editing at a fraction of competitors' cost."
+      "nugget": "OpenAI previews how artists can use AI to create and refine fully editable animations, giving creators more control over animated worlds."
     },
     {
       "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
@@ -124,37 +135,26 @@
       "nugget": "Claude Opus 5.6 and Sonnet 5.6 reportedly lead on intelligence and cost efficiency, while developers push back on Anthropic's pretraining safeguards."
     },
     {
-      "url": "https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf",
-      "title": "Coding agents in the social sciences",
+      "url": "https://arxiv.org/abs/2612.37536v1",
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "source": "arXiv",
+      "category": "papers",
+      "tier": 1,
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "firstSeenAt": "2026-12-24T01:55:15.569Z",
+      "topic": "Context & memory",
+      "nugget": "Dedicated memory-writer models produce structured, traceable long-term memories more completely and cheaply than prompted general-purpose models."
+    },
+    {
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "title": "OSS Scanner: Early results and updates",
       "source": "Anthropic",
       "category": "labs",
       "tier": 1,
-      "publishedAt": null,
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "firstSeenAt": "2026-12-23T02:39:31.228Z",
       "topic": "Agents & harnesses",
-      "nugget": "Anthropic explores how coding agents are being used in the social sciences, showing their reach beyond software engineering."
-    },
-    {
-      "url": "https://microsoft.ai/news/introducing-mai-cyber-2-flash",
-      "title": "MAI Cyber 2 Flash: Leading security. Lower cost | Microsoft AI",
-      "source": "Microsoft AI",
-      "category": "labs",
-      "tier": 1,
-      "publishedAt": null,
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "topic": "Models & reasoning",
-      "nugget": "Microsoft AI presents MAI Cyber 2 Flash as offering leading security at lower cost, highlighting efficiency in specialised models."
-    },
-    {
-      "url": "https://microsoft.ai/news/microsoft-build-2026-mai-keynote-transcript",
-      "title": "Microsoft Build 2026: MAI keynote transcript | Microsoft AI",
-      "source": "Microsoft AI",
-      "category": "labs",
-      "tier": 1,
-      "publishedAt": null,
-      "firstSeenAt": "2026-12-22T02:57:53.066Z",
-      "topic": "Products & industry",
-      "nugget": "A transcript of Microsoft AI's Build 2026 keynote, useful for seeing the company's stated priorities in its own words."
+      "nugget": "Anthropic reports maintainers patched 21,337 OSS Scanner findings, including 4,378 high or critical vulnerabilities."
     },
     {
       "url": "https://x.com/AnthropicAI/status/2135163825662177436",
@@ -311,6 +311,28 @@
       "nugget": "OpenAI explores what the next generation of game development could look like, signalling AI’s growing role in how games are made."
     },
     {
+      "url": "https://x.com/simonw/status/2135160944611459135",
+      "title": "Opus 5.6 caught up on video, but Anthropic's usage policies overshadow the launch",
+      "source": "Simon Willison on X",
+      "category": "x",
+      "tier": 1,
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "firstSeenAt": "2026-12-24T01:55:15.569Z",
+      "topic": "Evals, safety & alignment",
+      "nugget": "Willison notes Opus 5.6 matches rivals on video creation, but Anthropic's restrictive new usage policies overshadow its launch."
+    },
+    {
+      "url": "https://x.com/swyx/status/2135134970553528709",
+      "title": "Christmas come early: Opus 5.6 was Model 6, Sonnet is the new Haiku",
+      "source": "swyx on X",
+      "category": "x",
+      "tier": 1,
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "firstSeenAt": "2026-12-24T01:55:15.569Z",
+      "topic": "Models & reasoning",
+      "nugget": "swyx argues internal Model 7 is not far ahead of public Opus 5.6, while Sonnet suits only cheap tasks."
+    },
+    {
       "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
       "title": "Piloting a speed limit on AI self-improvement",
       "source": "Anthropic",
@@ -418,7 +440,7 @@
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "firstSeenAt": "2026-12-23T02:37:31.436Z",
       "topic": "Evals, safety & alignment",
-      "nugget": "Full prerelease safety and alignment testing for Opus 5.6 and Sonnet 5.6, including safeguards and external evaluations."
+      "nugget": "Anthropic's system card reports prerelease safety, alignment, capability, and safeguard testing for Opus and Sonnet 5.6."
     },
     {
       "url": "https://alignment.anthropic.com/training/interventions",
@@ -445,13 +467,13 @@
     {
       "url": "https://x.com/claudeai/status/2135097185549070631",
       "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-      "source": "Claude on X",
+      "source": "Anthropic on X",
       "category": "x",
       "tier": 1,
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "firstSeenAt": "2026-12-22T09:41:40.375Z",
       "topic": "Models & reasoning",
-      "nugget": "Claude announces Opus 5.6 and Sonnet 5.6, more intelligent models for coding, analysis and design with strong high-risk safeguards."
+      "nugget": "Anthropic announces Opus 5.6 and Sonnet 5.6 for coding, analysis, and design, with strong high-risk safeguards."
     },
     {
       "url": "https://x.com/emollick/status/2135097816351699390",
@@ -461,8 +483,8 @@
       "tier": 1,
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "firstSeenAt": "2026-12-22T09:41:40.375Z",
-      "topic": "Ideas & outlook",
-      "nugget": "Mollick says pre-release Opus 5.6 built novel games, a movie, and a brass-and-gears language model, signalling obvious capability takeoff."
+      "topic": "Models & reasoning",
+      "nugget": "Mollick says early Opus 5.6 access made AI's capability takeoff obvious, citing games, a movie, and overnight research."
     },
     {
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
@@ -540,6 +562,17 @@
       "firstSeenAt": "2026-12-22T02:57:53.066Z",
       "topic": "Multimodal & media",
       "nugget": "Live duplex AI from OpenAI, Google, and Thinking Machines, described as under minimum wage, suggests real-time voice AI is getting cheaper."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.32598v2",
+      "title": "Benchmarking Frontier Models as Post-Training Researchers",
+      "source": "arXiv",
+      "category": "papers",
+      "tier": 1,
+      "publishedAt": "2026-12-19T00:00:00.000Z",
+      "firstSeenAt": "2026-12-24T01:55:15.569Z",
+      "topic": "Agents & harnesses",
+      "nugget": "Agents given twelve hours and $10,000 sometimes improved a production model, but often overestimated their own gains."
     },
     {
       "url": "https://x.com/ylecun/status/2134295429923676256",
@@ -681,8 +714,8 @@
       "tier": 1,
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "firstSeenAt": "2026-12-23T02:39:31.228Z",
-      "topic": "Policy & society",
-      "nugget": "Claude will block LLM pretraining research and be trained to improve more slowly at AI research and development."
+      "topic": "Evals, safety & alignment",
+      "nugget": "Anthropic will block LLM pretraining research on its next Opus and slow public models' improvement at AI research."
     },
     {
       "url": "https://huggingface.co/blog/qwen4-harness-adapters",
@@ -781,7 +814,7 @@
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "firstSeenAt": "2026-12-23T02:37:31.436Z",
       "topic": "AI for science",
-      "nugget": "Claude agent teams mined public genomics data for hundreds of candidate biology discoveries, backed by $100 million in grants."
+      "nugget": "Claude agent teams produced hundreds of candidate biology discoveries, shared openly with up to $100 million in grants."
     },
     {
       "url": "https://arxiv.org/abs/2612.29403v1",
@@ -1222,6 +1255,72 @@
       "firstSeenAt": "2026-12-23T02:39:31.228Z",
       "topic": "Products & industry",
       "nugget": "GLM-5.4 is now available on Mistral Cloud on day zero, making the model accessible through Mistral's cloud platform immediately."
+    },
+    {
+      "url": "https://ai.meta.com/blog/introducing-muse-spark-msl/?_hsenc=p2ANqtz-_GLV9lC4-wEhw9cYjp6a2yb1Y--tKdIn8evjGtuIUVkOJkbA49rGEibCOArVqOSfkL38zn6n4WOZSiOTaA0pB8LbygUkkOD_f93P2la4Tg51-sgSQ",
+      "title": "Introducing Muse Spark: Scaling Towards Personal Superintelligence",
+      "source": "Meta AI",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-24T01:53:24.415Z",
+      "topic": "Models & reasoning",
+      "nugget": "Meta introduces Muse Spark, its first Muse multimodal reasoning model supporting tool use, visual chain of thought, and multi-agent orchestration toward personal superintelligence."
+    },
+    {
+      "url": "https://microsoft.ai/news/microsoft-ignite-2026-mai-keynote",
+      "title": "Microsoft Ignite 2026: MAI keynote transcript",
+      "source": "Microsoft AI",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-23T02:36:37.549Z",
+      "topic": "Models & reasoning",
+      "nugget": "Microsoft's Ignite keynote touts MAI Code 2 reaching 98% of GPT 6.1 Sol's enterprise-coding benchmark performance at 40% of the cost."
+    },
+    {
+      "url": "https://microsoft.ai/news/introducing-mai-image-2-7",
+      "title": "MAI Image 2.7: Frontier quality at a fraction of the cost",
+      "source": "Microsoft AI",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-23T02:36:37.535Z",
+      "topic": "Multimodal & media",
+      "nugget": "Microsoft introduces MAI Image 2.7 and Flash plus Canvas workspace, promising frontier image generation and editing at a fraction of competitors' cost."
+    },
+    {
+      "url": "https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf",
+      "title": "Coding agents in the social sciences",
+      "source": "Anthropic",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "topic": "Agents & harnesses",
+      "nugget": "Anthropic explores how coding agents are being used in the social sciences, showing their reach beyond software engineering."
+    },
+    {
+      "url": "https://microsoft.ai/news/introducing-mai-cyber-2-flash",
+      "title": "MAI Cyber 2 Flash: Leading security. Lower cost | Microsoft AI",
+      "source": "Microsoft AI",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "topic": "Models & reasoning",
+      "nugget": "Microsoft AI presents MAI Cyber 2 Flash as offering leading security at lower cost, highlighting efficiency in specialised models."
+    },
+    {
+      "url": "https://microsoft.ai/news/microsoft-build-2026-mai-keynote-transcript",
+      "title": "Microsoft Build 2026: MAI keynote transcript | Microsoft AI",
+      "source": "Microsoft AI",
+      "category": "labs",
+      "tier": 1,
+      "publishedAt": null,
+      "firstSeenAt": "2026-12-22T02:57:53.066Z",
+      "topic": "Products & industry",
+      "nugget": "A transcript of Microsoft AI's Build 2026 keynote, useful for seeing the company's stated priorities in its own words."
     }
   ],
   "sources": [
