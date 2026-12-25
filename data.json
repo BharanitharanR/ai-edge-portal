@@ -3,6 +3,76 @@
  "publicUrl": "https://bharanitharanr.github.io/ai-edge-portal/",
  "items": [
   {
+   "url": "https://latent.space/p/greptile/",
+   "title": "The Death of Human Code Review? \u2014 Greptile CEO Daksh Gupta",
+   "source": "Latent Space",
+   "topic": "Builders / research",
+   "nugget": "",
+   "pickedDate": "2026-12-25",
+   "featured": true,
+   "firstSeenAt": "2026-12-25T02:00:00.000Z"
+  },
+  {
+   "url": "https://huggingface.co/papers/2612.38570",
+   "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+   "source": "Hugging Face Papers",
+   "topic": "Builders / research",
+   "nugget": "",
+   "pickedDate": "2026-12-25",
+   "featured": true,
+   "firstSeenAt": "2026-12-25T02:00:00.000Z"
+  },
+  {
+   "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+   "title": "The Organizational AI Gap",
+   "source": "One Useful Thing",
+   "topic": "Companies & moat",
+   "nugget": "",
+   "pickedDate": "2026-12-25",
+   "featured": false,
+   "firstSeenAt": "2026-12-25T02:00:00.000Z"
+  },
+  {
+   "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+   "title": "Understanding Positional Embeddings in Modern LLMs",
+   "source": "Sebastian Raschka",
+   "topic": "Fundamentals",
+   "nugget": "",
+   "pickedDate": "2026-12-25",
+   "featured": false,
+   "firstSeenAt": "2026-12-25T02:00:00.000Z"
+  },
+  {
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "source": "Hugging Face",
+   "topic": "Latest",
+   "nugget": "",
+   "pickedDate": "2026-12-25",
+   "featured": false,
+   "firstSeenAt": "2026-12-25T02:00:00.000Z"
+  },
+  {
+   "url": "https://latent.space/p/ainews-agent-oversight/",
+   "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+   "source": "Latent Space",
+   "topic": "Latest",
+   "nugget": "",
+   "pickedDate": "2026-12-25",
+   "featured": false,
+   "firstSeenAt": "2026-12-25T02:00:00.000Z"
+  },
+  {
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "title": "A Sonnet for Another Machine",
+   "source": "OpenAI",
+   "topic": "Latest",
+   "nugget": "",
+   "pickedDate": "2026-12-25",
+   "featured": true,
+   "firstSeenAt": "2026-12-25T02:00:00.000Z"
+  },
+  {
    "url": "https://huyenchip.com//2025/01/16/ai-engineering-pitfalls.html",
    "title": "Common pitfalls when building generative AI applications",
    "source": "Chip Huyen",
@@ -29,7 +99,7 @@
    "featured": true
   },
   {
-   "url": "https://huggingface.co/papers",
+   "url": "https://huggingface.co/papers/2612.36899",
    "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
    "source": "Hugging Face Papers",
    "category": "research",

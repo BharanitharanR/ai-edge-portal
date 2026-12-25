@@ -28,7 +28,7 @@ h2{font-family:system-ui;font-size:12px;text-transform:uppercase;letter-spacing:
 let DATA=[],cur='',group='All',slide=0,timer;
 const BGS=[['#111310','#fff'],['#e8eefc','#111'],['#fdf3d8','#111'],['#e6f4ea','#111'],['#fde8e8','#111'],['#efe8fd','#111'],['#e8f6f6','#111']];
 const esc=s=>String(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const day=i=>(i.pickedDate||(i.firstSeenAt||'').slice(0,10));
+const day=i=>i.pickedDate||(((i.firstSeenAt||'').slice(0,10)<'2026-12-24')?(i.firstSeenAt||'').slice(0,10):'');
 const fmt=d=>new Date(d+'T12:00:00').toLocaleDateString('en-IN',{weekday:'short',day:'numeric',month:'short'});
 const lens=i=>i.topic||'Latest';
 function go(url){if(window.goatcounter)goatcounter.count({path:'out:'+url,event:true});window.open(url,'_blank','noopener')}
