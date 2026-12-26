@@ -1,0 +1,1117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI on the Edge</title>
+    <link>https://verticals.co.in/blog</link>
+    <atom:link href="https://bharanitharanr.github.io/ai-edge-portal/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Sat, 26 Dec 2026 03:52:00 GMT</lastBuildDate>
+    <item>
+      <title>Building Persistent Agents</title>
+      <link>https://langchain.dev/blog/building-persistent-agents</link>
+      <guid isPermaLink="true">https://langchain.dev/blog/building-persistent-agents</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <source>LangChain</source>
+      <category>Latest</category>
+      <category>Featured</category>
+      <enclosure url="https://bharanitharanr.github.io/ai-edge-portal/images/2026-12-26-persistent-agents.svg" type="image/svg+xml" />
+    </item>
+    <item>
+      <title>Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory</title>
+      <link>https://arxiv.org/abs/2612.40465v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.40465v1</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <source>arXiv</source>
+      <category>Builders / research</category>
+      <category>Featured</category>
+      <enclosure url="https://bharanitharanr.github.io/ai-edge-portal/images/2026-12-26-auth2state.svg" type="image/svg+xml" />
+    </item>
+    <item>
+      <title>Independent Assessment of Anthropic&apos;s Agent Control and Monitoring Systems</title>
+      <link>https://metr.org/anthropic-control-assessment-dec-2026.pdf</link>
+      <guid isPermaLink="true">https://metr.org/anthropic-control-assessment-dec-2026.pdf</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <source>METR</source>
+      <category>Latest</category>
+      <category>Featured</category>
+      <enclosure url="https://bharanitharanr.github.io/ai-edge-portal/images/2026-12-26-metr.svg" type="image/svg+xml" />
+    </item>
+    <item>
+      <title>Quoting Boris Cherny</title>
+      <link>https://simonwillison.net/2026/Dec/23/boris-cherny/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/23/boris-cherny/</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Simon Willison</source>
+      <category>Latest</category>
+    </item>
+    <item>
+      <title>RSIBench: Can AI Agents Improve Their Own Harnesses?</title>
+      <link>https://arxiv.org/abs/2612.41450v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41450v1</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <source>arXiv</source>
+      <category>Builders / research</category>
+    </item>
+    <item>
+      <title>Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory</title>
+      <link>https://arxiv.org/abs/2612.40629v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.40629v1</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <source>arXiv</source>
+      <category>Builders / research</category>
+    </item>
+    <item>
+      <title>OpenAI Best Practices for Persistent Mode, Skydive and Dots</title>
+      <link>https://latent.space/p/openai-agentic-modes</link>
+      <guid isPermaLink="true">https://latent.space/p/openai-agentic-modes</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Latent Space</source>
+      <category>Latest</category>
+    </item>
+    <item>
+      <title>The Death of Human Code Review? — Greptile CEO Daksh Gupta</title>
+      <link>https://latent.space/p/greptile/</link>
+      <guid isPermaLink="true">https://latent.space/p/greptile/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Latent Space</source>
+      <category>Builders / research</category>
+      <category>Featured</category>
+    </item>
+    <item>
+      <title>Memory as Program: Should Agents Run Their Experience Instead of Rereading It?</title>
+      <link>https://huggingface.co/papers/2612.38570</link>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.38570</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Hugging Face Papers</source>
+      <category>Builders / research</category>
+      <category>Featured</category>
+    </item>
+    <item>
+      <title>A Sonnet for Another Machine</title>
+      <link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
+      <guid isPermaLink="true">https://openai.com/index/surprising-agent-behavior-in-eim1</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI</source>
+      <category>Latest</category>
+      <category>Featured</category>
+    </item>
+    <item>
+      <title>The Organizational AI Gap</title>
+      <link>https://www.oneusefulthing.org/p/the-organizational-ai-gap</link>
+      <guid isPermaLink="true">https://www.oneusefulthing.org/p/the-organizational-ai-gap</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <source>One Useful Thing</source>
+      <category>Companies &amp; moat</category>
+    </item>
+    <item>
+      <title>Understanding Positional Embeddings in Modern LLMs</title>
+      <link>https://magazine.sebastianraschka.com/p/understanding-positional-embeddings</link>
+      <guid isPermaLink="true">https://magazine.sebastianraschka.com/p/understanding-positional-embeddings</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Sebastian Raschka</source>
+      <category>Fundamentals</category>
+    </item>
+    <item>
+      <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
+      <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Hugging Face</source>
+      <category>Latest</category>
+    </item>
+    <item>
+      <title>[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines</title>
+      <link>https://latent.space/p/ainews-agent-oversight/</link>
+      <guid isPermaLink="true">https://latent.space/p/ainews-agent-oversight/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Latent Space</source>
+      <category>Latest</category>
+    </item>
+    <item>
+      <title>HackerTube</title>
+      <link>https://karpathy.bearblog.dev/hacker-tube/</link>
+      <guid isPermaLink="true">https://karpathy.bearblog.dev/hacker-tube/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Andrej Karpathy</source>
+      <category>Fundamentals</category>
+      <category>Featured</category>
+    </item>
+    <item>
+      <title>Expanding our safeguards on AI research</title>
+      <link>https://www.anthropic.com/news/safeguards</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/safeguards</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Anthropic</source>
+      <category>Companies &amp; moat</category>
+      <category>Featured</category>
+    </item>
+    <item>
+      <title>Introducing Muse Spark: Scaling Towards Personal Superintelligence</title>
+      <link>https://ai.meta.com/blog/introducing-muse-spark-msl/?_hsenc=p2ANqtz-_GLV9lC4-wEhw9cYjp6a2yb1Y--tKdIn8evjGtuIUVkOJkbA49rGEibCOArVqOSfkL38zn6n4WOZSiOTaA0pB8LbygUkkOD_f93P2la4Tg51-sgSQ</link>
+      <guid isPermaLink="true">https://ai.meta.com/blog/introducing-muse-spark-msl/?_hsenc=p2ANqtz-_GLV9lC4-wEhw9cYjp6a2yb1Y--tKdIn8evjGtuIUVkOJkbA49rGEibCOArVqOSfkL38zn6n4WOZSiOTaA0pB8LbygUkkOD_f93P2la4Tg51-sgSQ</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Meta AI</source>
+      <category>Models &amp; reasoning</category>
+      <category>Featured</category>
+    </item>
+    <item>
+      <title>Common pitfalls when building generative AI applications</title>
+      <link>https://huyenchip.com//2025/01/16/ai-engineering-pitfalls.html</link>
+      <guid isPermaLink="true">https://huyenchip.com//2025/01/16/ai-engineering-pitfalls.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Chip Huyen</source>
+      <category>Fundamentals</category>
+    </item>
+    <item>
+      <title>WorkX: A Privacy-first and Cost-efficient AI Assistant</title>
+      <link>https://huggingface.co/papers/2612.36899</link>
+      <guid isPermaLink="true">https://huggingface.co/papers/2612.36899</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Hugging Face Papers</source>
+      <category>Agents &amp; harnesses</category>
+    </item>
+    <item>
+      <title>Animating worlds</title>
+      <link>https://openai.com/index/animating-worlds</link>
+      <guid isPermaLink="true">https://openai.com/index/animating-worlds</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI</source>
+      <category>Multimodal &amp; media</category>
+    </item>
+    <item>
+      <title>Bringing real-time security oversight to AI agents</title>
+      <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Google DeepMind</source>
+      <category>Evals, safety &amp; alignment</category>
+    </item>
+    <item>
+      <title>Transforming raw NMR spectra into precise molecular structures</title>
+      <link>https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures</link>
+      <guid isPermaLink="true">https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Google Research</source>
+      <category>AI for science</category>
+    </item>
+    <item>
+      <title>[AINews] The $100M market for your company&apos;s data</title>
+      <link>https://latent.space/p/ainews-openhands-micro1</link>
+      <guid isPermaLink="true">https://latent.space/p/ainews-openhands-micro1</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Latent Space · swyx &amp; Alessio</source>
+      <category>Products &amp; industry</category>
+    </item>
+    <item>
+      <title>Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents</title>
+      <link>https://arxiv.org/abs/2612.37536v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.37536v1</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <source>arXiv</source>
+      <category>Context &amp; memory</category>
+    </item>
+    <item>
+      <title>Opus 5.6 caught up on video, but Anthropic&apos;s usage policies overshadow the launch</title>
+      <link>https://x.com/simonw/status/2135160944611459135</link>
+      <guid isPermaLink="true">https://x.com/simonw/status/2135160944611459135</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Simon Willison on X</source>
+      <category>Evals, safety &amp; alignment</category>
+    </item>
+    <item>
+      <title>Christmas come early: Opus 5.6 was Model 6, Sonnet is the new Haiku</title>
+      <link>https://x.com/swyx/status/2135134970553528709</link>
+      <guid isPermaLink="true">https://x.com/swyx/status/2135134970553528709</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <source>swyx on X</source>
+      <category>Models &amp; reasoning</category>
+    </item>
+    <item>
+      <title>Benchmarking Frontier Models as Post-Training Researchers</title>
+      <link>https://arxiv.org/abs/2612.32598v2</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.32598v2</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <source>arXiv</source>
+      <category>Agents &amp; harnesses</category>
+    </item>
+    <item>
+      <title>llm-anthropic 0.32</title>
+      <link>https://simonwillison.net/2026/Dec/22/llm-anthropic</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/22/llm-anthropic</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Simon Willison</source>
+      <category>Models &amp; reasoning</category>
+    </item>
+    <item>
+      <title>The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
+      <link>https://openai.com/index/chatgpt-financial-services-updates</link>
+      <guid isPermaLink="true">https://openai.com/index/chatgpt-financial-services-updates</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI</source>
+      <category>Products &amp; industry</category>
+    </item>
+    <item>
+      <title>Sergey Levine – Will we unlock general-purpose robotics in 2027?</title>
+      <link>https://www.dwarkesh.com/p/sergey-levine-2</link>
+      <guid isPermaLink="true">https://www.dwarkesh.com/p/sergey-levine-2</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Dwarkesh Patel</source>
+      <category>Robotics &amp; world models</category>
+    </item>
+    <item>
+      <title>Embedding-free topic discovery in Google Shopping</title>
+      <link>https://research.google/blog/embedding-free-topic-discovery-in-google-shopping</link>
+      <guid isPermaLink="true">https://research.google/blog/embedding-free-topic-discovery-in-google-shopping</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Google Research</source>
+      <category>Models &amp; reasoning</category>
+    </item>
+    <item>
+      <title>Mistral Discovery: Frontier AI in the hands of scientists</title>
+      <link>https://mistral.ai/news/mistral-discovery</link>
+      <guid isPermaLink="true">https://mistral.ai/news/mistral-discovery</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Mistral AI</source>
+      <category>AI for science</category>
+    </item>
+    <item>
+      <title>An update on OpenAI’s approach to safety cases</title>
+      <link>https://openai.com/index/openai-safety-cases-update</link>
+      <guid isPermaLink="true">https://openai.com/index/openai-safety-cases-update</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI</source>
+      <category>Evals, safety &amp; alignment</category>
+    </item>
+    <item>
+      <title>OSS Scanner: Early results and updates</title>
+      <link>https://www.anthropic.com/research/oss-scanner-dec-2026</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/oss-scanner-dec-2026</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Anthropic</source>
+      <category>Agents &amp; harnesses</category>
+    </item>
+    <item>
+      <title>We recently piloted a speed limit on AI self-improvement</title>
+      <link>https://x.com/AnthropicAI/status/2135163825662177436</link>
+      <guid isPermaLink="true">https://x.com/AnthropicAI/status/2135163825662177436</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Anthropic on X</source>
+      <category>Evals, safety &amp; alignment</category>
+    </item>
+    <item>
+      <title>AI can help make the internet much more secure than it is today</title>
+      <link>https://x.com/sama/status/2135179055028662577</link>
+      <guid isPermaLink="true">https://x.com/sama/status/2135179055028662577</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Sam Altman on X</source>
+      <category>Evals, safety &amp; alignment</category>
+    </item>
+    <item>
+      <title>Opening an OpenAI Office in Canada</title>
+      <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
+      <guid isPermaLink="true">https://openai.com/index/opening-an-openai-office-in-canada</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI</source>
+      <category>Products &amp; industry</category>
+    </item>
+    <item>
+      <title>It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning</title>
+      <link>https://machinelearning.apple.com/research/co-evolving-generative-retriever</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/co-evolving-generative-retriever</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Apple ML Research</source>
+      <category>Context &amp; memory</category>
+    </item>
+    <item>
+      <title>Piloting a speed limit on AI self-improvement</title>
+      <link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/piloting-a-speed-limit</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Anthropic</source>
+      <category>Evals, safety &amp; alignment</category>
+    </item>
+    <item>
+      <title>Sharing our current approach to aligning Claude</title>
+      <link>https://www.anthropic.com/research/aligning-claude</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/aligning-claude</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Anthropic</source>
+      <category>Evals, safety &amp; alignment</category>
+    </item>
+    <item>
+      <title>GPT-6.2 Cyber System Card</title>
+      <link>https://deploymentsafety.openai.com/gpt-6-2-cyber</link>
+      <guid isPermaLink="true">https://deploymentsafety.openai.com/gpt-6-2-cyber</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI</source>
+      <category>Evals, safety &amp; alignment</category>
+    </item>
+    <item>
+      <title>Claude Opus 5.6 and Sonnet 5.6 are here</title>
+      <link>https://x.com/AnthropicAI/status/2135097431272693850</link>
+      <guid isPermaLink="true">https://x.com/AnthropicAI/status/2135097431272693850</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Anthropic on X</source>
+      <category>Models &amp; reasoning</category>
+    </item>
+    <item>
+      <title>A very, very capable new model</title>
+      <link>https://x.com/sama/status/2135018874408239401</link>
+      <guid isPermaLink="true">https://x.com/sama/status/2135018874408239401</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Sam Altman on X</source>
+      <category>Products &amp; industry</category>
+    </item>
+    <item>
+      <title>OpenAI Voyager and GPT-Ada announcement</title>
+      <link>https://x.com/OpenAI/status/2135014455620846027</link>
+      <guid isPermaLink="true">https://x.com/OpenAI/status/2135014455620846027</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI on X</source>
+      <category>Models &amp; reasoning</category>
+    </item>
+    <item>
+      <title>Updating Claude&apos;s constitution</title>
+      <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/updating-claudes-constitution</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Anthropic</source>
+      <category>Evals, safety &amp; alignment</category>
+    </item>
+    <item>
+      <title>How AI is changing AI research</title>
+      <link>https://www.anthropic.com/research/ai-changing-ai-research</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/ai-changing-ai-research</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Anthropic</source>
+      <category>Agents &amp; harnesses</category>
+    </item>
+    <item>
+      <title>Addendum to GPT-6.3 Astra System Card: GPT-Ada</title>
+      <link>https://deploymentsafety.openai.com/gpt-ada</link>
+      <guid isPermaLink="true">https://deploymentsafety.openai.com/gpt-ada</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI</source>
+      <category>Evals, safety &amp; alignment</category>
+    </item>
+    <item>
+      <title>Claude Opus 5.6 and Claude Sonnet 5.6 System Card</title>
+      <link>https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card</link>
+      <guid isPermaLink="true">https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Anthropic</source>
+      <category>Evals, safety &amp; alignment</category>
+    </item>
+    <item>
+      <title>Anthropic&apos;s alignment training interventions</title>
+      <link>https://alignment.anthropic.com/training/interventions</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/training/interventions</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Anthropic</source>
+      <category>Evals, safety &amp; alignment</category>
+    </item>
+    <item>
+      <title>Anthropic&apos;s alignment evaluations</title>
+      <link>https://alignment.anthropic.com/training/evaluations</link>
+      <guid isPermaLink="true">https://alignment.anthropic.com/training/evaluations</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Anthropic</source>
+      <category>Evals, safety &amp; alignment</category>
+    </item>
+    <item>
+      <title>MemDelta: Learning Long-Term Parametric Memory for LLM Agents through Selective Delta-Rule Updates</title>
+      <link>https://arxiv.org/abs/2612.32931</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.32931</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>arXiv</source>
+      <category>Context &amp; memory</category>
+    </item>
+    <item>
+      <title>Anthropic&apos;s pretraining block signals rapid pretraining progress ahead</title>
+      <link>https://x.com/natolambert/status/2134628133315760500</link>
+      <guid isPermaLink="true">https://x.com/natolambert/status/2134628133315760500</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Nathan Lambert on X</source>
+      <category>Open weights</category>
+    </item>
+    <item>
+      <title>Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
+      <link>https://openai.com/index/human-oversight-of-ai-research</link>
+      <guid isPermaLink="true">https://openai.com/index/human-oversight-of-ai-research</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI</source>
+      <category>Evals, safety &amp; alignment</category>
+    </item>
+    <item>
+      <title>How we built Intelligent UI in ChatGPT</title>
+      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
+      <guid isPermaLink="true">https://openai.com/index/how-we-built-intelligent-ui</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI</source>
+      <category>Products &amp; industry</category>
+    </item>
+    <item>
+      <title>Introducing GPT-Live-1.2 with full-duplex video</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
+      <guid isPermaLink="true">https://openai.com/index/introducing-gpt-live-1-2</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI</source>
+      <category>Multimodal &amp; media</category>
+    </item>
+    <item>
+      <title>Expanding our safeguards on AI research</title>
+      <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/expanding-safeguards-ai-research</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Anthropic</source>
+      <category>Evals, safety &amp; alignment</category>
+    </item>
+    <item>
+      <title>Introducing Claude Conjectures</title>
+      <link>https://www.anthropic.com/conjectures</link>
+      <guid isPermaLink="true">https://www.anthropic.com/conjectures</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Anthropic</source>
+      <category>AI for science</category>
+    </item>
+    <item>
+      <title>AlphaFold Kinome: Mapping the internal wiring of the cell</title>
+      <link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Google DeepMind</source>
+      <category>AI for science</category>
+    </item>
+    <item>
+      <title>A Unified Framework for Probability Estimation of Data-Dependent Events</title>
+      <link>https://machinelearning.apple.com/research/unified-framework-probability-estimation</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/unified-framework-probability-estimation</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Apple ML Research</source>
+      <category>Models &amp; reasoning</category>
+    </item>
+    <item>
+      <title>GLM-5.4 is now available on Mistral Cloud, on day zero.</title>
+      <link>https://mistral.ai/news/glm-5-4</link>
+      <guid isPermaLink="true">https://mistral.ai/news/glm-5-4</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Mistral AI</source>
+      <category>Products &amp; industry</category>
+    </item>
+    <item>
+      <title>Microsoft Ignite 2026: MAI keynote transcript</title>
+      <link>https://microsoft.ai/news/microsoft-ignite-2026-mai-keynote</link>
+      <guid isPermaLink="true">https://microsoft.ai/news/microsoft-ignite-2026-mai-keynote</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Microsoft AI</source>
+      <category>Models &amp; reasoning</category>
+    </item>
+    <item>
+      <title>MAI Image 2.7: Frontier quality at a fraction of the cost</title>
+      <link>https://microsoft.ai/news/introducing-mai-image-2-7</link>
+      <guid isPermaLink="true">https://microsoft.ai/news/introducing-mai-image-2-7</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Microsoft AI</source>
+      <category>Multimodal &amp; media</category>
+    </item>
+    <item>
+      <title>[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy</title>
+      <link>https://latent.space/p/ainews-claude-opus-sonnet-5-6</link>
+      <guid isPermaLink="true">https://latent.space/p/ainews-claude-opus-sonnet-5-6</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Latent Space · swyx &amp; Alessio</source>
+      <category>Models &amp; reasoning</category>
+    </item>
+    <item>
+      <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
+      <link>https://simonwillison.net/2026/Dec/21/claude-5-6</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/21/claude-5-6</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Simon Willison</source>
+      <category>Models &amp; reasoning</category>
+    </item>
+    <item>
+      <title>Is It Still Worth Learning to Code in the Age of AI?</title>
+      <link>https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42</link>
+      <guid isPermaLink="true">https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Ahead of AI · Sebastian Raschka</source>
+      <category>Policy &amp; society</category>
+    </item>
+    <item>
+      <title>Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap</title>
+      <link>https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3</link>
+      <guid isPermaLink="true">https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Ahead of AI · Sebastian Raschka</source>
+      <category>Open weights</category>
+    </item>
+    <item>
+      <title>How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator</title>
+      <link>https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator</link>
+      <guid isPermaLink="true">https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Latent Space · swyx &amp; Alessio</source>
+      <category>Products &amp; industry</category>
+    </item>
+    <item>
+      <title>Machines I Built in My Sleep</title>
+      <link>https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep</link>
+      <guid isPermaLink="true">https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>One Useful Thing · Ethan Mollick</source>
+      <category>Ideas &amp; outlook</category>
+    </item>
+    <item>
+      <title>Extremely sparse supervision in LLM post-training</title>
+      <link>https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training</link>
+      <guid isPermaLink="true">https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Amazon Science</source>
+      <category>Models &amp; reasoning</category>
+    </item>
+    <item>
+      <title>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
+      <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Hugging Face</source>
+      <category>Robotics &amp; world models</category>
+    </item>
+    <item>
+      <title>Introducing OpenAI Voyager</title>
+      <link>https://openai.com/index/voyager</link>
+      <guid isPermaLink="true">https://openai.com/index/voyager</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI</source>
+      <category>Products &amp; industry</category>
+    </item>
+    <item>
+      <title>GPT-Ada helps physicists make progress on decades-old problems</title>
+      <link>https://openai.com/index/gpt-ada-physics</link>
+      <guid isPermaLink="true">https://openai.com/index/gpt-ada-physics</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI</source>
+      <category>AI for science</category>
+    </item>
+    <item>
+      <title>The next generation of game development</title>
+      <link>https://openai.com/index/next-generation-game-development</link>
+      <guid isPermaLink="true">https://openai.com/index/next-generation-game-development</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI</source>
+      <category>Multimodal &amp; media</category>
+    </item>
+    <item>
+      <title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <link>https://x.com/claudeai/status/2135097185549070631</link>
+      <guid isPermaLink="true">https://x.com/claudeai/status/2135097185549070631</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Anthropic on X</source>
+      <category>Models &amp; reasoning</category>
+    </item>
+    <item>
+      <title>I had a chance to try Opus 5.6 before release &amp; the takeoff in AI ability is now obvious</title>
+      <link>https://x.com/emollick/status/2135097816351699390</link>
+      <guid isPermaLink="true">https://x.com/emollick/status/2135097816351699390</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Ethan Mollick on X</source>
+      <category>Models &amp; reasoning</category>
+    </item>
+    <item>
+      <title>Hebbia gets the right answer in 40% fewer steps with GPT-6.3</title>
+      <link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
+      <guid isPermaLink="true">https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI</source>
+      <category>Products &amp; industry</category>
+    </item>
+    <item>
+      <title>Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</title>
+      <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
+      <guid isPermaLink="true">https://openai.com/index/introducing-gpt-6-2-cyber</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>OpenAI</source>
+      <category>Models &amp; reasoning</category>
+    </item>
+    <item>
+      <title>The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q</title>
+      <link>https://x.com/sama/status/2134459705598894566</link>
+      <guid isPermaLink="true">https://x.com/sama/status/2134459705598894566</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Sam Altman on X</source>
+      <category>AI for science</category>
+    </item>
+    <item>
+      <title>Anthropic’s guardrails against open science will rapidly increase AI risk</title>
+      <link>https://www.interconnects.ai/p/anthropics-guardrails-against-open</link>
+      <guid isPermaLink="true">https://www.interconnects.ai/p/anthropics-guardrails-against-open</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Interconnects · Nathan Lambert</source>
+      <category>Evals, safety &amp; alignment</category>
+    </item>
+    <item>
+      <title>[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod</title>
+      <link>https://latent.space/p/ainews-gpt-live-1-2</link>
+      <guid isPermaLink="true">https://latent.space/p/ainews-gpt-live-1-2</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Latent Space · swyx &amp; Alessio</source>
+      <category>Multimodal &amp; media</category>
+    </item>
+    <item>
+      <title>Time to declaude</title>
+      <link>https://x.com/ylecun/status/2134295429923676256</link>
+      <guid isPermaLink="true">https://x.com/ylecun/status/2134295429923676256</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Yann LeCun on X</source>
+      <category>Ideas &amp; outlook</category>
+    </item>
+    <item>
+      <title>Why Europe’s search data sharing mandate puts users’ privacy at risk</title>
+      <link>https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk</link>
+      <guid isPermaLink="true">https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Google Research</source>
+      <category>Policy &amp; society</category>
+    </item>
+    <item>
+      <title>Mathematical proof discovery with Gemini</title>
+      <link>https://research.google/blog/mathematical-proof-discovery-with-gemini</link>
+      <guid isPermaLink="true">https://research.google/blog/mathematical-proof-discovery-with-gemini</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Google Research</source>
+      <category>AI for science</category>
+    </item>
+    <item>
+      <title>Finding communities in a token graph speeds up long-context LLM inference</title>
+      <link>https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference</link>
+      <guid isPermaLink="true">https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Amazon Science</source>
+      <category>Context &amp; memory</category>
+    </item>
+    <item>
+      <title>The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology</title>
+      <link>https://latent.space/p/databricks-unity-ontology</link>
+      <guid isPermaLink="true">https://latent.space/p/databricks-unity-ontology</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Latent Space · swyx &amp; Alessio</source>
+      <category>Context &amp; memory</category>
+    </item>
+    <item>
+      <title>Run Any Inference Engine in Its Own Container with a More Modular Dynamo</title>
+      <link>https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>NVIDIA Developer</source>
+      <category>Compute &amp; infrastructure</category>
+    </item>
+    <item>
+      <title>Beyond the bottleneck: Rapid AI prototyping with Model Specializer</title>
+      <link>https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer</link>
+      <guid isPermaLink="true">https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Google Research</source>
+      <category>Models &amp; reasoning</category>
+    </item>
+    <item>
+      <title>Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Google AI</source>
+      <category>Ideas &amp; outlook</category>
+    </item>
+    <item>
+      <title>llm-openai-via-codex 0.1a1</title>
+      <link>https://simonwillison.net/2026/Dec/18/llm-openai-via-codex</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/llm-openai-via-codex</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Simon Willison</source>
+      <category>Agents &amp; harnesses</category>
+    </item>
+    <item>
+      <title>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
+      <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/qwen4-harness-adapters</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Hugging Face</source>
+      <category>Agents &amp; harnesses</category>
+    </item>
+    <item>
+      <title>Scaling Laws for Speech-Only Language Models</title>
+      <link>https://machinelearning.apple.com/research/scaling-laws-speech-models</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/scaling-laws-speech-models</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Apple ML Research</source>
+      <category>Models &amp; reasoning</category>
+    </item>
+    <item>
+      <title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
+      <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Hugging Face</source>
+      <category>Models &amp; reasoning</category>
+    </item>
+    <item>
+      <title>Ground Agents in Business Context with NVIDIA Auto-Ontology</title>
+      <link>https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>NVIDIA Developer</source>
+      <category>Agents &amp; harnesses</category>
+    </item>
+    <item>
+      <title>Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay</title>
+      <link>https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>NVIDIA Developer</source>
+      <category>Agents &amp; harnesses</category>
+    </item>
+    <item>
+      <title>Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX</title>
+      <link>https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>NVIDIA Developer</source>
+      <category>Compute &amp; infrastructure</category>
+    </item>
+    <item>
+      <title>Mistral 5. Nano and Flash</title>
+      <link>https://mistral.ai/news/mistral-5</link>
+      <guid isPermaLink="true">https://mistral.ai/news/mistral-5</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Mistral AI</source>
+      <category>Models &amp; reasoning</category>
+    </item>
+    <item>
+      <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
+      <link>https://allenai.org/blog/molmo3-vllm</link>
+      <guid isPermaLink="true">https://allenai.org/blog/molmo3-vllm</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Ai2 (Allen Institute)</source>
+      <category>Multimodal &amp; media</category>
+    </item>
+    <item>
+      <title>Curse of Corpus: Do Models Reason Beyond Counting and Composition?</title>
+      <link>https://arxiv.org/abs/2612.29403v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.29403v1</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>arXiv</source>
+      <category>Evals, safety &amp; alignment</category>
+    </item>
+    <item>
+      <title>Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search</title>
+      <link>https://machinelearning.apple.com/research/relevance-gated-personalization</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/relevance-gated-personalization</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Apple ML Research</source>
+      <category>Context &amp; memory</category>
+    </item>
+    <item>
+      <title>Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation</title>
+      <link>https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Apple ML Research</source>
+      <category>Models &amp; reasoning</category>
+    </item>
+    <item>
+      <title>Building planetary resilience against disease outbreaks</title>
+      <link>https://research.google/blog/building-planetary-resilience-against-disease-outbreaks</link>
+      <guid isPermaLink="true">https://research.google/blog/building-planetary-resilience-against-disease-outbreaks</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Google Research</source>
+      <category>AI for science</category>
+    </item>
+    <item>
+      <title>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
+      <link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Google DeepMind</source>
+      <category>Multimodal &amp; media</category>
+    </item>
+    <item>
+      <title>Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills</title>
+      <link>https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills</link>
+      <guid isPermaLink="true">https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>NVIDIA Developer</source>
+      <category>Agents &amp; harnesses</category>
+    </item>
+    <item>
+      <title>Advancing frontier cyber defense with Gemini Titanium</title>
+      <link>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Google DeepMind</source>
+      <category>Evals, safety &amp; alignment</category>
+    </item>
+    <item>
+      <title>PhotoPeel: Decomposing Photos into Multiple Layers</title>
+      <link>https://machinelearning.apple.com/research/photopeel-layer-decomposition</link>
+      <guid isPermaLink="true">https://machinelearning.apple.com/research/photopeel-layer-decomposition</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Apple ML Research</source>
+      <category>Multimodal &amp; media</category>
+    </item>
+    <item>
+      <title>Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</title>
+      <link>https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Simon Willison</source>
+      <category>Agents &amp; harnesses</category>
+    </item>
+    <item>
+      <title>datasette-agent-sandbox-sprites 0.1a0</title>
+      <link>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Simon Willison</source>
+      <category>Agents &amp; harnesses</category>
+    </item>
+    <item>
+      <title>datasette-agent-sandbox 0.1a0</title>
+      <link>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Simon Willison</source>
+      <category>Agents &amp; harnesses</category>
+    </item>
+    <item>
+      <title>Google Research 2026: Asking bold questions, accelerating breakthroughs</title>
+      <link>https://research.google/blog/asking-bold-questions-accelerating-breakthroughs</link>
+      <guid isPermaLink="true">https://research.google/blog/asking-bold-questions-accelerating-breakthroughs</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Google Research</source>
+      <category>Ideas &amp; outlook</category>
+    </item>
+    <item>
+      <title>Lyria 4: Evolving music generation into co-production</title>
+      <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Google DeepMind</source>
+      <category>Multimodal &amp; media</category>
+    </item>
+    <item>
+      <title>A more helpful creative agent in Google Flow</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Google AI</source>
+      <category>Agents &amp; harnesses</category>
+    </item>
+    <item>
+      <title>How Gemini 4 is helping scientists accelerate their research</title>
+      <link>https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Google DeepMind</source>
+      <category>AI for science</category>
+    </item>
+    <item>
+      <title>Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation</title>
+      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Hugging Face</source>
+      <category>Robotics &amp; world models</category>
+    </item>
+    <item>
+      <title>Can you trust Hugging Face downloads as a metric of success?</title>
+      <link>https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads</link>
+      <guid isPermaLink="true">https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Interconnects · Nathan Lambert</source>
+      <category>Open weights</category>
+    </item>
+    <item>
+      <title>Gemini Decision 2: A frontier decision model</title>
+      <link>https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Google DeepMind</source>
+      <category>Models &amp; reasoning</category>
+    </item>
+    <item>
+      <title>Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty</title>
+      <link>https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek</link>
+      <guid isPermaLink="true">https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Interconnects · Nathan Lambert</source>
+      <category>Open weights</category>
+    </item>
+    <item>
+      <title>How US and Chinese LLMs Build on Each Other</title>
+      <link>https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on</link>
+      <guid isPermaLink="true">https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Ahead of AI · Sebastian Raschka</source>
+      <category>Policy &amp; society</category>
+    </item>
+    <item>
+      <title>Easing power grid congestion</title>
+      <link>https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Google DeepMind</source>
+      <category>Compute &amp; infrastructure</category>
+    </item>
+    <item>
+      <title>Advice for new people in ML</title>
+      <link>https://www.interconnects.ai/p/advice-for-new-people-in-ml</link>
+      <guid isPermaLink="true">https://www.interconnects.ai/p/advice-for-new-people-in-ml</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Interconnects · Nathan Lambert</source>
+      <category>Ideas &amp; outlook</category>
+    </item>
+    <item>
+      <title>Shoring up the AutomationBench benchmark</title>
+      <link>https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark</link>
+      <guid isPermaLink="true">https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Amazon Science</source>
+      <category>Evals, safety &amp; alignment</category>
+    </item>
+    <item>
+      <title>Accurate, robust transcription for real-world audio</title>
+      <link>https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio</link>
+      <guid isPermaLink="true">https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Google DeepMind</source>
+      <category>Multimodal &amp; media</category>
+    </item>
+    <item>
+      <title>QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU</title>
+      <link>https://huggingface.co/blog/qvac/transcribepsy2</link>
+      <guid isPermaLink="true">https://huggingface.co/blog/qvac/transcribepsy2</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Hugging Face</source>
+      <category>Multimodal &amp; media</category>
+    </item>
+    <item>
+      <title>Training the next Olmo with Google Cloud TPUs</title>
+      <link>https://allenai.org/blog/google-cloud-neurips</link>
+      <guid isPermaLink="true">https://allenai.org/blog/google-cloud-neurips</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Ai2 (Allen Institute)</source>
+      <category>Compute &amp; infrastructure</category>
+    </item>
+    <item>
+      <title>Try your Google AI Ultra plan in eligible coding agents</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Google AI</source>
+      <category>Agents &amp; harnesses</category>
+    </item>
+    <item>
+      <title>SPECTER3: Embeddings for scientific search and patent retrieval</title>
+      <link>https://allenai.org/blog/specter3</link>
+      <guid isPermaLink="true">https://allenai.org/blog/specter3</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Ai2 (Allen Institute)</source>
+      <category>Context &amp; memory</category>
+    </item>
+    <item>
+      <title>RSI&apos;s human factors</title>
+      <link>https://www.interconnects.ai/p/rsis-human-factors</link>
+      <guid isPermaLink="true">https://www.interconnects.ai/p/rsis-human-factors</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Interconnects · Nathan Lambert</source>
+      <category>Ideas &amp; outlook</category>
+    </item>
+    <item>
+      <title>Import AI 484: Semi-autonomous AI research; Google&apos;s cell LLM; and a love letter for an AI</title>
+      <link>https://importai.substack.com/p/import-ai-484-semi-autonomous-ai</link>
+      <guid isPermaLink="true">https://importai.substack.com/p/import-ai-484-semi-autonomous-ai</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Import AI · Jack Clark</source>
+      <category>Ideas &amp; outlook</category>
+    </item>
+    <item>
+      <title>Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions</title>
+      <link>https://allenai.org/blog/weather-downscaling</link>
+      <guid isPermaLink="true">https://allenai.org/blog/weather-downscaling</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Ai2 (Allen Institute)</source>
+      <category>AI for science</category>
+    </item>
+    <item>
+      <title>Introducing mid-conversation instructions in the Gemini API</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates</link>
+      <guid isPermaLink="true">https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Google AI</source>
+      <category>Agents &amp; harnesses</category>
+    </item>
+    <item>
+      <title>Introducing Mistral Crash Dynamics.</title>
+      <link>https://mistral.ai/news/mistral-crash-dynamics</link>
+      <guid isPermaLink="true">https://mistral.ai/news/mistral-crash-dynamics</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Mistral AI</source>
+      <category>Robotics &amp; world models</category>
+    </item>
+    <item>
+      <title>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
+      <link>https://allenai.org/blog/molmo3</link>
+      <guid isPermaLink="true">https://allenai.org/blog/molmo3</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Ai2 (Allen Institute)</source>
+      <category>Multimodal &amp; media</category>
+    </item>
+    <item>
+      <title>Anthropic &amp; OpenAI should release their secret internal models</title>
+      <link>https://www.dwarkesh.com/p/no-internal-external-gap</link>
+      <guid isPermaLink="true">https://www.dwarkesh.com/p/no-internal-external-gap</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Dwarkesh Patel</source>
+      <category>Policy &amp; society</category>
+    </item>
+    <item>
+      <title>Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding</title>
+      <link>https://mistral.ai/news/keyrings-textorca-watermark</link>
+      <guid isPermaLink="true">https://mistral.ai/news/keyrings-textorca-watermark</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Mistral AI</source>
+      <category>Evals, safety &amp; alignment</category>
+    </item>
+    <item>
+      <title>Content authenticity and detection tools for generative AI transparency</title>
+      <link>https://mistral.ai/news/content-authenticity</link>
+      <guid isPermaLink="true">https://mistral.ai/news/content-authenticity</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Mistral AI</source>
+      <category>Evals, safety &amp; alignment</category>
+    </item>
+    <item>
+      <title>Coding agents in the social sciences</title>
+      <link>https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf</link>
+      <guid isPermaLink="true">https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Anthropic</source>
+      <category>Agents &amp; harnesses</category>
+    </item>
+    <item>
+      <title>MAI Cyber 2 Flash: Leading security. Lower cost | Microsoft AI</title>
+      <link>https://microsoft.ai/news/introducing-mai-cyber-2-flash</link>
+      <guid isPermaLink="true">https://microsoft.ai/news/introducing-mai-cyber-2-flash</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Microsoft AI</source>
+      <category>Models &amp; reasoning</category>
+    </item>
+    <item>
+      <title>Microsoft Build 2026: MAI keynote transcript | Microsoft AI</title>
+      <link>https://microsoft.ai/news/microsoft-build-2026-mai-keynote-transcript</link>
+      <guid isPermaLink="true">https://microsoft.ai/news/microsoft-build-2026-mai-keynote-transcript</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Microsoft AI</source>
+      <category>Products &amp; industry</category>
+    </item>
+  </channel>
+</rss>

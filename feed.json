@@ -1,0 +1,1382 @@
+{
+  "title": "AI on the Edge",
+  "url": "https://verticals.co.in/blog",
+  "feedUrl": "https://bharanitharanr.github.io/ai-edge-portal/feed.json",
+  "generatedAt": "2026-12-26T03:52:00.000Z",
+  "count": 137,
+  "items": [
+    {
+      "title": "Building Persistent Agents",
+      "url": "https://langchain.dev/blog/building-persistent-agents",
+      "source": "LangChain",
+      "publishedDate": "2026-12-08",
+      "pickedDate": "2026-12-26",
+      "collectedDate": "2026-12-26",
+      "group": "Latest",
+      "featured": true,
+      "image": "https://bharanitharanr.github.io/ai-edge-portal/images/2026-12-26-persistent-agents.svg"
+    },
+    {
+      "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+      "url": "https://arxiv.org/abs/2612.40465v1",
+      "source": "arXiv",
+      "publishedDate": "2026-12-24",
+      "pickedDate": "2026-12-26",
+      "collectedDate": "2026-12-26",
+      "group": "Builders / research",
+      "featured": true,
+      "image": "https://bharanitharanr.github.io/ai-edge-portal/images/2026-12-26-auth2state.svg"
+    },
+    {
+      "title": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+      "url": "https://metr.org/anthropic-control-assessment-dec-2026.pdf",
+      "source": "METR",
+      "publishedDate": "2026-12-22",
+      "pickedDate": "2026-12-26",
+      "collectedDate": "2026-12-26",
+      "group": "Latest",
+      "featured": true,
+      "image": "https://bharanitharanr.github.io/ai-edge-portal/images/2026-12-26-metr.svg"
+    },
+    {
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "source": "Simon Willison",
+      "publishedDate": "2026-12-23",
+      "pickedDate": "2026-12-26",
+      "collectedDate": "2026-12-26",
+      "group": "Latest",
+      "featured": false
+    },
+    {
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://arxiv.org/abs/2612.41450v1",
+      "source": "arXiv",
+      "publishedDate": "2026-12-24",
+      "pickedDate": "2026-12-26",
+      "collectedDate": "2026-12-26",
+      "group": "Builders / research",
+      "featured": false
+    },
+    {
+      "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+      "url": "https://arxiv.org/abs/2612.40629v1",
+      "source": "arXiv",
+      "publishedDate": "2026-12-24",
+      "pickedDate": "2026-12-26",
+      "collectedDate": "2026-12-26",
+      "group": "Builders / research",
+      "featured": false
+    },
+    {
+      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+      "url": "https://latent.space/p/openai-agentic-modes",
+      "source": "Latent Space",
+      "publishedDate": "2026-12-23",
+      "pickedDate": "2026-12-26",
+      "collectedDate": "2026-12-24",
+      "group": "Latest",
+      "featured": false
+    },
+    {
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://latent.space/p/greptile/",
+      "source": "Latent Space",
+      "publishedDate": null,
+      "pickedDate": "2026-12-25",
+      "collectedDate": "2026-12-25",
+      "group": "Builders / research",
+      "featured": true
+    },
+    {
+      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+      "url": "https://huggingface.co/papers/2612.38570",
+      "source": "Hugging Face Papers",
+      "publishedDate": null,
+      "pickedDate": "2026-12-25",
+      "collectedDate": "2026-12-25",
+      "group": "Builders / research",
+      "featured": true
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
+      "publishedDate": null,
+      "pickedDate": "2026-12-25",
+      "collectedDate": "2026-12-25",
+      "group": "Latest",
+      "featured": true
+    },
+    {
+      "title": "The Organizational AI Gap",
+      "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+      "source": "One Useful Thing",
+      "publishedDate": null,
+      "pickedDate": "2026-12-25",
+      "collectedDate": "2026-12-25",
+      "group": "Companies & moat",
+      "featured": false
+    },
+    {
+      "title": "Understanding Positional Embeddings in Modern LLMs",
+      "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+      "source": "Sebastian Raschka",
+      "publishedDate": null,
+      "pickedDate": "2026-12-25",
+      "collectedDate": "2026-12-25",
+      "group": "Fundamentals",
+      "featured": false
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face",
+      "publishedDate": null,
+      "pickedDate": "2026-12-25",
+      "collectedDate": "2026-12-25",
+      "group": "Latest",
+      "featured": false
+    },
+    {
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "source": "Latent Space",
+      "publishedDate": null,
+      "pickedDate": "2026-12-25",
+      "collectedDate": "2026-12-25",
+      "group": "Latest",
+      "featured": false
+    },
+    {
+      "title": "HackerTube",
+      "url": "https://karpathy.bearblog.dev/hacker-tube/",
+      "source": "Andrej Karpathy",
+      "publishedDate": "2026-10-31",
+      "pickedDate": "2026-12-24",
+      "collectedDate": "2026-12-24",
+      "group": "Fundamentals",
+      "featured": true
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/safeguards",
+      "source": "Anthropic",
+      "publishedDate": "2026-12-18",
+      "pickedDate": "2026-12-24",
+      "collectedDate": "2026-12-24",
+      "group": "Companies & moat",
+      "featured": true
+    },
+    {
+      "title": "Introducing Muse Spark: Scaling Towards Personal Superintelligence",
+      "url": "https://ai.meta.com/blog/introducing-muse-spark-msl/?_hsenc=p2ANqtz-_GLV9lC4-wEhw9cYjp6a2yb1Y--tKdIn8evjGtuIUVkOJkbA49rGEibCOArVqOSfkL38zn6n4WOZSiOTaA0pB8LbygUkkOD_f93P2la4Tg51-sgSQ",
+      "source": "Meta AI",
+      "publishedDate": null,
+      "pickedDate": "2026-12-24",
+      "collectedDate": "2026-12-24",
+      "group": "Models & reasoning",
+      "featured": true
+    },
+    {
+      "title": "Common pitfalls when building generative AI applications",
+      "url": "https://huyenchip.com//2025/01/16/ai-engineering-pitfalls.html",
+      "source": "Chip Huyen",
+      "publishedDate": "2025-01-16",
+      "pickedDate": "2026-12-24",
+      "collectedDate": "2026-12-24",
+      "group": "Fundamentals",
+      "featured": false
+    },
+    {
+      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "url": "https://huggingface.co/papers/2612.36899",
+      "source": "Hugging Face Papers",
+      "publishedDate": "2026-12-23",
+      "pickedDate": "2026-12-24",
+      "collectedDate": "2026-12-24",
+      "group": "Agents & harnesses",
+      "featured": false
+    },
+    {
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "publishedDate": "2026-12-23",
+      "pickedDate": "2026-12-24",
+      "collectedDate": "2026-12-24",
+      "group": "Multimodal & media",
+      "featured": false
+    },
+    {
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "source": "Google DeepMind",
+      "publishedDate": "2026-12-22",
+      "pickedDate": "2026-12-24",
+      "collectedDate": "2026-12-23",
+      "group": "Evals, safety & alignment",
+      "featured": false
+    },
+    {
+      "title": "Transforming raw NMR spectra into precise molecular structures",
+      "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures",
+      "source": "Google Research",
+      "publishedDate": "2026-12-23",
+      "pickedDate": null,
+      "collectedDate": "2026-12-24",
+      "group": "AI for science",
+      "featured": false
+    },
+    {
+      "title": "[AINews] The $100M market for your company's data",
+      "url": "https://latent.space/p/ainews-openhands-micro1",
+      "source": "Latent Space · swyx & Alessio",
+      "publishedDate": "2026-12-23",
+      "pickedDate": null,
+      "collectedDate": "2026-12-24",
+      "group": "Products & industry",
+      "featured": false
+    },
+    {
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "url": "https://arxiv.org/abs/2612.37536v1",
+      "source": "arXiv",
+      "publishedDate": "2026-12-22",
+      "pickedDate": null,
+      "collectedDate": "2026-12-24",
+      "group": "Context & memory",
+      "featured": false
+    },
+    {
+      "title": "Opus 5.6 caught up on video, but Anthropic's usage policies overshadow the launch",
+      "url": "https://x.com/simonw/status/2135160944611459135",
+      "source": "Simon Willison on X",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-24",
+      "group": "Evals, safety & alignment",
+      "featured": false
+    },
+    {
+      "title": "Christmas come early: Opus 5.6 was Model 6, Sonnet is the new Haiku",
+      "url": "https://x.com/swyx/status/2135134970553528709",
+      "source": "swyx on X",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-24",
+      "group": "Models & reasoning",
+      "featured": false
+    },
+    {
+      "title": "Benchmarking Frontier Models as Post-Training Researchers",
+      "url": "https://arxiv.org/abs/2612.32598v2",
+      "source": "arXiv",
+      "publishedDate": "2026-12-19",
+      "pickedDate": null,
+      "collectedDate": "2026-12-24",
+      "group": "Agents & harnesses",
+      "featured": false
+    },
+    {
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+      "source": "Simon Willison",
+      "publishedDate": "2026-12-22",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Models & reasoning",
+      "featured": false
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "publishedDate": "2026-12-22",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Products & industry",
+      "featured": false
+    },
+    {
+      "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+      "url": "https://www.dwarkesh.com/p/sergey-levine-2",
+      "source": "Dwarkesh Patel",
+      "publishedDate": "2026-12-22",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Robotics & world models",
+      "featured": false
+    },
+    {
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping",
+      "source": "Google Research",
+      "publishedDate": "2026-12-22",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Models & reasoning",
+      "featured": false
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "source": "Mistral AI",
+      "publishedDate": "2026-12-22",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "AI for science",
+      "featured": false
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "publishedDate": "2026-12-22",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Evals, safety & alignment",
+      "featured": false
+    },
+    {
+      "title": "OSS Scanner: Early results and updates",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "source": "Anthropic",
+      "publishedDate": "2026-12-22",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Agents & harnesses",
+      "featured": false
+    },
+    {
+      "title": "We recently piloted a speed limit on AI self-improvement",
+      "url": "https://x.com/AnthropicAI/status/2135163825662177436",
+      "source": "Anthropic on X",
+      "publishedDate": "2026-12-22",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Evals, safety & alignment",
+      "featured": false
+    },
+    {
+      "title": "AI can help make the internet much more secure than it is today",
+      "url": "https://x.com/sama/status/2135179055028662577",
+      "source": "Sam Altman on X",
+      "publishedDate": "2026-12-22",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Evals, safety & alignment",
+      "featured": false
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "publishedDate": "2026-12-22",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Products & industry",
+      "featured": false
+    },
+    {
+      "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+      "url": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+      "source": "Apple ML Research",
+      "publishedDate": "2026-12-22",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Context & memory",
+      "featured": false
+    },
+    {
+      "title": "Piloting a speed limit on AI self-improvement",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "source": "Anthropic",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Evals, safety & alignment",
+      "featured": false
+    },
+    {
+      "title": "Sharing our current approach to aligning Claude",
+      "url": "https://www.anthropic.com/research/aligning-claude",
+      "source": "Anthropic",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Evals, safety & alignment",
+      "featured": false
+    },
+    {
+      "title": "GPT-6.2 Cyber System Card",
+      "url": "https://deploymentsafety.openai.com/gpt-6-2-cyber",
+      "source": "OpenAI",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Evals, safety & alignment",
+      "featured": false
+    },
+    {
+      "title": "Claude Opus 5.6 and Sonnet 5.6 are here",
+      "url": "https://x.com/AnthropicAI/status/2135097431272693850",
+      "source": "Anthropic on X",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Models & reasoning",
+      "featured": false
+    },
+    {
+      "title": "A very, very capable new model",
+      "url": "https://x.com/sama/status/2135018874408239401",
+      "source": "Sam Altman on X",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Products & industry",
+      "featured": false
+    },
+    {
+      "title": "OpenAI Voyager and GPT-Ada announcement",
+      "url": "https://x.com/OpenAI/status/2135014455620846027",
+      "source": "OpenAI on X",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Models & reasoning",
+      "featured": false
+    },
+    {
+      "title": "Updating Claude's constitution",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "source": "Anthropic",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Evals, safety & alignment",
+      "featured": false
+    },
+    {
+      "title": "How AI is changing AI research",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "source": "Anthropic",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Agents & harnesses",
+      "featured": false
+    },
+    {
+      "title": "Addendum to GPT-6.3 Astra System Card: GPT-Ada",
+      "url": "https://deploymentsafety.openai.com/gpt-ada",
+      "source": "OpenAI",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Evals, safety & alignment",
+      "featured": false
+    },
+    {
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card",
+      "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+      "source": "Anthropic",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Evals, safety & alignment",
+      "featured": false
+    },
+    {
+      "title": "Anthropic's alignment training interventions",
+      "url": "https://alignment.anthropic.com/training/interventions",
+      "source": "Anthropic",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Evals, safety & alignment",
+      "featured": false
+    },
+    {
+      "title": "Anthropic's alignment evaluations",
+      "url": "https://alignment.anthropic.com/training/evaluations",
+      "source": "Anthropic",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Evals, safety & alignment",
+      "featured": false
+    },
+    {
+      "title": "MemDelta: Learning Long-Term Parametric Memory for LLM Agents through Selective Delta-Rule Updates",
+      "url": "https://arxiv.org/abs/2612.32931",
+      "source": "arXiv",
+      "publishedDate": "2026-12-20",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Context & memory",
+      "featured": false
+    },
+    {
+      "title": "Anthropic's pretraining block signals rapid pretraining progress ahead",
+      "url": "https://x.com/natolambert/status/2134628133315760500",
+      "source": "Nathan Lambert on X",
+      "publishedDate": "2026-12-20",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Open weights",
+      "featured": false
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI",
+      "publishedDate": "2026-12-18",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Evals, safety & alignment",
+      "featured": false
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "publishedDate": "2026-12-18",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Products & industry",
+      "featured": false
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "publishedDate": "2026-12-18",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Multimodal & media",
+      "featured": false
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source": "Anthropic",
+      "publishedDate": "2026-12-18",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Evals, safety & alignment",
+      "featured": false
+    },
+    {
+      "title": "Introducing Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "Anthropic",
+      "publishedDate": "2026-12-17",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "AI for science",
+      "featured": false
+    },
+    {
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+      "source": "Google DeepMind",
+      "publishedDate": "2026-12-10",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "AI for science",
+      "featured": false
+    },
+    {
+      "title": "A Unified Framework for Probability Estimation of Data-Dependent Events",
+      "url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation",
+      "source": "Apple ML Research",
+      "publishedDate": "2026-12-10",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Models & reasoning",
+      "featured": false
+    },
+    {
+      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+      "url": "https://mistral.ai/news/glm-5-4",
+      "source": "Mistral AI",
+      "publishedDate": "2026-12-02",
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Products & industry",
+      "featured": false
+    },
+    {
+      "title": "Microsoft Ignite 2026: MAI keynote transcript",
+      "url": "https://microsoft.ai/news/microsoft-ignite-2026-mai-keynote",
+      "source": "Microsoft AI",
+      "publishedDate": null,
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Models & reasoning",
+      "featured": false
+    },
+    {
+      "title": "MAI Image 2.7: Frontier quality at a fraction of the cost",
+      "url": "https://microsoft.ai/news/introducing-mai-image-2-7",
+      "source": "Microsoft AI",
+      "publishedDate": null,
+      "pickedDate": null,
+      "collectedDate": "2026-12-23",
+      "group": "Multimodal & media",
+      "featured": false
+    },
+    {
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
+      "source": "Latent Space · swyx & Alessio",
+      "publishedDate": "2026-12-22",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Models & reasoning",
+      "featured": false
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "source": "Simon Willison",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Models & reasoning",
+      "featured": false
+    },
+    {
+      "title": "Is It Still Worth Learning to Code in the Age of AI?",
+      "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+      "source": "Ahead of AI · Sebastian Raschka",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Policy & society",
+      "featured": false
+    },
+    {
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+      "source": "Ahead of AI · Sebastian Raschka",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Open weights",
+      "featured": false
+    },
+    {
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator",
+      "source": "Latent Space · swyx & Alessio",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Products & industry",
+      "featured": false
+    },
+    {
+      "title": "Machines I Built in My Sleep",
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "source": "One Useful Thing · Ethan Mollick",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Ideas & outlook",
+      "featured": false
+    },
+    {
+      "title": "Extremely sparse supervision in LLM post-training",
+      "url": "https://www.amazon.science/blog/extremely-sparse-supervision-in-llm-post-training",
+      "source": "Amazon Science",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Models & reasoning",
+      "featured": false
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Robotics & world models",
+      "featured": false
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Products & industry",
+      "featured": false
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "AI for science",
+      "featured": false
+    },
+    {
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": "OpenAI",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Multimodal & media",
+      "featured": false
+    },
+    {
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://x.com/claudeai/status/2135097185549070631",
+      "source": "Anthropic on X",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Models & reasoning",
+      "featured": false
+    },
+    {
+      "title": "I had a chance to try Opus 5.6 before release & the takeoff in AI ability is now obvious",
+      "url": "https://x.com/emollick/status/2135097816351699390",
+      "source": "Ethan Mollick on X",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Models & reasoning",
+      "featured": false
+    },
+    {
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Products & industry",
+      "featured": false
+    },
+    {
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "publishedDate": "2026-12-21",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Models & reasoning",
+      "featured": false
+    },
+    {
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://x.com/sama/status/2134459705598894566",
+      "source": "Sam Altman on X",
+      "publishedDate": "2026-12-20",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "AI for science",
+      "featured": false
+    },
+    {
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "source": "Interconnects · Nathan Lambert",
+      "publishedDate": "2026-12-19",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Evals, safety & alignment",
+      "featured": false
+    },
+    {
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2",
+      "source": "Latent Space · swyx & Alessio",
+      "publishedDate": "2026-12-19",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Multimodal & media",
+      "featured": false
+    },
+    {
+      "title": "Time to declaude",
+      "url": "https://x.com/ylecun/status/2134295429923676256",
+      "source": "Yann LeCun on X",
+      "publishedDate": "2026-12-19",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Ideas & outlook",
+      "featured": false
+    },
+    {
+      "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+      "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
+      "source": "Google Research",
+      "publishedDate": "2026-12-18",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Policy & society",
+      "featured": false
+    },
+    {
+      "title": "Mathematical proof discovery with Gemini",
+      "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini",
+      "source": "Google Research",
+      "publishedDate": "2026-12-18",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "AI for science",
+      "featured": false
+    },
+    {
+      "title": "Finding communities in a token graph speeds up long-context LLM inference",
+      "url": "https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference",
+      "source": "Amazon Science",
+      "publishedDate": "2026-12-18",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Context & memory",
+      "featured": false
+    },
+    {
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "url": "https://latent.space/p/databricks-unity-ontology",
+      "source": "Latent Space · swyx & Alessio",
+      "publishedDate": "2026-12-18",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Context & memory",
+      "featured": false
+    },
+    {
+      "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo",
+      "source": "NVIDIA Developer",
+      "publishedDate": "2026-12-18",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Compute & infrastructure",
+      "featured": false
+    },
+    {
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
+      "source": "Google Research",
+      "publishedDate": "2026-12-18",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Models & reasoning",
+      "featured": false
+    },
+    {
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "source": "Google AI",
+      "publishedDate": "2026-12-18",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Ideas & outlook",
+      "featured": false
+    },
+    {
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex",
+      "source": "Simon Willison",
+      "publishedDate": "2026-12-18",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Agents & harnesses",
+      "featured": false
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face",
+      "publishedDate": "2026-12-18",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Agents & harnesses",
+      "featured": false
+    },
+    {
+      "title": "Scaling Laws for Speech-Only Language Models",
+      "url": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+      "source": "Apple ML Research",
+      "publishedDate": "2026-12-18",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Models & reasoning",
+      "featured": false
+    },
+    {
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face",
+      "publishedDate": "2026-12-17",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Models & reasoning",
+      "featured": false
+    },
+    {
+      "title": "Ground Agents in Business Context with NVIDIA Auto-Ontology",
+      "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology",
+      "source": "NVIDIA Developer",
+      "publishedDate": "2026-12-17",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Agents & harnesses",
+      "featured": false
+    },
+    {
+      "title": "Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay",
+      "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay",
+      "source": "NVIDIA Developer",
+      "publishedDate": "2026-12-17",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Agents & harnesses",
+      "featured": false
+    },
+    {
+      "title": "Cut Diffusion Model Latency on RTX GPUs with Torch-TensorRT-RTX",
+      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx",
+      "source": "NVIDIA Developer",
+      "publishedDate": "2026-12-17",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Compute & infrastructure",
+      "featured": false
+    },
+    {
+      "title": "Mistral 5. Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5",
+      "source": "Mistral AI",
+      "publishedDate": "2026-12-17",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Models & reasoning",
+      "featured": false
+    },
+    {
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://allenai.org/blog/molmo3-vllm",
+      "source": "Ai2 (Allen Institute)",
+      "publishedDate": "2026-12-17",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Multimodal & media",
+      "featured": false
+    },
+    {
+      "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+      "url": "https://arxiv.org/abs/2612.29403v1",
+      "source": "arXiv",
+      "publishedDate": "2026-12-17",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Evals, safety & alignment",
+      "featured": false
+    },
+    {
+      "title": "Where Taste Meets Intent: Relevance-Gated Personalization for Apple Music Search",
+      "url": "https://machinelearning.apple.com/research/relevance-gated-personalization",
+      "source": "Apple ML Research",
+      "publishedDate": "2026-12-17",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Context & memory",
+      "featured": false
+    },
+    {
+      "title": "Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation",
+      "url": "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+      "source": "Apple ML Research",
+      "publishedDate": "2026-12-17",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Models & reasoning",
+      "featured": false
+    },
+    {
+      "title": "Building planetary resilience against disease outbreaks",
+      "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks",
+      "source": "Google Research",
+      "publishedDate": "2026-12-16",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "AI for science",
+      "featured": false
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "source": "Google DeepMind",
+      "publishedDate": "2026-12-16",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Multimodal & media",
+      "featured": false
+    },
+    {
+      "title": "Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills",
+      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills",
+      "source": "NVIDIA Developer",
+      "publishedDate": "2026-12-16",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Agents & harnesses",
+      "featured": false
+    },
+    {
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "source": "Google DeepMind",
+      "publishedDate": "2026-12-16",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Evals, safety & alignment",
+      "featured": false
+    },
+    {
+      "title": "PhotoPeel: Decomposing Photos into Multiple Layers",
+      "url": "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
+      "source": "Apple ML Research",
+      "publishedDate": "2026-12-16",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Multimodal & media",
+      "featured": false
+    },
+    {
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent",
+      "source": "Simon Willison",
+      "publishedDate": "2026-12-15",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Agents & harnesses",
+      "featured": false
+    },
+    {
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites",
+      "source": "Simon Willison",
+      "publishedDate": "2026-12-15",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Agents & harnesses",
+      "featured": false
+    },
+    {
+      "title": "datasette-agent-sandbox 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox",
+      "source": "Simon Willison",
+      "publishedDate": "2026-12-15",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Agents & harnesses",
+      "featured": false
+    },
+    {
+      "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs",
+      "source": "Google Research",
+      "publishedDate": "2026-12-15",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Ideas & outlook",
+      "featured": false
+    },
+    {
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+      "source": "Google DeepMind",
+      "publishedDate": "2026-12-15",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Multimodal & media",
+      "featured": false
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "source": "Google AI",
+      "publishedDate": "2026-12-15",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Agents & harnesses",
+      "featured": false
+    },
+    {
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+      "source": "Google DeepMind",
+      "publishedDate": "2026-12-15",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "AI for science",
+      "featured": false
+    },
+    {
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source": "Hugging Face",
+      "publishedDate": "2026-12-15",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Robotics & world models",
+      "featured": false
+    },
+    {
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "source": "Interconnects · Nathan Lambert",
+      "publishedDate": "2026-12-15",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Open weights",
+      "featured": false
+    },
+    {
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+      "source": "Google DeepMind",
+      "publishedDate": "2026-12-15",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Models & reasoning",
+      "featured": false
+    },
+    {
+      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "source": "Interconnects · Nathan Lambert",
+      "publishedDate": "2026-12-14",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Open weights",
+      "featured": false
+    },
+    {
+      "title": "How US and Chinese LLMs Build on Each Other",
+      "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+      "source": "Ahead of AI · Sebastian Raschka",
+      "publishedDate": "2026-12-12",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Policy & society",
+      "featured": false
+    },
+    {
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "source": "Google DeepMind",
+      "publishedDate": "2026-12-11",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Compute & infrastructure",
+      "featured": false
+    },
+    {
+      "title": "Advice for new people in ML",
+      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+      "source": "Interconnects · Nathan Lambert",
+      "publishedDate": "2026-12-11",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Ideas & outlook",
+      "featured": false
+    },
+    {
+      "title": "Shoring up the AutomationBench benchmark",
+      "url": "https://www.amazon.science/blog/shoring-up-the-automationbench-benchmark",
+      "source": "Amazon Science",
+      "publishedDate": "2026-12-10",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Evals, safety & alignment",
+      "featured": false
+    },
+    {
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+      "source": "Google DeepMind",
+      "publishedDate": "2026-12-10",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Multimodal & media",
+      "featured": false
+    },
+    {
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "source": "Hugging Face",
+      "publishedDate": "2026-12-10",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Multimodal & media",
+      "featured": false
+    },
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://allenai.org/blog/google-cloud-neurips",
+      "source": "Ai2 (Allen Institute)",
+      "publishedDate": "2026-12-10",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Compute & infrastructure",
+      "featured": false
+    },
+    {
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "source": "Google AI",
+      "publishedDate": "2026-12-09",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Agents & harnesses",
+      "featured": false
+    },
+    {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://allenai.org/blog/specter3",
+      "source": "Ai2 (Allen Institute)",
+      "publishedDate": "2026-12-08",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Context & memory",
+      "featured": false
+    },
+    {
+      "title": "RSI's human factors",
+      "url": "https://www.interconnects.ai/p/rsis-human-factors",
+      "source": "Interconnects · Nathan Lambert",
+      "publishedDate": "2026-12-07",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Ideas & outlook",
+      "featured": false
+    },
+    {
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "source": "Import AI · Jack Clark",
+      "publishedDate": "2026-12-07",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Ideas & outlook",
+      "featured": false
+    },
+    {
+      "title": "Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions",
+      "url": "https://allenai.org/blog/weather-downscaling",
+      "source": "Ai2 (Allen Institute)",
+      "publishedDate": "2026-12-07",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "AI for science",
+      "featured": false
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "source": "Google AI",
+      "publishedDate": "2026-12-03",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Agents & harnesses",
+      "featured": false
+    },
+    {
+      "title": "Introducing Mistral Crash Dynamics.",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics",
+      "source": "Mistral AI",
+      "publishedDate": "2026-12-03",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Robotics & world models",
+      "featured": false
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://allenai.org/blog/molmo3",
+      "source": "Ai2 (Allen Institute)",
+      "publishedDate": "2026-12-03",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Multimodal & media",
+      "featured": false
+    },
+    {
+      "title": "Anthropic & OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "Dwarkesh Patel",
+      "publishedDate": "2026-12-02",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Policy & society",
+      "featured": false
+    },
+    {
+      "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark",
+      "source": "Mistral AI",
+      "publishedDate": "2026-12-02",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Evals, safety & alignment",
+      "featured": false
+    },
+    {
+      "title": "Content authenticity and detection tools for generative AI transparency",
+      "url": "https://mistral.ai/news/content-authenticity",
+      "source": "Mistral AI",
+      "publishedDate": "2026-12-02",
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Evals, safety & alignment",
+      "featured": false
+    },
+    {
+      "title": "Coding agents in the social sciences",
+      "url": "https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf",
+      "source": "Anthropic",
+      "publishedDate": null,
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Agents & harnesses",
+      "featured": false
+    },
+    {
+      "title": "MAI Cyber 2 Flash: Leading security. Lower cost | Microsoft AI",
+      "url": "https://microsoft.ai/news/introducing-mai-cyber-2-flash",
+      "source": "Microsoft AI",
+      "publishedDate": null,
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Models & reasoning",
+      "featured": false
+    },
+    {
+      "title": "Microsoft Build 2026: MAI keynote transcript | Microsoft AI",
+      "url": "https://microsoft.ai/news/microsoft-build-2026-mai-keynote-transcript",
+      "source": "Microsoft AI",
+      "publishedDate": null,
+      "pickedDate": null,
+      "collectedDate": "2026-12-22",
+      "group": "Products & industry",
+      "featured": false
+    }
+  ]
+}

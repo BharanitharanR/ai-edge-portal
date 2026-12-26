@@ -11,6 +11,7 @@
 // daily scout, so this script is the independent safety net that keeps the
 // public page current even if that publish is delayed.
 import { readFile, writeFile } from "node:fs/promises";
+import { writeFeeds } from "./feed.mjs";
 
 const DAY = 24 * 60 * 60 * 1000;
 
@@ -205,6 +206,10 @@ for (const item of fresh) {
     firstSeenAt: prev?.firstSeenAt ?? item.firstSeenAt,
     topic: prev?.topic ?? item.topic,
     nugget: prev?.nugget ?? item.nugget,
+    // Pick state is editorial, never reset by a feed refresh.
+    ...(prev?.pickedDate ? { pickedDate: prev.pickedDate } : {}),
+    ...(prev?.featured !== undefined ? { featured: prev.featured } : {}),
+    ...(prev?.image ? { image: prev.image } : {}),
   });
 }
 
@@ -245,5 +250,7 @@ const snapshot = {
 };
 
 await writeFile(new URL("../data.json", import.meta.url), `${JSON.stringify(snapshot, null, 2)}\n`);
+// Machine-readable source layer, regenerated on every publish.
+await writeFeeds(items, snapshot.generatedAt);
 const newCount = items.filter((i) => !byUrl.has(i.url)).length;
 console.log(`Wrote data.json: ${items.length} pieces in history (${newCount} new, ${duplicatesSkipped} duplicates skipped) from ${feedsOk}/${FEEDS.length} feeds.`);
