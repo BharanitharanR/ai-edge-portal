@@ -1,10 +1,92 @@
 {
- "generatedAt": "2026-12-24T01:55:38.253Z",
+ "generatedAt": "2026-12-26T03:52:00.000Z",
  "publicUrl": "https://bharanitharanr.github.io/ai-edge-portal/",
  "items": [
   {
+   "url": "https://langchain.dev/blog/building-persistent-agents",
+   "title": "Building Persistent Agents",
+   "source": "LangChain",
+   "topic": "Latest",
+   "publishedAt": "2026-12-08T00:00:00.000Z",
+   "featured": true,
+   "image": "images/2026-12-26-persistent-agents.svg",
+   "nugget": "",
+   "pickedDate": "2026-12-26",
+   "firstSeenAt": "2026-12-26T03:52:00.000Z"
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40465v1",
+   "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+   "source": "arXiv",
+   "topic": "Builders / research",
+   "publishedAt": "2026-12-24T00:00:00.000Z",
+   "featured": true,
+   "image": "images/2026-12-26-auth2state.svg",
+   "nugget": "",
+   "pickedDate": "2026-12-26",
+   "firstSeenAt": "2026-12-26T03:52:00.000Z"
+  },
+  {
+   "url": "https://metr.org/anthropic-control-assessment-dec-2026.pdf",
+   "title": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+   "source": "METR",
+   "topic": "Latest",
+   "publishedAt": "2026-12-22T00:00:00.000Z",
+   "featured": true,
+   "image": "images/2026-12-26-metr.svg",
+   "nugget": "",
+   "pickedDate": "2026-12-26",
+   "firstSeenAt": "2026-12-26T03:52:00.000Z"
+  },
+  {
+   "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+   "title": "Quoting Boris Cherny",
+   "source": "Simon Willison",
+   "topic": "Latest",
+   "publishedAt": "2026-12-23T00:00:00.000Z",
+   "featured": false,
+   "nugget": "",
+   "pickedDate": "2026-12-26",
+   "firstSeenAt": "2026-12-26T03:52:00.000Z"
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.41450v1",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "source": "arXiv",
+   "topic": "Builders / research",
+   "publishedAt": "2026-12-24T00:00:00.000Z",
+   "featured": false,
+   "nugget": "",
+   "pickedDate": "2026-12-26",
+   "firstSeenAt": "2026-12-26T03:52:00.000Z"
+  },
+  {
+   "url": "https://arxiv.org/abs/2612.40629v1",
+   "title": "Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory",
+   "source": "arXiv",
+   "topic": "Builders / research",
+   "publishedAt": "2026-12-24T00:00:00.000Z",
+   "featured": false,
+   "nugget": "",
+   "pickedDate": "2026-12-26",
+   "firstSeenAt": "2026-12-26T03:52:00.000Z"
+  },
+  {
+   "url": "https://latent.space/p/openai-agentic-modes",
+   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+   "source": "Latent Space",
+   "category": "voices",
+   "tier": 1,
+   "publishedAt": "2026-12-23T00:00:00.000Z",
+   "firstSeenAt": "2026-12-24T01:53:24.415Z",
+   "topic": "Latest",
+   "nugget": "",
+   "featured": false,
+   "pickedDate": "2026-12-26"
+  },
+  {
    "url": "https://latent.space/p/greptile/",
-   "title": "The Death of Human Code Review? \u2014 Greptile CEO Daksh Gupta",
+   "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
    "source": "Latent Space",
    "topic": "Builders / research",
    "nugget": "",
@@ -136,20 +218,9 @@
    "nugget": "This piece explores how raw NMR spectra can be transformed into precise molecular structures for scientific analysis."
   },
   {
-   "url": "https://latent.space/p/openai-agentic-modes",
-   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
-   "source": "Latent Space \u00b7 swyx & Alessio",
-   "category": "voices",
-   "tier": 1,
-   "publishedAt": "2026-12-23T15:00:00.000Z",
-   "firstSeenAt": "2026-12-24T01:53:24.415Z",
-   "topic": "Agents & harnesses",
-   "nugget": "OpenAI's developer experience lead discusses best practices for Persistent Mode, Skydive and Dots, three new modes of interaction in agentic coding."
-  },
-  {
    "url": "https://latent.space/p/ainews-openhands-micro1",
    "title": "[AINews] The $100M market for your company's data",
-   "source": "Latent Space \u00b7 swyx & Alessio",
+   "source": "Latent Space · swyx & Alessio",
    "category": "voices",
    "tier": 1,
    "publishedAt": "2026-12-23T07:44:11.000Z",
@@ -179,7 +250,7 @@
    "publishedAt": "2026-12-22T23:53:09.000Z",
    "firstSeenAt": "2026-12-23T01:53:39.928Z",
    "topic": "Models & reasoning",
-   "nugget": "Simon Willison\u2019s llm-anthropic update adds Claude Opus 5.6 and Sonnet 5.6, signalling both Anthropic models are now supported there."
+   "nugget": "Simon Willison’s llm-anthropic update adds Claude Opus 5.6 and Sonnet 5.6, signalling both Anthropic models are now supported there."
   },
   {
    "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -190,18 +261,18 @@
    "publishedAt": "2026-12-22T19:00:00.000Z",
    "firstSeenAt": "2026-12-23T01:53:39.903Z",
    "topic": "Products & industry",
-   "nugget": "OpenAI\u2019s updated ChatGPT for Financial Services pairs GPT-6.3 Astra with stronger financial reasoning, improved search, company-screening tools and expanded financial data."
+   "nugget": "OpenAI’s updated ChatGPT for Financial Services pairs GPT-6.3 Astra with stronger financial reasoning, improved search, company-screening tools and expanded financial data."
   },
   {
    "url": "https://www.dwarkesh.com/p/sergey-levine-2",
-   "title": "Sergey Levine \u2013 Will we unlock general-purpose robotics in 2027?",
+   "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
    "source": "Dwarkesh Patel",
    "category": "voices",
    "tier": 1,
    "publishedAt": "2026-12-22T17:17:06.000Z",
    "firstSeenAt": "2026-12-23T01:53:39.928Z",
    "topic": "Robotics & world models",
-   "nugget": "Sergey Levine discusses whether general-purpose robotics could be unlocked in 2027, described here as AI\u2019s most important and neglected trend."
+   "nugget": "Sergey Levine discusses whether general-purpose robotics could be unlocked in 2027, described here as AI’s most important and neglected trend."
   },
   {
    "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping",
@@ -236,11 +307,11 @@
    "publishedAt": "2026-12-22T12:00:42.000Z",
    "firstSeenAt": "2026-12-23T01:53:39.903Z",
    "topic": "AI for science",
-   "nugget": "Mistral Discovery is Mistral\u2019s new science team building open models, datasets and tools with scientists across physics, chemistry and mathematics."
+   "nugget": "Mistral Discovery is Mistral’s new science team building open models, datasets and tools with scientists across physics, chemistry and mathematics."
   },
   {
    "url": "https://openai.com/index/openai-safety-cases-update",
-   "title": "An update on OpenAI\u2019s approach to safety cases",
+   "title": "An update on OpenAI’s approach to safety cases",
    "source": "OpenAI",
    "category": "labs",
    "tier": 1,
@@ -252,7 +323,7 @@
   {
    "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6",
    "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
-   "source": "Latent Space \u00b7 swyx & Alessio",
+   "source": "Latent Space · swyx & Alessio",
    "category": "voices",
    "tier": 1,
    "publishedAt": "2026-12-22T03:18:21.000Z",
@@ -340,7 +411,7 @@
   {
    "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
    "title": "Is It Still Worth Learning to Code in the Age of AI?",
-   "source": "Ahead of AI \u00b7 Sebastian Raschka",
+   "source": "Ahead of AI · Sebastian Raschka",
    "category": "voices",
    "tier": 1,
    "publishedAt": "2026-12-21T23:10:40.000Z",
@@ -351,7 +422,7 @@
   {
    "url": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
    "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
-   "source": "Ahead of AI \u00b7 Sebastian Raschka",
+   "source": "Ahead of AI · Sebastian Raschka",
    "category": "voices",
    "tier": 1,
    "publishedAt": "2026-12-21T22:53:28.000Z",
@@ -362,7 +433,7 @@
   {
    "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator",
    "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-   "source": "Latent Space \u00b7 swyx & Alessio",
+   "source": "Latent Space · swyx & Alessio",
    "category": "voices",
    "tier": 1,
    "publishedAt": "2026-12-21T19:58:55.000Z",
@@ -373,7 +444,7 @@
   {
    "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
    "title": "Machines I Built in My Sleep",
-   "source": "One Useful Thing \u00b7 Ethan Mollick",
+   "source": "One Useful Thing · Ethan Mollick",
    "category": "voices",
    "tier": 1,
    "publishedAt": "2026-12-21T19:38:51.000Z",
@@ -434,7 +505,7 @@
    "publishedAt": "2026-12-21T05:44:00.000Z",
    "firstSeenAt": "2026-12-22T02:57:52.992Z",
    "topic": "Multimodal & media",
-   "nugget": "OpenAI explores what the next generation of game development could look like, signalling AI\u2019s growing role in how games are made."
+   "nugget": "OpenAI explores what the next generation of game development could look like, signalling AI’s growing role in how games are made."
   },
   {
    "url": "https://x.com/simonw/status/2135160944611459135",
@@ -625,7 +696,7 @@
   },
   {
    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
    "source": "OpenAI",
    "category": "labs",
    "tier": 1,
@@ -669,19 +740,19 @@
   },
   {
    "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-   "title": "Anthropic\u2019s guardrails against open science will rapidly increase AI risk",
-   "source": "Interconnects \u00b7 Nathan Lambert",
+   "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+   "source": "Interconnects · Nathan Lambert",
    "category": "voices",
    "tier": 1,
    "publishedAt": "2026-12-19T14:24:43.000Z",
    "firstSeenAt": "2026-12-22T02:57:53.066Z",
    "topic": "Evals, safety & alignment",
-   "nugget": "Nathan Lambert argues Anthropic\u2019s guardrails against open science will rapidly increase AI risk, challenging assumptions about how safety restrictions work."
+   "nugget": "Nathan Lambert argues Anthropic’s guardrails against open science will rapidly increase AI risk, challenging assumptions about how safety restrictions work."
   },
   {
    "url": "https://latent.space/p/ainews-gpt-live-1-2",
    "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-   "source": "Latent Space \u00b7 swyx & Alessio",
+   "source": "Latent Space · swyx & Alessio",
    "category": "voices",
    "tier": 1,
    "publishedAt": "2026-12-19T06:17:33.000Z",
@@ -709,18 +780,18 @@
    "publishedAt": "2026-12-19T00:00:00.000Z",
    "firstSeenAt": "2026-12-22T02:58:46.599Z",
    "topic": "Ideas & outlook",
-   "nugget": "Yann LeCun\u2019s \u201cTime to declaude\u201d signals a move away from Claude, suggesting dissatisfaction with the model or its maker."
+   "nugget": "Yann LeCun’s “Time to declaude” signals a move away from Claude, suggesting dissatisfaction with the model or its maker."
   },
   {
    "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
-   "title": "Why Europe\u2019s search data sharing mandate puts users\u2019 privacy at risk",
+   "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
    "source": "Google Research",
    "category": "labs",
    "tier": 2,
    "publishedAt": "2026-12-18T22:05:00.000Z",
    "firstSeenAt": "2026-12-22T02:57:52.995Z",
    "topic": "Policy & society",
-   "nugget": "Google Research argues Europe\u2019s search data-sharing mandate puts users\u2019 privacy at risk, highlighting a tension between regulation and privacy protection."
+   "nugget": "Google Research argues Europe’s search data-sharing mandate puts users’ privacy at risk, highlighting a tension between regulation and privacy protection."
   },
   {
    "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini",
@@ -747,7 +818,7 @@
   {
    "url": "https://latent.space/p/databricks-unity-ontology",
    "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
-   "source": "Latent Space \u00b7 swyx & Alessio",
+   "source": "Latent Space · swyx & Alessio",
    "category": "voices",
    "tier": 1,
    "publishedAt": "2026-12-18T17:59:00.000Z",
@@ -779,7 +850,7 @@
   },
   {
    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-   "title": "Google\u2019s 2026 year in review: Research breakthroughs for the agentic era",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
    "source": "Google AI",
    "category": "labs",
    "tier": 1,
@@ -1121,7 +1192,7 @@
   {
    "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
    "title": "Can you trust Hugging Face downloads as a metric of success?",
-   "source": "Interconnects \u00b7 Nathan Lambert",
+   "source": "Interconnects · Nathan Lambert",
    "category": "voices",
    "tier": 1,
    "publishedAt": "2026-12-15T12:02:51.000Z",
@@ -1142,8 +1213,8 @@
   },
   {
    "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
-   "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models\u2019 regulatory uncertainty",
-   "source": "Interconnects \u00b7 Nathan Lambert",
+   "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+   "source": "Interconnects · Nathan Lambert",
    "category": "voices",
    "tier": 1,
    "publishedAt": "2026-12-14T13:46:03.000Z",
@@ -1154,7 +1225,7 @@
   {
    "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
    "title": "How US and Chinese LLMs Build on Each Other",
-   "source": "Ahead of AI \u00b7 Sebastian Raschka",
+   "source": "Ahead of AI · Sebastian Raschka",
    "category": "voices",
    "tier": 1,
    "publishedAt": "2026-12-12T12:21:28.000Z",
@@ -1176,7 +1247,7 @@
   {
    "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
    "title": "Advice for new people in ML",
-   "source": "Interconnects \u00b7 Nathan Lambert",
+   "source": "Interconnects · Nathan Lambert",
    "category": "voices",
    "tier": 1,
    "publishedAt": "2026-12-11T14:29:50.000Z",
@@ -1275,7 +1346,7 @@
   {
    "url": "https://www.interconnects.ai/p/rsis-human-factors",
    "title": "RSI's human factors",
-   "source": "Interconnects \u00b7 Nathan Lambert",
+   "source": "Interconnects · Nathan Lambert",
    "category": "voices",
    "tier": 1,
    "publishedAt": "2026-12-07T22:01:39.000Z",
@@ -1286,7 +1357,7 @@
   {
    "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
    "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-   "source": "Import AI \u00b7 Jack Clark",
+   "source": "Import AI · Jack Clark",
    "category": "voices",
    "tier": 1,
    "publishedAt": "2026-12-07T14:02:45.000Z",
@@ -1498,23 +1569,23 @@
   },
   {
    "category": "voices",
-   "name": "Import AI \u00b7 Jack Clark"
+   "name": "Import AI · Jack Clark"
   },
   {
    "category": "voices",
-   "name": "Interconnects \u00b7 Nathan Lambert"
+   "name": "Interconnects · Nathan Lambert"
   },
   {
    "category": "voices",
-   "name": "One Useful Thing \u00b7 Ethan Mollick"
+   "name": "One Useful Thing · Ethan Mollick"
   },
   {
    "category": "voices",
-   "name": "Latent Space \u00b7 swyx & Alessio"
+   "name": "Latent Space · swyx & Alessio"
   },
   {
    "category": "voices",
-   "name": "Ahead of AI \u00b7 Sebastian Raschka"
+   "name": "Ahead of AI · Sebastian Raschka"
   },
   {
    "category": "voices",

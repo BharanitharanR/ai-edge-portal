@@ -9,6 +9,7 @@
 .h{font-size:30px;font-weight:700;line-height:1.2;margin:10px 0;max-width:22em}
 .framewrap{position:relative;height:190px;border-radius:12px;overflow:hidden;background:#fff}
 .framewrap iframe{width:100%;height:100%;border:0;pointer-events:none}
+.framewrap img{width:100%;height:100%;object-fit:cover;display:block;background:#000}
 .framewrap .cover{position:absolute;inset:0;display:flex;align-items:flex-end;padding:12px;font-family:system-ui;font-size:13px;font-weight:700;background:linear-gradient(transparent 55%,rgba(0,0,0,.55));color:#fff}
 .dots{text-align:center;font-family:system-ui;margin:8px}.dots button{border:0;background:none;font-size:18px;cursor:pointer;color:var(--dim)}.dots button.on{color:var(--accent)}
 .cols{display:block;margin-top:14px}.burger{position:fixed;top:14px;left:14px;z-index:30;width:44px;height:44px;border-radius:12px;border:1px solid var(--border);background:var(--surface);color:var(--text);font-size:22px;cursor:pointer}.drawer{position:fixed;top:0;left:0;bottom:0;width:250px;z-index:29;background:var(--bg);border-right:1px solid var(--border);padding:70px 16px 16px;transform:translateX(-105%);transition:transform .25s;overflow:auto}.drawer.open{transform:none;box-shadow:0 0 40px rgba(0,0,0,.2)}
@@ -35,7 +36,7 @@ function go(url){if(window.goatcounter)goatcounter.count({path:'out:'+url,event:
 function render(){
  const dates=window._dates,itemsAll=DATA.filter(i=>day(i)===cur);
  const feat=itemsAll.filter(i=>i.featured).slice(0,3).length?itemsAll.filter(i=>i.featured).slice(0,3):itemsAll.slice(0,3);
- document.getElementById('car').innerHTML=feat.map((x,n)=>`<div class="slide ${n===slide?'on':''}" style="background:${BGS[n%BGS.length][0]};color:${BGS[n%BGS.length][1]}" onclick="go('${esc(x.url)}')"><div class="k">${esc(lens(x))} · ${esc(x.source)}</div><div class="h">${esc(x.title)}</div><div class="framewrap"><iframe src="${esc(x.url)}" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe><div class="cover">Read at ${esc(x.source)} →</div></div></div>`).join('');
+ document.getElementById('car').innerHTML=feat.map((x,n)=>`<div class="slide ${n===slide?'on':''}" style="background:${BGS[n%BGS.length][0]};color:${BGS[n%BGS.length][1]}" onclick="go('${esc(x.url)}')"><div class="k">${esc(lens(x))} · ${esc(x.source)}</div><div class="h">${esc(x.title)}</div><div class="framewrap">${x.image?`<img src="${esc(x.image)}" alt="">`:`<iframe src="${esc(x.url)}" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe>`}<div class="cover">Read at ${esc(x.source)} →</div></div></div>`).join('');
  document.getElementById('dots').innerHTML=feat.map((_,n)=>`<button class="${n===slide?'on':''}" onclick="slide=${n};render();restart()">●</button>`).join('');
  const groups=['All',...new Set(itemsAll.map(lens))];
  document.getElementById('groups').innerHTML=groups.map(g=>`<button class="${g===group?'on':''}" onclick="group='${esc(g)}';render()">${esc(g)}</button>`).join('');
