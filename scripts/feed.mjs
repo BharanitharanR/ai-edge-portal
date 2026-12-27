@@ -112,5 +112,21 @@ export async function writeFeeds(items, generatedAt = new Date().toISOString()) 
   const feed = buildFeed(items, generatedAt);
   await writeFile(new URL("../feed.json", import.meta.url), `${JSON.stringify(feed, null, 2)}\n`);
   await writeFile(new URL("../feed.xml", import.meta.url), buildRss(items, generatedAt));
+  await writeSeo(items, generatedAt);
   return feed;
+}
+
+export async function writeSeo(items, generatedAt = new Date().toISOString()) {
+  const rows = feedItems(items);
+  const last = rows[0]?.pickedDate ?? generatedAt.slice(0,10);
+  const urls = [["",last],["archive.html",last],["feed.xml",last]];
+  const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([p,d])=>`  <url><loc>${SITE.baseUrl}${p}</loc><lastmod>${d}</lastmod></url>`).join("\n")}\n</urlset>\n`;
+  await writeFile(new URL("../sitemap.xml", import.meta.url), sitemap);
+  await writeFile(new URL("../robots.txt", import.meta.url), `User-agent: *\nAllow: /\nSitemap: ${SITE.baseUrl}sitemap.xml\n`);
+  const escHtml = escXml;
+  const byDate = {};
+  for (const r of rows) { const d=r.pickedDate??r.collectedDate??"Earlier"; (byDate[d]=byDate[d]||[]).push(r); }
+  const body = Object.entries(byDate).map(([d,v])=>`<h2>${escHtml(d)}</h2><ul>${v.map(r=>`<li><a href="${escHtml(r.url)}" rel="noopener">${escHtml(r.title)}</a> — ${escHtml(r.source??"")}</li>`).join("")}</ul>`).join("\n");
+  const archive = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Archive — AI on the Edge</title><meta name="description" content="AI on the Edge archive. Curated by Bharani."><link rel="canonical" href="${SITE.baseUrl}archive.html"></head><body><main><h1>AI on the Edge</h1><p><a href="./">Today</a></p>${body}</main></body></html>\n`;
+  await writeFile(new URL("../archive.html", import.meta.url), archive);
 }
