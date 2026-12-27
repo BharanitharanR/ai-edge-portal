@@ -6,6 +6,44 @@
     <atom:link href="https://bharanitharanr.github.io/ai-edge-portal/feed.xml" rel="self" type="application/rss+xml" />
     <lastBuildDate>Sat, 26 Dec 2026 03:52:00 GMT</lastBuildDate>
     <item>
+      <title>Do AI Models Know When They&apos;re Cheating?</title>
+      <link>https://latent.space/p/goodfire-2/</link>
+      <guid isPermaLink="true">https://latent.space/p/goodfire-2/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Latent Space</source>
+      <category>Latest</category>
+      <category>Featured</category>
+      <enclosure url="https://bharanitharanr.github.io/ai-edge-portal/images/2026-12-27-cheating.svg" type="image/svg+xml" />
+    </item>
+    <item>
+      <title>State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs</title>
+      <link>https://arxiv.org/abs/2612.40097v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.40097v1</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <source>arXiv</source>
+      <category>Latest</category>
+      <category>Featured</category>
+      <enclosure url="https://bharanitharanr.github.io/ai-edge-portal/images/2026-12-27-handoffs.svg" type="image/svg+xml" />
+    </item>
+    <item>
+      <title>Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked</title>
+      <link>https://arxiv.org/abs/2612.40708v1</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.40708v1</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <source>arXiv</source>
+      <category>Latest</category>
+      <category>Featured</category>
+      <enclosure url="https://bharanitharanr.github.io/ai-edge-portal/images/2026-12-27-fail-foul.svg" type="image/svg+xml" />
+    </item>
+    <item>
+      <title>Quoting Sholto Douglas, Anthropic</title>
+      <link>https://simonwillison.net/2026/Dec/26/sholto-douglas/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/26/sholto-douglas/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Simon Willison</source>
+      <category>Latest</category>
+    </item>
+    <item>
       <title>Building Persistent Agents</title>
       <link>https://langchain.dev/blog/building-persistent-agents</link>
       <guid isPermaLink="true">https://langchain.dev/blog/building-persistent-agents</guid>
