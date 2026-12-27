@@ -3,8 +3,51 @@
   "url": "https://verticals.co.in/blog",
   "feedUrl": "https://bharanitharanr.github.io/ai-edge-portal/feed.json",
   "generatedAt": "2026-12-26T03:52:00.000Z",
-  "count": 137,
+  "count": 141,
   "items": [
+    {
+      "title": "Do AI Models Know When They're Cheating?",
+      "url": "https://latent.space/p/goodfire-2/",
+      "source": "Latent Space",
+      "publishedDate": "2026-12-26",
+      "pickedDate": "2026-12-27",
+      "collectedDate": "2026-12-27",
+      "group": "Latest",
+      "featured": true,
+      "image": "https://bharanitharanr.github.io/ai-edge-portal/images/2026-12-27-cheating.svg"
+    },
+    {
+      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+      "url": "https://arxiv.org/abs/2612.40097v1",
+      "source": "arXiv",
+      "publishedDate": "2026-12-24",
+      "pickedDate": "2026-12-27",
+      "collectedDate": "2026-12-27",
+      "group": "Latest",
+      "featured": true,
+      "image": "https://bharanitharanr.github.io/ai-edge-portal/images/2026-12-27-handoffs.svg"
+    },
+    {
+      "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
+      "url": "https://arxiv.org/abs/2612.40708v1",
+      "source": "arXiv",
+      "publishedDate": "2026-12-24",
+      "pickedDate": "2026-12-27",
+      "collectedDate": "2026-12-27",
+      "group": "Latest",
+      "featured": true,
+      "image": "https://bharanitharanr.github.io/ai-edge-portal/images/2026-12-27-fail-foul.svg"
+    },
+    {
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "source": "Simon Willison",
+      "publishedDate": "2026-12-26",
+      "pickedDate": "2026-12-27",
+      "collectedDate": "2026-12-27",
+      "group": "Latest",
+      "featured": false
+    },
     {
       "title": "Building Persistent Agents",
       "url": "https://langchain.dev/blog/building-persistent-agents",
