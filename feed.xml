@@ -4,7 +4,37 @@
     <title>AI on the Edge</title>
     <link>https://verticals.co.in/blog</link>
     <atom:link href="https://bharanitharanr.github.io/ai-edge-portal/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sat, 26 Dec 2026 03:52:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:43:08 GMT</lastBuildDate>
+    <item>
+      <title>Memory in the Last Place</title>
+      <link>https://arxiv.org/abs/2612.41406</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.41406</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <source>arXiv</source>
+      <category>Latest</category>
+      <category>Featured</category>
+      <enclosure url="https://bharanitharanr.github.io/ai-edge-portal/images/2026-12-28-memory-last.svg" type="image/svg+xml" />
+    </item>
+    <item>
+      <title>Endings and Beginnings</title>
+      <link>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Simon Willison</source>
+      <category>Builders/research</category>
+      <category>Featured</category>
+      <enclosure url="https://bharanitharanr.github.io/ai-edge-portal/images/2026-12-28-endings.svg" type="image/svg+xml" />
+    </item>
+    <item>
+      <title>You Can&apos;t Force People to Fix Things</title>
+      <link>https://simonwillison.net/2026/Dec/27/hn-51072289/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/27/hn-51072289/</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 GMT</pubDate>
+      <source>Simon Willison</source>
+      <category>Builders/research</category>
+      <category>Featured</category>
+      <enclosure url="https://bharanitharanr.github.io/ai-edge-portal/images/2026-12-28-fix-things.svg" type="image/svg+xml" />
+    </item>
     <item>
       <title>Do AI Models Know When They&apos;re Cheating?</title>
       <link>https://latent.space/p/goodfire-2/</link>

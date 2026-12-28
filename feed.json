@@ -2,9 +2,42 @@
   "title": "AI on the Edge",
   "url": "https://verticals.co.in/blog",
   "feedUrl": "https://bharanitharanr.github.io/ai-edge-portal/feed.json",
-  "generatedAt": "2026-12-26T03:52:00.000Z",
-  "count": 141,
+  "generatedAt": "2026-12-28T04:43:08.000Z",
+  "count": 144,
   "items": [
+    {
+      "title": "Memory in the Last Place",
+      "url": "https://arxiv.org/abs/2612.41406",
+      "source": "arXiv",
+      "publishedDate": "2026-12-24",
+      "pickedDate": "2026-12-28",
+      "collectedDate": "2026-12-28",
+      "group": "Latest",
+      "featured": true,
+      "image": "https://bharanitharanr.github.io/ai-edge-portal/images/2026-12-28-memory-last.svg"
+    },
+    {
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "source": "Simon Willison",
+      "publishedDate": "2026-12-27",
+      "pickedDate": "2026-12-28",
+      "collectedDate": "2026-12-28",
+      "group": "Builders/research",
+      "featured": true,
+      "image": "https://bharanitharanr.github.io/ai-edge-portal/images/2026-12-28-endings.svg"
+    },
+    {
+      "title": "You Can't Force People to Fix Things",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "source": "Simon Willison",
+      "publishedDate": "2026-12-27",
+      "pickedDate": "2026-12-28",
+      "collectedDate": "2026-12-28",
+      "group": "Builders/research",
+      "featured": true,
+      "image": "https://bharanitharanr.github.io/ai-edge-portal/images/2026-12-28-fix-things.svg"
+    },
     {
       "title": "Do AI Models Know When They're Cheating?",
       "url": "https://latent.space/p/goodfire-2/",
