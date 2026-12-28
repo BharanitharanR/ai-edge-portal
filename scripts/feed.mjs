@@ -45,6 +45,7 @@ export function feedItems(items) {
         collectedDate: dateOnly(i.firstSeenAt) ?? pickedDate,
         group: i.topic ?? null,
         featured: Boolean(i.featured),
+        summary: i.summary ?? i.nugget ?? null,
       };
       if (i.image) row.image = new URL(i.image, SITE.baseUrl).toString();
       return row;
@@ -89,6 +90,7 @@ export function buildRss(items, generatedAt = new Date().toISOString()) {
     `      <link>${escXml(r.url)}</link>`,
     `      <guid isPermaLink="true">${escXml(r.url)}</guid>`,
     `      <pubDate>${pub(r)}</pubDate>`,
+    r.summary ? `      <description>${escXml(r.summary)}</description>` : null,
     r.source ? `      <source>${escXml(r.source)}</source>` : null,
     r.group ? `      <category>${escXml(r.group)}</category>` : null,
     r.featured ? "      <category>Featured</category>" : null,
@@ -126,7 +128,7 @@ export async function writeSeo(items, generatedAt = new Date().toISOString()) {
   const escHtml = escXml;
   const byDate = {};
   for (const r of rows) { const d=r.pickedDate??r.collectedDate??"Earlier"; (byDate[d]=byDate[d]||[]).push(r); }
-  const body = Object.entries(byDate).map(([d,v])=>`<h2>${escHtml(d)}</h2><ul>${v.map(r=>`<li><a href="${escHtml(r.url)}" rel="noopener">${escHtml(r.title)}</a> — ${escHtml(r.source??"")}</li>`).join("")}</ul>`).join("\n");
-  const archive = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Archive — AI on the Edge</title><meta name="description" content="AI on the Edge archive. Curated by Bharani."><link rel="canonical" href="${SITE.baseUrl}archive.html"></head><body><main><h1>AI on the Edge</h1><p><a href="./">Today</a></p>${body}</main></body></html>\n`;
+  const body = Object.entries(byDate).map(([d,v])=>`<h2>${escHtml(d)}</h2><ul>${v.map(r=>`<li><a href="${escHtml(r.url)}" rel="noopener">${escHtml(r.title)}</a> , ${escHtml(r.source??"")}</li>`).join("")}</ul>`).join("\n");
+  const archive = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Archive, AI on the Edge</title><meta name="description" content="AI on the Edge archive. Curated by Bharani."><link rel="canonical" href="${SITE.baseUrl}archive.html"></head><body><main><h1>AI on the Edge</h1><p><a href="./">Today</a></p>${body}</main></body></html>\n`;
   await writeFile(new URL("../archive.html", import.meta.url), archive);
 }

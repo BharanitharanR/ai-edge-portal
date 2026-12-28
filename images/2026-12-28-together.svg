@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="560" viewBox="0 0 960 560">
+<rect width="960" height="560" fill="#000"/>
+<g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M20 472 C160 452, 260 488, 400 470 S650 452, 940 474"/>
+  <path d="M20 512 C180 492, 320 526, 480 508 S760 492, 940 514" opacity=".55" stroke-width="4"/>
+  <path d="M90 492 q28 -10 56 0 M330 494 q28 -10 56 0 M590 492 q28 -10 56 0 M800 494 q28 -10 56 0" opacity=".6" stroke-width="4"/>
+  <path d="M40 430 C150 410, 210 438, 300 424" stroke-dasharray="2 16" stroke-width="5" opacity=".7"/>
+  <g transform="translate(118 300)">
+    <path d="M0 34 L86 28 L92 96 L6 102 Z"/>
+    <path d="M-6 34 L28 2 L112 8 L86 28"/>
+    <path d="M38 58 q10 -14 22 -2 q12 10 24 -2" stroke-width="4"/>
+  </g>
+  <path d="M232 438 L248 356 Q252 338 278 334 L330 330 L386 252 Q398 236 424 235 L548 234 Q574 235 590 254 L646 330 L706 338 Q734 342 736 368 L734 438"/>
+  <path d="M232 438 L736 438"/>
+  <path d="M248 390 L734 386" opacity=".65" stroke-width="4"/>
+    <path d="M496 260 L498 326 L618 328 L566 262 Z" stroke-width="4"/>
+  <circle cx="340" cy="442" r="42"/><circle cx="340" cy="442" r="15" stroke-width="4"/>
+  <circle cx="632" cy="442" r="42"/><circle cx="632" cy="442" r="15" stroke-width="4"/>
+  <path d="M712 360 q22 4 20 18 q-2 12 -22 10" stroke-width="4"/>
+  <g transform="translate(118 112) scale(0.72) rotate(-4 430 300)">
+    <path d="M372 196 L492 188 L462 292 L398 294 Z"/>
+    <path d="M402 228 q8 -10 16 0 q-8 8 -16 0" stroke-width="4"/>
+    <path d="M448 226 q10 -8 14 4 q-8 10 -16 2" stroke-width="4"/>
+    <path d="M432 232 L428 258" stroke-width="4"/>
+    <path d="M386 268 q24 -16 44 -2 q22 -14 46 0 q14 8 24 -4 M386 268 q-14 2 -16 -10 M500 262 q14 0 18 -12"/>
+    <path d="M414 282 q18 10 36 0" stroke-width="4"/>
+  </g>
+  <path d="M428 300 L434 386"/>
+  <path d="M432 332 Q488 352 522 338"/>
+  <circle cx="540" cy="336" r="30" stroke-width="4"/>
+  <path d="M516 322 L564 350 M540 336 L538 366" stroke-width="4"/>
+  <path d="M836 470 L836 290"/>
+  <path d="M792 470 L882 470"/>
+  <rect x="788" y="52" width="96" height="238" rx="22"/>
+</g>
+<g fill="none" stroke-linecap="round" stroke-width="5">
+  <g stroke="#e23b2e"><path d="M812 92 q24 -18 48 0 q-6 24 -24 30 q-24 -4 -24 -30"/><path d="M810 104 q28 -16 52 2 M814 120 q24 -12 44 0 M824 86 q-8 24 6 42 M848 86 q8 24 -4 42"/></g>
+  <g stroke="#f2d13d"><path d="M812 164 q24 -18 48 0 q-6 24 -24 30 q-24 -4 -24 -30"/><path d="M810 176 q28 -16 52 2 M814 192 q24 -12 44 0 M824 158 q-8 24 6 42 M848 158 q8 24 -4 42"/></g>
+  <g stroke="#2fae4e"><path d="M812 236 q24 -18 48 0 q-6 24 -24 30 q-24 -4 -24 -30"/><path d="M810 248 q28 -16 52 2 M814 264 q24 -12 44 0 M824 230 q-8 24 6 42 M848 230 q8 24 -4 42"/></g>
+</g>
+<g fill="#fff" font-family="cursive" font-size="30">
+  <text x="122" y="438" transform="rotate(-3 122 438)" font-size="27">hint box</text>
+  <text x="700" y="112" transform="rotate(-3 700 112)">stop</text>
+  <text x="696" y="186" transform="rotate(2 696 186)">wait</text>
+  <text x="702" y="258" transform="rotate(-2 702 258)">go</text>
+</g>
+</svg>
