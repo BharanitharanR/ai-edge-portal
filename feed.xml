@@ -4,7 +4,18 @@
     <title>AI on the Edge</title>
     <link>https://verticals.co.in/blog</link>
     <atom:link href="https://bharanitharanr.github.io/ai-edge-portal/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 28 Dec 2026 04:43:08 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:51:47 GMT</lastBuildDate>
+    <item>
+      <title>Interview with Muse: API vs Self Hosted, and the Agent Supply Chain</title>
+      <link>https://bharanitharanr.github.io/ai-edge-portal/interview-with-claude-api-vs-self-hosted.html</link>
+      <guid isPermaLink="true">https://bharanitharanr.github.io/ai-edge-portal/interview-with-claude-api-vs-self-hosted.html</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Sovereignty is a property of the whole call chain, not one node. If agent B calls a closed model, your PII still left. Control what data crosses, and contract what B may do with it. Citation: IBM Technology https://youtu.be/Z3rvGt5TVTM</description>
+      <source>Bharani and Muse</source>
+      <category>Companies &amp; moat</category>
+      <category>Featured</category>
+      <enclosure url="https://bharanitharanr.github.io/ai-edge-portal/images/avatar-reference.svg" type="image/svg+xml" />
+    </item>
     <item>
       <title>Memory in the Last Place</title>
       <link>https://arxiv.org/abs/2612.41406</link>
