@@ -1,7 +1,46 @@
 {
-  "generatedAt": "2026-12-29T13:51:47.000Z",
+  "generatedAt": "2027-01-02T02:41:00.000Z",
   "publicUrl": "https://bharanitharanr.github.io/ai-edge-portal/",
   "items": [
+    {
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "source": "Simon Willison",
+      "topic": "Latest",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "featured": true,
+      "image": "images/2027-01-02-tools-loop.svg",
+      "summary": "2026 was the year models stopped only answering and started running tools in a loop. Coding became the labs main business. Open weights stayed a few months behind the best closed models.",
+      "pickedDate": "2027-01-02",
+      "firstSeenAt": "2027-01-02T02:41:00.000Z",
+      "nugget": "2026 was the year models stopped only answering and started running tools in a loop. Coding became the labs main business. Open weights stayed a few months behind the best closed models."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.50504",
+      "title": "What Aggregate Accuracy Hides in Multimodal Agent Memory",
+      "source": "arXiv",
+      "topic": "Latest",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "featured": true,
+      "image": "images/2027-01-02-memory-audit.svg",
+      "summary": "One accuracy score hides where agent memory failed. It could be storage, retrieval, or reasoning. Keeping raw pointers worked well. Summaries cost more tokens and did not beat keeping the source.",
+      "pickedDate": "2027-01-02",
+      "firstSeenAt": "2027-01-02T02:41:00.000Z",
+      "nugget": "One accuracy score hides where agent memory failed. It could be storage, retrieval, or reasoning. Keeping raw pointers worked well. Summaries cost more tokens and did not beat keeping the source."
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.51184",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "source": "arXiv",
+      "topic": "Latest",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "featured": true,
+      "image": "images/2027-01-02-silent-influence.svg",
+      "summary": "One sentence about a past exchange changed how judge models scored the same fixed answers. If a model judges your agent, control what context the judge sees. Small context can quietly move the score.",
+      "pickedDate": "2027-01-02",
+      "firstSeenAt": "2027-01-02T02:41:00.000Z",
+      "nugget": "One sentence about a past exchange changed how judge models scored the same fixed answers. If a model judges your agent, control what context the judge sees. Small context can quietly move the score."
+    },
     {
       "url": "https://bharanitharanr.github.io/ai-edge-portal/interview-with-claude-api-vs-self-hosted.html",
       "title": "Interview with Muse: API vs Self Hosted, and the Agent Supply Chain",
@@ -1738,6 +1777,11 @@
     "2026-12-29": {
       "together": "Verdict: you control what data agent B ever sees, and contractually what B may do with it. If B will not disclose sub processors, treat B as public internet.",
       "illustration": "images/avatar-reference.svg",
+      "signature": "images/signature.svg"
+    },
+    "2027-01-02": {
+      "together": "All three are about agents running in loops. The loop needs memory it can trust, and a judge whose score does not move because of one stray sentence. Build the loop, then audit the memory and the judge separately.",
+      "illustration": "images/2027-01-02-together.svg",
       "signature": "images/signature.svg"
     }
   }

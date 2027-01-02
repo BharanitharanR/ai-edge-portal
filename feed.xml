@@ -4,7 +4,40 @@
     <title>AI on the Edge</title>
     <link>https://verticals.co.in/blog</link>
     <atom:link href="https://bharanitharanr.github.io/ai-edge-portal/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Tue, 29 Dec 2026 13:51:47 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:41:00 GMT</lastBuildDate>
+    <item>
+      <title>2026 in LLMs: The year of tools in a loop</title>
+      <link>https://simonwillison.net/2027/Jan/1/2026-in-llms</link>
+      <guid isPermaLink="true">https://simonwillison.net/2027/Jan/1/2026-in-llms</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>2026 was the year models stopped only answering and started running tools in a loop. Coding became the labs main business. Open weights stayed a few months behind the best closed models.</description>
+      <source>Simon Willison</source>
+      <category>Latest</category>
+      <category>Featured</category>
+      <enclosure url="https://bharanitharanr.github.io/ai-edge-portal/images/2027-01-02-tools-loop.svg" type="image/svg+xml" />
+    </item>
+    <item>
+      <title>What Aggregate Accuracy Hides in Multimodal Agent Memory</title>
+      <link>https://arxiv.org/abs/2612.50504</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.50504</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>One accuracy score hides where agent memory failed. It could be storage, retrieval, or reasoning. Keeping raw pointers worked well. Summaries cost more tokens and did not beat keeping the source.</description>
+      <source>arXiv</source>
+      <category>Latest</category>
+      <category>Featured</category>
+      <enclosure url="https://bharanitharanr.github.io/ai-edge-portal/images/2027-01-02-memory-audit.svg" type="image/svg+xml" />
+    </item>
+    <item>
+      <title>Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior</title>
+      <link>https://arxiv.org/abs/2612.51184</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.51184</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 GMT</pubDate>
+      <description>One sentence about a past exchange changed how judge models scored the same fixed answers. If a model judges your agent, control what context the judge sees. Small context can quietly move the score.</description>
+      <source>arXiv</source>
+      <category>Latest</category>
+      <category>Featured</category>
+      <enclosure url="https://bharanitharanr.github.io/ai-edge-portal/images/2027-01-02-silent-influence.svg" type="image/svg+xml" />
+    </item>
     <item>
       <title>Interview with Muse: API vs Self Hosted, and the Agent Supply Chain</title>
       <link>https://bharanitharanr.github.io/ai-edge-portal/interview-with-claude-api-vs-self-hosted.html</link>

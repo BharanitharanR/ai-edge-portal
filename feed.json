@@ -2,9 +2,45 @@
   "title": "AI on the Edge",
   "url": "https://verticals.co.in/blog",
   "feedUrl": "https://bharanitharanr.github.io/ai-edge-portal/feed.json",
-  "generatedAt": "2026-12-29T13:51:47.000Z",
-  "count": 145,
+  "generatedAt": "2027-01-02T02:41:00.000Z",
+  "count": 148,
   "items": [
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "source": "Simon Willison",
+      "publishedDate": "2027-01-01",
+      "pickedDate": "2027-01-02",
+      "collectedDate": "2027-01-02",
+      "group": "Latest",
+      "featured": true,
+      "summary": "2026 was the year models stopped only answering and started running tools in a loop. Coding became the labs main business. Open weights stayed a few months behind the best closed models.",
+      "image": "https://bharanitharanr.github.io/ai-edge-portal/images/2027-01-02-tools-loop.svg"
+    },
+    {
+      "title": "What Aggregate Accuracy Hides in Multimodal Agent Memory",
+      "url": "https://arxiv.org/abs/2612.50504",
+      "source": "arXiv",
+      "publishedDate": "2027-01-01",
+      "pickedDate": "2027-01-02",
+      "collectedDate": "2027-01-02",
+      "group": "Latest",
+      "featured": true,
+      "summary": "One accuracy score hides where agent memory failed. It could be storage, retrieval, or reasoning. Keeping raw pointers worked well. Summaries cost more tokens and did not beat keeping the source.",
+      "image": "https://bharanitharanr.github.io/ai-edge-portal/images/2027-01-02-memory-audit.svg"
+    },
+    {
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "url": "https://arxiv.org/abs/2612.51184",
+      "source": "arXiv",
+      "publishedDate": "2026-12-31",
+      "pickedDate": "2027-01-02",
+      "collectedDate": "2027-01-02",
+      "group": "Latest",
+      "featured": true,
+      "summary": "One sentence about a past exchange changed how judge models scored the same fixed answers. If a model judges your agent, control what context the judge sees. Small context can quietly move the score.",
+      "image": "https://bharanitharanr.github.io/ai-edge-portal/images/2027-01-02-silent-influence.svg"
+    },
     {
       "title": "Interview with Muse: API vs Self Hosted, and the Agent Supply Chain",
       "url": "https://bharanitharanr.github.io/ai-edge-portal/interview-with-claude-api-vs-self-hosted.html",
